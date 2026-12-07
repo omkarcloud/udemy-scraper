@@ -1,0 +1,372 @@
+[
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python programming"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python certification"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "full stack python developer"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "pandas python"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "dsa python"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "machine learning python"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python django"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "learn python"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python developer"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "playwright python"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python fast api"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python flask"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python oop"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python automation"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "pyspark python"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python scripting"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python data science"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python full course"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python fastapi"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python data analysis"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python pandas numpy"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python ai"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python programming beginner"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python pcep certification"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python projects"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python leetcode"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python data structure algorithm"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python bootcamp"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python basics"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python data engineering"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python deep dive"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "advanced python programming"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python course"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python dsa"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python for finance"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "selenium python automation"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python mega course"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "complete python bootcamp from zero"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "advanced python"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python beginner"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python backend"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "python hacking"
+  }
+ },
+ {
+  "item": {
+   "__typename": "Course",
+   "id": "2776760",
+   "title": "100 Days of Code™: The Complete Python Pro Bootcamp",
+   "urlCourseLanding": "https://www.udemy.com/course/100-days-of-code",
+   "instructors": [
+    {
+     "name": "Dr. Angela Yu, Developer and Lead Instructor"
+    }
+   ],
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/course/50x50/2776760_f176_10.jpg"
+   }
+  }
+ },
+ {
+  "item": {
+   "__typename": "Course",
+   "id": "950390",
+   "title": "Machine Learning A-Z [2026]: ML, DL, AI with AWS, Python & R",
+   "urlCourseLanding": "https://www.udemy.com/course/machinelearning",
+   "instructors": [
+    {
+     "name": "Kirill Eremenko"
+    },
+    {
+     "name": "Hadelin de Ponteves"
+    },
+    {
+     "name": "SuperDataScience Team"
+    },
+    {
+     "name": "Ligency ​"
+    }
+   ],
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/course/50x50/950390_270f_7.jpg"
+   }
+  }
+ },
+ {
+  "item": {
+   "__typename": "Course",
+   "id": "567828",
+   "title": "The Complete Python Bootcamp From Zero to Hero in Python",
+   "urlCourseLanding": "https://www.udemy.com/course/complete-python-bootcamp",
+   "instructors": [
+    {
+     "name": "Jose Portilla"
+    },
+    {
+     "name": "Pierian Training"
+    }
+   ],
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/course/50x50/567828_67d0.jpg"
+   }
+  }
+ },
+ {
+  "item": {
+   "__typename": "Course",
+   "id": "6197521",
+   "title": "Full stack generative and Agentic AI with python",
+   "urlCourseLanding": "https://www.udemy.com/course/full-stack-ai-with-python",
+   "instructors": [
+    {
+     "name": "Hitesh Choudhary"
+    },
+    {
+     "name": "Piyush Garg"
+    }
+   ],
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/course/50x50/6197521_c636.jpg"
+   }
+  }
+ },
+ {
+  "item": {
+   "__typename": "CourseInstructor",
+   "id": "456740",
+   "name": "Dr. Fred Baptiste",
+   "url": "https://www.udemy.com/user/fredbaptiste",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/456740_4d23_3.jpg"
+   }
+  }
+ },
+ {
+  "item": {
+   "__typename": "CourseInstructor",
+   "id": "717783",
+   "name": "Ardit Sulce | 600,000+ Students",
+   "url": "https://www.udemy.com/user/adiune",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/717783_3157_10.jpg"
+   }
+  }
+ },
+ {
+  "item": {
+   "__typename": "CourseInstructor",
+   "id": "31334738",
+   "name": "Dr. Angela Yu, Developer and Lead Instructor",
+   "url": "https://www.udemy.com/user/4b4368a3-b5c8-4529-aa65-2056ec31f37e",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/31334738_a13c_3.jpg"
+   }
+  }
+ }
+]

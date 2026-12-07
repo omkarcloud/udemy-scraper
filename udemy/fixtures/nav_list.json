@@ -1,0 +1,1036 @@
+[
+ {
+  "category": {
+   "id": "288",
+   "name": "Development",
+   "url": "https://www.udemy.com/courses/development"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "8",
+     "name": "Web Development",
+     "url": "https://www.udemy.com/courses/development/web-development"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "558",
+     "name": "Data Science",
+     "url": "https://www.udemy.com/courses/development/data-science"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "10",
+     "name": "Mobile Development",
+     "url": "https://www.udemy.com/courses/development/mobile-apps"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "12",
+     "name": "Programming Languages",
+     "url": "https://www.udemy.com/courses/development/programming-languages"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "14",
+     "name": "Game Development",
+     "url": "https://www.udemy.com/courses/development/game-development"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "16",
+     "name": "Database Design & Development",
+     "url": "https://www.udemy.com/courses/development/databases"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "18",
+     "name": "Software Testing",
+     "url": "https://www.udemy.com/courses/development/software-testing"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "20",
+     "name": "Software Engineering",
+     "url": "https://www.udemy.com/courses/development/software-engineering"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "362",
+     "name": "Software Development Tools",
+     "url": "https://www.udemy.com/courses/development/development-tools"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "575",
+     "name": "No-Code Development",
+     "url": "https://www.udemy.com/courses/development/no-code-development"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "268",
+   "name": "Business",
+   "url": "https://www.udemy.com/courses/business"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "26",
+     "name": "Entrepreneurship",
+     "url": "https://www.udemy.com/courses/business/entrepreneurship"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "28",
+     "name": "Communication",
+     "url": "https://www.udemy.com/courses/business/communications"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "30",
+     "name": "Management",
+     "url": "https://www.udemy.com/courses/business/management"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "32",
+     "name": "Sales",
+     "url": "https://www.udemy.com/courses/business/sales"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "34",
+     "name": "Business Strategy",
+     "url": "https://www.udemy.com/courses/business/strategy"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "36",
+     "name": "Operations",
+     "url": "https://www.udemy.com/courses/business/operations"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "38",
+     "name": "Project Management",
+     "url": "https://www.udemy.com/courses/business/project-management"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "40",
+     "name": "Business Law",
+     "url": "https://www.udemy.com/courses/business/business-law"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "44",
+     "name": "Business Analytics & Intelligence",
+     "url": "https://www.udemy.com/courses/business/analytics-and-intelligence"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "48",
+     "name": "Human Resources",
+     "url": "https://www.udemy.com/courses/business/human-resources"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "50",
+     "name": "Industry",
+     "url": "https://www.udemy.com/courses/business/industry"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "354",
+     "name": "E-Commerce",
+     "url": "https://www.udemy.com/courses/business/e-commerce"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "52",
+     "name": "Media",
+     "url": "https://www.udemy.com/courses/business/media"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "58",
+     "name": "Real Estate",
+     "url": "https://www.udemy.com/courses/business/real-estate"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "60",
+     "name": "Other Business",
+     "url": "https://www.udemy.com/courses/business/other-business"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "328",
+   "name": "Finance & Accounting",
+   "url": "https://www.udemy.com/courses/finance-and-accounting"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "530",
+     "name": "Accounting & Bookkeeping",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/accounting-bookkeeping"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "532",
+     "name": "Compliance",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/compliance"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "534",
+     "name": "Cryptocurrency & Blockchain",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/cryptocurrency-and-blockchain"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "536",
+     "name": "Economics",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/economics"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "540",
+     "name": "Finance",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/finance-management"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "542",
+     "name": "Finance Cert & Exam Prep",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/finance-certification-and-exam-prep"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "544",
+     "name": "Financial Modeling & Analysis",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/financial-modeling-and-analysis"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "546",
+     "name": "Investing & Trading",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/investing-and-trading"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "548",
+     "name": "Money Management Tools",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/money-management-tools"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "550",
+     "name": "Taxes",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/taxes"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "552",
+     "name": "Other Finance & Accounting",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/other-finance-and-accounting"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "294",
+   "name": "IT & Software",
+   "url": "https://www.udemy.com/courses/it-and-software"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "132",
+     "name": "IT Certifications",
+     "url": "https://www.udemy.com/courses/it-and-software/it-certification"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "134",
+     "name": "Network & Security",
+     "url": "https://www.udemy.com/courses/it-and-software/network-and-security"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "136",
+     "name": "Hardware",
+     "url": "https://www.udemy.com/courses/it-and-software/hardware"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "138",
+     "name": "Operating Systems & Servers",
+     "url": "https://www.udemy.com/courses/it-and-software/operating-systems"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "140",
+     "name": "Other IT & Software",
+     "url": "https://www.udemy.com/courses/it-and-software/other-it-and-software"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "292",
+   "name": "Office Productivity",
+   "url": "https://www.udemy.com/courses/office-productivity"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "96",
+     "name": "Microsoft",
+     "url": "https://www.udemy.com/courses/office-productivity/microsoft"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "98",
+     "name": "Apple",
+     "url": "https://www.udemy.com/courses/office-productivity/apple"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "100",
+     "name": "Google",
+     "url": "https://www.udemy.com/courses/office-productivity/google"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "102",
+     "name": "SAP",
+     "url": "https://www.udemy.com/courses/office-productivity/sap"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "106",
+     "name": "Oracle",
+     "url": "https://www.udemy.com/courses/office-productivity/oracle"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "108",
+     "name": "Other Office Productivity",
+     "url": "https://www.udemy.com/courses/office-productivity/other-productivity"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "296",
+   "name": "Personal Development",
+   "url": "https://www.udemy.com/courses/personal-development"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "142",
+     "name": "Personal Transformation",
+     "url": "https://www.udemy.com/courses/personal-development/personal-transformation"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "144",
+     "name": "Personal Productivity",
+     "url": "https://www.udemy.com/courses/personal-development/productivity"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "146",
+     "name": "Leadership",
+     "url": "https://www.udemy.com/courses/personal-development/leadership"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "150",
+     "name": "Career Development",
+     "url": "https://www.udemy.com/courses/personal-development/career-development"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "152",
+     "name": "Parenting & Relationships",
+     "url": "https://www.udemy.com/courses/personal-development/parenting-and-relationships"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "156",
+     "name": "Happiness",
+     "url": "https://www.udemy.com/courses/personal-development/happiness"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "577",
+     "name": "Esoteric Practices",
+     "url": "https://www.udemy.com/courses/personal-development/esoteric-practices"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "158",
+     "name": "Religion & Spirituality",
+     "url": "https://www.udemy.com/courses/personal-development/religion-and-spirituality"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "160",
+     "name": "Personal Brand Building",
+     "url": "https://www.udemy.com/courses/personal-development/personal-brand-building"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "164",
+     "name": "Creativity",
+     "url": "https://www.udemy.com/courses/personal-development/creativity"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "166",
+     "name": "Influence",
+     "url": "https://www.udemy.com/courses/personal-development/influence"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "168",
+     "name": "Self Esteem & Confidence",
+     "url": "https://www.udemy.com/courses/personal-development/self-esteem-and-confidence"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "170",
+     "name": "Stress Management",
+     "url": "https://www.udemy.com/courses/personal-development/stress-management"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "172",
+     "name": "Memory & Study Skills",
+     "url": "https://www.udemy.com/courses/personal-development/memory"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "176",
+     "name": "Motivation",
+     "url": "https://www.udemy.com/courses/personal-development/motivation"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "178",
+     "name": "Other Personal Development",
+     "url": "https://www.udemy.com/courses/personal-development/other-personal-development"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "269",
+   "name": "Design",
+   "url": "https://www.udemy.com/courses/design"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "6",
+     "name": "Web Design",
+     "url": "https://www.udemy.com/courses/design/web-design"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "110",
+     "name": "Graphic Design & Illustration",
+     "url": "https://www.udemy.com/courses/design/graphic-design-and-illustration"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "112",
+     "name": "Design Tools",
+     "url": "https://www.udemy.com/courses/design/design-tools"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "114",
+     "name": "User Experience Design",
+     "url": "https://www.udemy.com/courses/design/user-experience"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "116",
+     "name": "Game Design",
+     "url": "https://www.udemy.com/courses/design/game-design"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "120",
+     "name": "3D & Animation",
+     "url": "https://www.udemy.com/courses/design/3d-and-animation"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "122",
+     "name": "Fashion Design",
+     "url": "https://www.udemy.com/courses/design/fashion"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "124",
+     "name": "Architectural Design",
+     "url": "https://www.udemy.com/courses/design/architectural-design"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "128",
+     "name": "Interior Design",
+     "url": "https://www.udemy.com/courses/design/interior-design"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "130",
+     "name": "Other Design",
+     "url": "https://www.udemy.com/courses/design/other-design"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "290",
+   "name": "Marketing",
+   "url": "https://www.udemy.com/courses/marketing"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "62",
+     "name": "Digital Marketing",
+     "url": "https://www.udemy.com/courses/marketing/digital-marketing"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "64",
+     "name": "Search Engine Optimization",
+     "url": "https://www.udemy.com/courses/marketing/search-engine-optimization"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "66",
+     "name": "Social Media Marketing",
+     "url": "https://www.udemy.com/courses/marketing/social-media-marketing"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "68",
+     "name": "Branding",
+     "url": "https://www.udemy.com/courses/marketing/branding"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "70",
+     "name": "Marketing Fundamentals",
+     "url": "https://www.udemy.com/courses/marketing/marketing-fundamentals"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "72",
+     "name": "Marketing Analytics & Automation",
+     "url": "https://www.udemy.com/courses/marketing/analytics-and-automation"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "74",
+     "name": "Public Relations",
+     "url": "https://www.udemy.com/courses/marketing/public-relations"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "76",
+     "name": "Paid Advertising",
+     "url": "https://www.udemy.com/courses/marketing/advertising"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "78",
+     "name": "Video & Mobile Marketing",
+     "url": "https://www.udemy.com/courses/marketing/video-and-mobile-marketing"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "80",
+     "name": "Content Marketing",
+     "url": "https://www.udemy.com/courses/marketing/content-marketing"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "86",
+     "name": "Growth Hacking",
+     "url": "https://www.udemy.com/courses/marketing/growth-hacking"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "88",
+     "name": "Affiliate Marketing",
+     "url": "https://www.udemy.com/courses/marketing/affiliate-marketing"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "90",
+     "name": "Product Marketing",
+     "url": "https://www.udemy.com/courses/marketing/product-marketing"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "94",
+     "name": "Other Marketing",
+     "url": "https://www.udemy.com/courses/marketing/other-marketing"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "274",
+   "name": "Lifestyle",
+   "url": "https://www.udemy.com/courses/lifestyle"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "180",
+     "name": "Arts & Crafts",
+     "url": "https://www.udemy.com/courses/lifestyle/arts-and-crafts"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "184",
+     "name": "Beauty & Makeup",
+     "url": "https://www.udemy.com/courses/lifestyle/beauty-and-makeup"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "577",
+     "name": "Esoteric Practices",
+     "url": "https://www.udemy.com/courses/lifestyle/esoteric-practices"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "182",
+     "name": "Food & Beverage",
+     "url": "https://www.udemy.com/courses/lifestyle/food-and-beverage"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "188",
+     "name": "Games & Gaming",
+     "url": "https://www.udemy.com/courses/lifestyle/gaming"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "190",
+     "name": "Home Improvement & Gardening",
+     "url": "https://www.udemy.com/courses/lifestyle/home-improvement"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "192",
+     "name": "Animal Care & Training",
+     "url": "https://www.udemy.com/courses/lifestyle/pet-care-and-training"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "186",
+     "name": "Travel",
+     "url": "https://www.udemy.com/courses/lifestyle/travel"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "194",
+     "name": "Other Lifestyle",
+     "url": "https://www.udemy.com/courses/lifestyle/other-lifestyle"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "273",
+   "name": "Photography & Video",
+   "url": "https://www.udemy.com/courses/photography-and-video"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "370",
+     "name": "Digital Photography",
+     "url": "https://www.udemy.com/courses/photography-and-video/digital-photography"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "196",
+     "name": "Photography",
+     "url": "https://www.udemy.com/courses/photography-and-video/photography-fundamentals"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "204",
+     "name": "Portrait Photography",
+     "url": "https://www.udemy.com/courses/photography-and-video/portraits"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "198",
+     "name": "Photography Tools",
+     "url": "https://www.udemy.com/courses/photography-and-video/photography-tools"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "208",
+     "name": "Commercial Photography",
+     "url": "https://www.udemy.com/courses/photography-and-video/commercial-photography"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "218",
+     "name": "Video Design",
+     "url": "https://www.udemy.com/courses/photography-and-video/video-design"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "220",
+     "name": "Other Photography & Video",
+     "url": "https://www.udemy.com/courses/photography-and-video/other-photography-and-video"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "276",
+   "name": "Health & Fitness",
+   "url": "https://www.udemy.com/courses/health-and-fitness"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "222",
+     "name": "Fitness",
+     "url": "https://www.udemy.com/courses/health-and-fitness/fitness"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "224",
+     "name": "General Health",
+     "url": "https://www.udemy.com/courses/health-and-fitness/general-health"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "226",
+     "name": "Sports",
+     "url": "https://www.udemy.com/courses/health-and-fitness/sports"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "228",
+     "name": "Nutrition & Diet",
+     "url": "https://www.udemy.com/courses/health-and-fitness/nutrition"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "230",
+     "name": "Yoga",
+     "url": "https://www.udemy.com/courses/health-and-fitness/yoga"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "232",
+     "name": "Mental Health",
+     "url": "https://www.udemy.com/courses/health-and-fitness/mental-health"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "236",
+     "name": "Martial Arts & Self Defense",
+     "url": "https://www.udemy.com/courses/health-and-fitness/self-defense"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "238",
+     "name": "Safety & First Aid",
+     "url": "https://www.udemy.com/courses/health-and-fitness/safety-and-first-aid"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "240",
+     "name": "Dance",
+     "url": "https://www.udemy.com/courses/health-and-fitness/dance"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "242",
+     "name": "Meditation",
+     "url": "https://www.udemy.com/courses/health-and-fitness/meditation"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "244",
+     "name": "Other Health & Fitness",
+     "url": "https://www.udemy.com/courses/health-and-fitness/other-health-and-fitness"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "278",
+   "name": "Music",
+   "url": "https://www.udemy.com/courses/music"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "296",
+     "name": "Instruments",
+     "url": "https://www.udemy.com/courses/music/instruments"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "298",
+     "name": "Music Production",
+     "url": "https://www.udemy.com/courses/music/production"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "300",
+     "name": "Music Fundamentals",
+     "url": "https://www.udemy.com/courses/music/music-fundamentals"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "302",
+     "name": "Vocal",
+     "url": "https://www.udemy.com/courses/music/vocal"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "304",
+     "name": "Music Techniques",
+     "url": "https://www.udemy.com/courses/music/music-techniques"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "306",
+     "name": "Music Software",
+     "url": "https://www.udemy.com/courses/music/music-software"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "308",
+     "name": "Other Music",
+     "url": "https://www.udemy.com/courses/music/other-music"
+    }
+   }
+  ]
+ },
+ {
+  "category": {
+   "id": "300",
+   "name": "Teaching & Academics",
+   "url": "https://www.udemy.com/courses/teaching-and-academics"
+  },
+  "children": [
+   {
+    "subcategory": {
+     "id": "366",
+     "name": "Engineering",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/engineering"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "380",
+     "name": "Humanities",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/humanities"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "310",
+     "name": "Math",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/math"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "312",
+     "name": "Science",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/science"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "523",
+     "name": "Online Education",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/online-education"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "376",
+     "name": "Social Science",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/social-science"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "521",
+     "name": "Language Learning",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/language"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "527",
+     "name": "Teacher Training",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/teacher-training"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "529",
+     "name": "Test Prep",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/test-prep"
+    }
+   },
+   {
+    "subcategory": {
+     "id": "525",
+     "name": "Other Teaching & Academics",
+     "url": "https://www.udemy.com/courses/teaching-and-academics/other-teaching-academics"
+    }
+   }
+  ]
+ }
+]

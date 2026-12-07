@@ -1,0 +1,482 @@
+[
+ {
+  "_class": "course_label",
+  "id": 8322,
+  "display_name": "Web Development",
+  "topic_channel_url": "/topic/web-development/",
+  "title": "Web Development",
+  "url": "/topic/web-development/"
+ },
+ {
+  "_class": "course_label",
+  "id": 6368,
+  "display_name": "JavaScript",
+  "topic_channel_url": "/topic/javascript/",
+  "title": "JavaScript",
+  "url": "/topic/javascript/"
+ },
+ {
+  "_class": "course_label",
+  "id": 28016,
+  "display_name": "Angular",
+  "topic_channel_url": "/topic/angular/",
+  "title": "Angular",
+  "url": "/topic/angular/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7450,
+  "display_name": "React JS",
+  "topic_channel_url": "/topic/react/",
+  "title": "React JS",
+  "url": "/topic/react/"
+ },
+ {
+  "_class": "course_label",
+  "id": 157140,
+  "display_name": "FastAPI",
+  "topic_channel_url": "/topic/fastapi/",
+  "title": "FastAPI",
+  "url": "/topic/fastapi/"
+ },
+ {
+  "_class": "course_label",
+  "id": 10230,
+  "display_name": "ASP.NET Core",
+  "topic_channel_url": "/topic/aspnet-core/",
+  "title": "ASP.NET Core",
+  "url": "/topic/aspnet-core/"
+ },
+ {
+  "_class": "course_label",
+  "id": 8124,
+  "display_name": "Typescript",
+  "topic_channel_url": "/topic/typescript/",
+  "title": "Typescript",
+  "url": "/topic/typescript/"
+ },
+ {
+  "_class": "course_label",
+  "id": 6148,
+  "display_name": "HTML",
+  "topic_channel_url": "/topic/html/",
+  "title": "HTML",
+  "url": "/topic/html/"
+ },
+ {
+  "_class": "course_label",
+  "id": 5306,
+  "display_name": "CSS",
+  "topic_channel_url": "/topic/css/",
+  "title": "CSS",
+  "url": "/topic/css/"
+ },
+ {
+  "_class": "course_label",
+  "id": 6928,
+  "display_name": "Node.Js",
+  "topic_channel_url": "/topic/nodejs/",
+  "title": "Node.Js",
+  "url": "/topic/nodejs/"
+ },
+ {
+  "_class": "course_label",
+  "id": 583042,
+  "display_name": "AI Agents & Agentic AI",
+  "topic_channel_url": "/topic/ai-agents/",
+  "title": "AI Agents & Agentic AI",
+  "url": "/topic/ai-agents/"
+ },
+ {
+  "_class": "course_label",
+  "id": 9070,
+  "display_name": "Spring Boot",
+  "topic_channel_url": "/topic/spring-boot/",
+  "title": "Spring Boot",
+  "url": "/topic/spring-boot/"
+ },
+ {
+  "_class": "course_label",
+  "id": 13302,
+  "display_name": "Full Stack Web Development",
+  "topic_channel_url": "/topic/full-stack-web-development/",
+  "title": "Full Stack Web Development",
+  "url": "/topic/full-stack-web-development/"
+ },
+ {
+  "_class": "course_label",
+  "id": 9192,
+  "display_name": "Microservices",
+  "topic_channel_url": "/topic/microservices/",
+  "title": "Microservices",
+  "url": "/topic/microservices/"
+ },
+ {
+  "_class": "course_label",
+  "id": 57548,
+  "display_name": "Next.js",
+  "topic_channel_url": "/topic/nextjs-p/",
+  "title": "Next.js",
+  "url": "/topic/nextjs-p/"
+ },
+ {
+  "_class": "course_label",
+  "id": 5470,
+  "display_name": "Docker",
+  "topic_channel_url": "/topic/docker/",
+  "title": "Docker",
+  "url": "/topic/docker/"
+ },
+ {
+  "_class": "course_label",
+  "id": 8452,
+  "display_name": "WordPress",
+  "topic_channel_url": "/topic/wordpress/",
+  "title": "WordPress",
+  "url": "/topic/wordpress/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7176,
+  "display_name": "PHP (programming language)",
+  "topic_channel_url": "/topic/php/",
+  "title": "PHP (programming language)",
+  "url": "/topic/php/"
+ },
+ {
+  "_class": "course_label",
+  "id": 5464,
+  "display_name": "Django",
+  "topic_channel_url": "/topic/django/",
+  "title": "Django",
+  "url": "/topic/django/"
+ },
+ {
+  "_class": "course_label",
+  "id": 6490,
+  "display_name": "Laravel",
+  "topic_channel_url": "/topic/laravel/",
+  "title": "Laravel",
+  "url": "/topic/laravel/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7474,
+  "display_name": "Redux Framework",
+  "topic_channel_url": "/topic/redux-framework/",
+  "title": "Redux Framework",
+  "url": "/topic/redux-framework/"
+ },
+ {
+  "_class": "course_label",
+  "id": 5884,
+  "display_name": "Front End Web Development",
+  "topic_channel_url": "/topic/front-end-web-development/",
+  "title": "Front End Web Development",
+  "url": "/topic/front-end-web-development/"
+ },
+ {
+  "_class": "course_label",
+  "id": 114767,
+  "display_name": "NestJS",
+  "topic_channel_url": "/topic/nestjs/",
+  "title": "NestJS",
+  "url": "/topic/nestjs/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7506,
+  "display_name": "Responsive Design",
+  "topic_channel_url": "/topic/responsive-design/",
+  "title": "Responsive Design",
+  "url": "/topic/responsive-design/"
+ },
+ {
+  "_class": "course_label",
+  "id": 34048,
+  "display_name": "MERN Stack",
+  "topic_channel_url": "/topic/mern-stack/",
+  "title": "MERN Stack",
+  "url": "/topic/mern-stack/"
+ },
+ {
+  "_class": "course_label",
+  "id": 737919,
+  "display_name": "Vibe Coding",
+  "topic_channel_url": "/topic/vibe-coding/",
+  "title": "Vibe Coding",
+  "url": "/topic/vibe-coding/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7380,
+  "display_name": "Python",
+  "topic_channel_url": "/topic/python/",
+  "title": "Python",
+  "url": "/topic/python/"
+ },
+ {
+  "_class": "course_label",
+  "id": 4452,
+  "display_name": "Amazon AWS",
+  "topic_channel_url": "/topic/amazon-aws/",
+  "title": "Amazon AWS",
+  "url": "/topic/amazon-aws/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7508,
+  "display_name": "REST API",
+  "topic_channel_url": "/topic/rest-api/",
+  "title": "REST API",
+  "url": "/topic/rest-api/"
+ },
+ {
+  "_class": "course_label",
+  "id": 4308,
+  "display_name": "Vue JS",
+  "topic_channel_url": "/topic/vue-js/",
+  "title": "Vue JS",
+  "url": "/topic/vue-js/"
+ },
+ {
+  "_class": "course_label",
+  "id": 791924,
+  "display_name": "Claude Code",
+  "topic_channel_url": "/topic/claude-code/",
+  "title": "Claude Code",
+  "url": "/topic/claude-code/"
+ },
+ {
+  "_class": "course_label",
+  "id": 109506,
+  "display_name": "React Hooks",
+  "topic_channel_url": "/topic/react-hooks/",
+  "title": "React Hooks",
+  "url": "/topic/react-hooks/"
+ },
+ {
+  "_class": "course_label",
+  "id": 130606,
+  "display_name": "Blazor",
+  "topic_channel_url": "/topic/blazor/",
+  "title": "Blazor",
+  "url": "/topic/blazor/"
+ },
+ {
+  "_class": "course_label",
+  "id": 4624,
+  "display_name": "Artificial Intelligence (AI)",
+  "topic_channel_url": "/topic/artificial-intelligence/",
+  "title": "Artificial Intelligence (AI)",
+  "url": "/topic/artificial-intelligence/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7800,
+  "display_name": "Software Architecture",
+  "topic_channel_url": "/topic/software-architecture/",
+  "title": "Software Architecture",
+  "url": "/topic/software-architecture/"
+ },
+ {
+  "_class": "course_label",
+  "id": 4630,
+  "display_name": "ASP.NET",
+  "topic_channel_url": "/topic/aspnet/",
+  "title": "ASP.NET",
+  "url": "/topic/aspnet/"
+ },
+ {
+  "_class": "course_label",
+  "id": 9212,
+  "display_name": ".NET",
+  "topic_channel_url": "/topic/net/",
+  "title": ".NET",
+  "url": "/topic/net/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7016,
+  "display_name": "Oracle APEX",
+  "topic_channel_url": "/topic/oracle-apex/",
+  "title": "Oracle APEX",
+  "url": "/topic/oracle-apex/"
+ },
+ {
+  "_class": "course_label",
+  "id": 8320,
+  "display_name": "Web Design",
+  "topic_channel_url": "/topic/web-design/",
+  "title": "Web Design",
+  "url": "/topic/web-design/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7856,
+  "display_name": "Spring Framework",
+  "topic_channel_url": "/topic/spring-framework/",
+  "title": "Spring Framework",
+  "url": "/topic/spring-framework/"
+ },
+ {
+  "_class": "course_label",
+  "id": 157972,
+  "display_name": "Back End Web Development",
+  "topic_channel_url": "/topic/back-end-web-development/",
+  "title": "Back End Web Development",
+  "url": "/topic/back-end-web-development/"
+ },
+ {
+  "_class": "course_label",
+  "id": 156426,
+  "display_name": "Microsoft Playwright",
+  "topic_channel_url": "/topic/playwright/",
+  "title": "Microsoft Playwright",
+  "url": "/topic/playwright/"
+ },
+ {
+  "_class": "course_label",
+  "id": 8310,
+  "display_name": "Web API",
+  "topic_channel_url": "/topic/web-api/",
+  "title": "Web API",
+  "url": "/topic/web-api/"
+ },
+ {
+  "_class": "course_label",
+  "id": 5954,
+  "display_name": "Git",
+  "topic_channel_url": "/topic/git/",
+  "title": "Git",
+  "url": "/topic/git/"
+ },
+ {
+  "_class": "course_label",
+  "id": 5840,
+  "display_name": "Flask",
+  "topic_channel_url": "/topic/flask/",
+  "title": "Flask",
+  "url": "/topic/flask/"
+ },
+ {
+  "_class": "course_label",
+  "id": 158078,
+  "display_name": "Generative AI (GenAI)",
+  "topic_channel_url": "/topic/generative-ai/",
+  "title": "Generative AI (GenAI)",
+  "url": "/topic/generative-ai/"
+ },
+ {
+  "_class": "course_label",
+  "id": 9188,
+  "display_name": "Spring Cloud",
+  "topic_channel_url": "/topic/spring-cloud/",
+  "title": "Spring Cloud",
+  "url": "/topic/spring-cloud/"
+ },
+ {
+  "_class": "course_label",
+  "id": 5388,
+  "display_name": "Design Patterns (software)",
+  "topic_channel_url": "/topic/design-pattern/",
+  "title": "Design Patterns (software)",
+  "url": "/topic/design-pattern/"
+ },
+ {
+  "_class": "course_label",
+  "id": 55758,
+  "display_name": "Vuex",
+  "topic_channel_url": "/topic/vuex/",
+  "title": "Vuex",
+  "url": "/topic/vuex/"
+ },
+ {
+  "_class": "course_label",
+  "id": 6336,
+  "display_name": "Java",
+  "topic_channel_url": "/topic/java/",
+  "title": "Java",
+  "url": "/topic/java/"
+ },
+ {
+  "_class": "course_label",
+  "id": 4820,
+  "display_name": "Bootstrap",
+  "topic_channel_url": "/topic/bootstrap/",
+  "title": "Bootstrap",
+  "url": "/topic/bootstrap/"
+ },
+ {
+  "_class": "course_label",
+  "id": 156572,
+  "display_name": "Tailwind CSS",
+  "topic_channel_url": "/topic/tailwind-css/",
+  "title": "Tailwind CSS",
+  "url": "/topic/tailwind-css/"
+ },
+ {
+  "_class": "course_label",
+  "id": 158002,
+  "display_name": "ChatGPT",
+  "topic_channel_url": "/topic/chatgpt/",
+  "title": "ChatGPT",
+  "url": "/topic/chatgpt/"
+ },
+ {
+  "_class": "course_label",
+  "id": 8312,
+  "display_name": "Web App Development",
+  "topic_channel_url": "/topic/web-app-development/",
+  "title": "Web App Development",
+  "url": "/topic/web-app-development/"
+ },
+ {
+  "_class": "course_label",
+  "id": 2004077,
+  "display_name": "GitHub Copilot",
+  "topic_channel_url": "/topic/github-copilot/",
+  "title": "GitHub Copilot",
+  "url": "/topic/github-copilot/"
+ },
+ {
+  "_class": "course_label",
+  "id": 7546,
+  "display_name": "Ruby on Rails",
+  "topic_channel_url": "/topic/ruby-on-rails/",
+  "title": "Ruby on Rails",
+  "url": "/topic/ruby-on-rails/"
+ },
+ {
+  "_class": "course_label",
+  "id": 6276,
+  "display_name": "Interviewing Skills",
+  "topic_channel_url": "/topic/interviewing-skills/",
+  "title": "Interviewing Skills",
+  "url": "/topic/interviewing-skills/"
+ },
+ {
+  "_class": "course_label",
+  "id": 2648867,
+  "display_name": "Spec-Driven Development (SDD)",
+  "topic_channel_url": "/topic/spec-driven-development-sdd/",
+  "title": "Spec-Driven Development (SDD)",
+  "url": "/topic/spec-driven-development-sdd/"
+ },
+ {
+  "_class": "course_label",
+  "id": 8308,
+  "display_name": "Web Accessibility",
+  "topic_channel_url": "/topic/web-accessibility/",
+  "title": "Web Accessibility",
+  "url": "/topic/web-accessibility/"
+ },
+ {
+  "_class": "course_label",
+  "id": 4568,
+  "display_name": "API",
+  "topic_channel_url": "/topic/api/",
+  "title": "API",
+  "url": "/topic/api/"
+ }
+]

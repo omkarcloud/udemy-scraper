@@ -1,0 +1,3704 @@
+{
+ "id": "1565838",
+ "title": "The Complete Full-Stack Web Development Bootcamp",
+ "headline": "Become a Full-Stack Web Developer with just ONE course. HTML, CSS, Javascript, Node, React, PostgreSQL, Web3 and DApps",
+ "urlCourseLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp",
+ "isFree": false,
+ "isPracticeTestCourse": false,
+ "hasCertificate": true,
+ "enrollable": true,
+ "locale": "en-US",
+ "level": "ALL_LEVELS",
+ "durationInSeconds": 222837,
+ "publishedOn": "2018-10-25",
+ "updatedOn": "2025-11-24",
+ "learningOutcomes": [
+  "Build 16 web development projects for your portfolio, ready to apply for junior developer jobs.",
+  "Learn the latest technologies, including Javascript, React, Node and even Web3 development.",
+  "After the course you will be able to build ANY website you want.",
+  "Build fully-fledged websites and web apps for your startup or business.",
+  "Work as a freelance web developer.",
+  "Master frontend development with React",
+  "Master backend development with Node",
+  "Learn professional developer best practices."
+ ],
+ "prerequisites": [
+  "No programming experience needed - I'll teach you everything you need to know",
+  "A computer with access to the internet",
+  "No paid software required",
+  "I'll walk you through, step-by-step how to get all the software installed and set up"
+ ],
+ "targetAudience": [
+  "If you want to learn to code through building fun and useful projects, then take this course.",
+  "If you want to start your own startup by building your own websites and web apps.",
+  "If you are a seasoned programmer, then take this course to to get up to speed quickly with the latest frameworks and NodeJS",
+  "If you want to take ONE COURSE and learn everything you need to know about web development, take this course"
+ ],
+ "images": {
+  "px240x135": "https://img-c.udemycdn.com/course/240x135/1565838_e54e_18.jpg",
+  "px750x422": "https://img-c.udemycdn.com/course/750x422/1565838_e54e_18.jpg"
+ },
+ "rating": {
+  "average": 4.675891399383545,
+  "count": 476603
+ },
+ "enrollments": {
+  "count": 1599284
+ },
+ "badges": [
+  {
+   "__typename": "BestSellerSubcategoryBadge",
+   "name": "Bestseller"
+  },
+  {
+   "__typename": "BestSellerSubcategoryTopicBadge",
+   "name": "Bestseller"
+  },
+  {
+   "__typename": "BestSellerCategoryTopicBadge",
+   "name": "Bestseller"
+  }
+ ],
+ "captions": [
+  {
+   "locale": "ar-SA",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "bg-BG",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "cs-CZ",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "da-DK",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "de-DE",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "el-GR",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "en-US",
+   "automaticallyGenerated": false,
+   "type": "SUBTITLE"
+  },
+  {
+   "locale": "es-ES",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "et-EE",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "fi-FI",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "fr-FR",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "he-IL",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "hi-IN",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "hu-HU",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "id-ID",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "it-IT",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "ja-JP",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "ko-KR",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "lt-LT",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "nl-NL",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "pl-PL",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "pt-BR",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "pt-PT",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "ro-RO",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "sk-SK",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "sv-SE",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "th-TH",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "tl-PH",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "tr-TR",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "uk-UA",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "vi-VN",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "zh-CN",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  }
+ ],
+ "categories": [
+  {
+   "id": "288",
+   "name": "Development",
+   "url": "https://www.udemy.com/courses/development",
+   "subcategories": [
+    {
+     "id": "8",
+     "name": "Web Development",
+     "url": "https://www.udemy.com/courses/development/web-development"
+    }
+   ]
+  }
+ ],
+ "primaryTopic": {
+  "id": "8322",
+  "name": "Web Development",
+  "url": "https://www.udemy.com/topic/web-development"
+ },
+ "description": "<p>Welcome to the Complete Web Development Bootcamp,<strong> the only course you need</strong> to learn to code and become a full-stack web developer. With 150,000+ ratings and a 4.8 average, my Web Development course is one of the HIGHEST RATED courses in the history of Udemy! </p><p>At 62+ hours, this Web Development course is without a doubt the <strong>most comprehensive </strong>web development course available online. Even if you have <strong>zero</strong> programming experience, this course will take you from <strong>beginner to mastery</strong>. Here's why:</p><ul><li><p>The course is taught by the <strong>lead instructor</strong> at the App Brewery, London's <strong>leading in-person programming bootcamp</strong>.</p></li><li><p>The course has been updated to be <strong>2024 ready </strong>and you'll be learning the latest tools and technologies used at large companies such as Apple, Google and Netflix.</p></li><li><p>This course doesn't cut any corners, there are beautiful <strong>animated explanation videos</strong> and tens of <strong>real-world projects</strong> which you will get to build.</p></li><li><p>The curriculum was developed over a period of <strong>four years</strong>, with comprehensive student testing and feedback.</p></li><li><p>We've taught over a <strong>million</strong> students how to code and many have gone on to <strong>change their lives </strong>by becoming professional developers or starting their own tech startup.</p></li><li><p>You'll save yourself <strong>over 12,000 USD </strong>by enrolling, but still get access to the same teaching materials and learn from the same instructor and curriculum as our in-person programming bootcamp.</p></li><li><p>The course is <strong>constantly updated</strong> with new content, with new projects and modules determined by students - that's you!</p></li></ul><p><br /></p><p>We'll take you <strong>step-by-step</strong> through engaging video tutorials and teach you everything you need to know to succeed as a web developer.</p><p>The course includes over <strong>62 hours</strong> of HD video tutorials and builds your programming knowledge while making real-world websites and web apps.</p><p><br /></p><p>Throughout this comprehensive course, we cover a massive amount of tools and technologies, including:</p><ul><li><p>Front-End Web Development</p></li><li><p><strong>HTML</strong> 5</p></li><li><p><strong>CSS</strong> 3</p></li><li><p><strong>Flexbox</strong></p></li><li><p><strong>Grid</strong></p></li><li><p>Bootstrap 5</p></li><li><p><strong>Javascript</strong> ES6</p></li><li><p>DOM Manipulation</p></li><li><p><strong>jQuery</strong></p></li><li><p>Bash Command Line</p></li><li><p>Git, <strong>GitHub</strong> and Version Control</p></li><li><p>Backend Web Development</p></li><li><p><strong>Node</strong>.js</p></li><li><p>NPM</p></li><li><p><strong>Express</strong>.js</p></li><li><p>EJS</p></li><li><p>REST</p></li><li><p><strong>APIs</strong></p></li><li><p>Databases</p></li><li><p>SQL</p></li><li><p><strong>PostgreSQL</strong></p></li><li><p>Authentication</p></li><li><p><strong>React</strong>.js</p></li><li><p>React Hooks</p></li><li><p>Web Design</p></li><li><p>Deployment with GitHub Pages</p></li><li><p>Web3 Development on the Internet Computer</p></li><li><p>Blockchain technology</p></li><li><p>Token contract development</p></li><li><p>NFT minting, buying and selling logic</p></li></ul><p>By the end of this course, you will be <strong>fluently</strong> programming and be ready to <strong>make any website you can dream of.</strong></p><p>You'll also build a <strong>portfolio</strong> of over 32+ websites that you can <strong>show off</strong> to any potential employer.</p><p><strong>Sign up today, and look forward to:</strong></p><ul><li><p>Animated Video Lectures</p></li><li><p>Code Challenges and Coding Exercises</p></li><li><p>Beautiful Real-World Projects</p></li><li><p>Quizzes &amp; Practice Tests</p></li><li><p>Downloadable Programming Resources and Cheatsheets</p></li><li><p>Our best selling 12 Rules to Learn to Code eBook</p></li><li><p>12,000 USD+ worth of web development bootcamp course materials and course curriculum</p></li></ul><p><br /></p><p>Don't just take my word for it, check out what existing students have to say about the course:</p><p>\"Angela is just incredible, awesome and just fantastic in this course. I've never had such an instructor; <strong>detailed</strong> in every aspect of the course, gives precise explanations, gives you the anxiety to learn etc. She's got that ability to make fun while explaining things for better understanding. I really love this course.\" - Ekeu MonkamUlrich</p><p>\"Angela is very thorough without ever being boring. I've taken MANY online courses in my life including my Bachelors and Masters degrees. She is by far the best instructor I've ever had. This course is <strong>packed with thousands of dollars worth of great instruction</strong>, and paced well enough for anyone to pick coding up and run with it- Thank you!\" - J Carlucci</p><p>\"Love the way Angela explains things. Easy to follow and full of logic. I can say she must have spent a lot of energy creating this great course. Thank you and I recommend it to all who's interested in coding!\" - Yiqing Zheng</p><p>\"So far (on my third day) this course has taught me <strong>more than I was able to learn in multiple other programming courses</strong>. This course is clearly outlined and builds upon itself gradually in an easy to understand way.\" - Normal Ramsey</p><p>\"This course will take you from beginner to intermediate level for real. If you don't know how to put together the pieces of web development this is what you're looking for. Angela explains in an amazing way by <strong>creating projects</strong> all the way during this course, explaining the concepts in real practice. Thank you very much, Angela. I will always consider you my mentor. Look forward to taking more courses with you.\" - Moises Dionisio Cruz</p><p>\"An amazing course, perfect for absolute beginners at the start of their coding journey! Angela is an amazing tutor and can explain in the most simple and comprehensible way even complex coding notions.<strong> Learning web development cannot get any more fun!</strong>\" - Zoe Moyssoglou</p><p>\"It's a different approach to teaching Web Development. I like that you are <strong>given everything possible to succeed</strong> from the onset.\" - Ronick Thomas</p><p>The tutor is simply AMAZING, by far the best tutor I have ever had. I would give her 10 stars out of 5. She is not just punching the code and talking to herself, but she is actually explaining things. She keeps on giving really useful hints and she will give you a great load of other references. I always knew what I was doing and why I was doing it. All the extra challenges have just made me remember and understand things better. - Peter Dlugos</p><p><br /></p><p><br /></p><p><strong>REMEMBER… I'm so confident that you'll love this course that we're offering a FULL money-back guarantee for 30 days! So it's a complete no-brainer, sign up today with ZERO risk and EVERYTHING to gain.</strong></p><p>So what are you waiting for? Click the buy now button and join the world's highest-rated web development course.</p>",
+ "isPublished": true,
+ "private": false,
+ "durationVideoContent": 220189,
+ "urlCourseTaking": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn",
+ "urlAutoEnroll": "https://www.udemy.com/course/the-complete-web-development-bootcamp/enroll",
+ "instructors": [
+  {
+   "id": "31334738",
+   "name": "Dr. Angela Yu, Developer and Lead Instructor",
+   "url": "https://www.udemy.com/user/4b4368a3-b5c8-4529-aa65-2056ec31f37e",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/31334738_a13c_3.jpg"
+   },
+   "averageRating": 4.667079448699951,
+   "courseCount": 8,
+   "learnerCount": 3589277,
+   "courseTopics": [
+    {
+     "id": "7380",
+     "name": "Python",
+     "url": "https://www.udemy.com/topic/python"
+    },
+    {
+     "id": "8322",
+     "name": "Web Development",
+     "url": "https://www.udemy.com/topic/web-development"
+    },
+    {
+     "id": "158078",
+     "name": "Generative AI (GenAI)",
+     "url": "https://www.udemy.com/topic/generative-ai"
+    }
+   ]
+  }
+ ],
+ "owner": {
+  "id": "31334738",
+  "name": "Dr. Angela Yu, Developer and Lead Instructor",
+  "url": "https://www.udemy.com/user/4b4368a3-b5c8-4529-aa65-2056ec31f37e"
+ },
+ "topics": [
+  {
+   "id": "6928",
+   "name": "Node.Js",
+   "url": "https://www.udemy.com/topic/nodejs"
+  },
+  {
+   "id": "6804",
+   "name": "MongoDB",
+   "url": "https://www.udemy.com/topic/mongodb"
+  },
+  {
+   "id": "6368",
+   "name": "JavaScript",
+   "url": "https://www.udemy.com/topic/javascript"
+  },
+  {
+   "id": "8322",
+   "name": "Web Development",
+   "url": "https://www.udemy.com/topic/web-development"
+  }
+ ],
+ "accreditations": null,
+ "promoVideo": {
+  "url": "https://mp4-c.udemycdn.com/2023-10-26_09-22-56-36f5f7ae44167ec7e57442fc8f165c34/2/WebHD_720p.mp4?Expires=1796487509&Signature=T-MtwJDk2dI8gQbsqmSDqO17g-iPjEdSr6Hipw9Xac68NECbjo~W06YK4kQKBBsFfiWzUmT6Z5d4~2Jri9tR~jvWUcxgk0F5XQWZiiWo~3h4B0N8ldW9LM01Rq-em4KjLYhBnQMwHoGv0NMy97V-tyfvGKhHQsY8WZlyr6hqn8Nb1btQvU-OrntzsUfWyDzyplm~CgMjalWMaLW1IeBhFg6R9TPIpmavUeQHoSW1rDUN3QbiEd7TIHvzxe-1jv18VUU~NWxB5Ib4j7~sx~1KPQA88B7IRigThyLlEjj6NqUu1iMiQJXPIFpS8YHvT4S3AtLrpOSO5EdLpROCY3hCGQ__&Key-Pair-Id=KHMGN6WM4BDHN",
+  "expiresOn": 1796487509
+ },
+ "curriculum": {
+  "contentCounts": {
+   "lecturesCount": 374,
+   "quizzesCount": 5,
+   "practiceTestsCount": 0,
+   "practiceTestQuestionsCount": 0,
+   "codingExercisesCount": 7,
+   "practiceAssignmentsCount": 0,
+   "downloadableResourcesCount": 194,
+   "rolePlaysCount": 0
+  },
+  "sections": [
+   {
+    "id": "2281624",
+    "title": "Front-End Web Development",
+    "description": "web development course introduction.",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12638830",
+      "title": "What You'll Get in This Course",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12638830",
+      "durationInSeconds": 188
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12685347",
+      "title": "Download the Course Syllabus",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12685347",
+      "durationInSeconds": 12
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12398824",
+      "title": "Download the 12 Rules to Learn to Code eBook [Latest Edition]",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12398824",
+      "durationInSeconds": 42
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "35001070",
+      "title": "Download the Required Software",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/35001070",
+      "durationInSeconds": 43
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12286980",
+      "title": "How Does the Internet Actually Work?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12286980",
+      "durationInSeconds": 327
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12286990",
+      "title": "How Do Websites Actually Work?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12286990",
+      "durationInSeconds": 502
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "13268600",
+      "title": "How to Get the Most Out of the Course",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/13268600",
+      "durationInSeconds": 573
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17104604",
+      "title": "How to Get Help When You're Stuck",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17104604",
+      "durationInSeconds": 399
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12398844",
+      "title": "Pathfinder",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12398844",
+      "durationInSeconds": 143
+     }
+    ]
+   },
+   {
+    "id": "2881334",
+    "title": "Introduction to HTML",
+    "description": "Learn about HTML the fundamentals of web development",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "37390282",
+      "title": "A Note About 2023 Course Updates",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37390282",
+      "durationInSeconds": 36
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37348056",
+      "title": "What is HTML?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37348056",
+      "durationInSeconds": 258
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37348782",
+      "title": "How to Download the Course Resources",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37348782",
+      "durationInSeconds": 163
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37348070",
+      "title": "HTML Heading Elements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37348070",
+      "durationInSeconds": 864
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37348656",
+      "title": "HTML Paragraph Elements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37348656",
+      "durationInSeconds": 520
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37349664",
+      "title": "Self Closing Tags",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349664",
+      "durationInSeconds": 700
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37349766",
+      "title": "[Project] Movie Ranking",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349766",
+      "durationInSeconds": 343
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "21523656",
+      "title": "How to Ace this Course",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/21523656",
+      "durationInSeconds": 84
+     }
+    ]
+   },
+   {
+    "id": "2881418",
+    "title": "Intermediate HTML",
+    "description": "intermediate HTML concepts",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37349778",
+      "title": "The List Element",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349778",
+      "durationInSeconds": 632
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37349804",
+      "title": "Nesting and Indentation",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349804",
+      "durationInSeconds": 849
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37349818",
+      "title": "Anchor Elements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349818",
+      "durationInSeconds": 645
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37349846",
+      "title": "Image Elements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349846",
+      "durationInSeconds": 497
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37349866",
+      "title": "[Project] Birthday Invite",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349866",
+      "durationInSeconds": 241
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966364",
+      "title": "Tip from Angela - Habit Building with the Calendar Trick",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966364",
+      "durationInSeconds": 172
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12399306",
+      "title": "Get Access to the Monthly App Brewery Newsletter",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12399306",
+      "durationInSeconds": 56
+     }
+    ]
+   },
+   {
+    "id": "8934410",
+    "title": "Multi-Page Websites",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37349942",
+      "title": "Computer File Paths",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349942",
+      "durationInSeconds": 1160
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37349924",
+      "title": "What are Webpages?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349924",
+      "durationInSeconds": 775
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37349876",
+      "title": "The HTML Boilerplate",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37349876",
+      "durationInSeconds": 773
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350000",
+      "title": "[Project] Portfolio Website",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350000",
+      "durationInSeconds": 514
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350028",
+      "title": "How to Host Your Website for Free with GitHub",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350028",
+      "durationInSeconds": 513
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350282",
+      "title": "Introduction to Capstone Projects",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350282",
+      "durationInSeconds": 306
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "37330378",
+      "title": "Instructions for Capstone Project 1 - Online Resume",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37330378",
+      "durationInSeconds": 142
+     }
+    ]
+   },
+   {
+    "id": "2881434",
+    "title": "Introduction to CSS",
+    "description": "introduction to styling websites with CSS",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37350296",
+      "title": "Why do we need CSS?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350296",
+      "durationInSeconds": 524
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350312",
+      "title": "How to add CSS",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350312",
+      "durationInSeconds": 919
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5860414",
+      "title": "CSS Quiz",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/5860414"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350332",
+      "title": "CSS Selectors",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350332",
+      "durationInSeconds": 1376
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350350",
+      "title": "[Project] Colour Vocab Website",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350350",
+      "durationInSeconds": 548
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966488",
+      "title": "Tip from Angela - Dealing with Distractions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966488",
+      "durationInSeconds": 148
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12399710",
+      "title": "Join the Student Community",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12399710",
+      "durationInSeconds": 39
+     }
+    ]
+   },
+   {
+    "id": "8934518",
+    "title": "CSS Properties",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37350376",
+      "title": "CSS Colours",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350376",
+      "durationInSeconds": 425
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350414",
+      "title": "Font Properties",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350414",
+      "durationInSeconds": 1286
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350424",
+      "title": "Inspecting CSS",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350424",
+      "durationInSeconds": 712
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350454",
+      "title": "The CSS Box Model - Margin, Padding and Border",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350454",
+      "durationInSeconds": 1245
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350494",
+      "title": "[Project] Motivational Poster Website",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350494",
+      "durationInSeconds": 457
+     }
+    ]
+   },
+   {
+    "id": "2881456",
+    "title": "Intermediate CSS",
+    "description": "Learn about CSS the fundamentals of web development",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37350528",
+      "title": "The Cascade - Specificity and Inheritance",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350528",
+      "durationInSeconds": 1528
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350562",
+      "title": "Combining CSS Selectors",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350562",
+      "durationInSeconds": 1392
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350588",
+      "title": "CSS Positioning",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350588",
+      "durationInSeconds": 1370
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37350652",
+      "title": "[Project] CSS Flag",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37350652",
+      "durationInSeconds": 1075
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966538",
+      "title": "Tip from Angela - Nothing Easy is Worth Doing!",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966538",
+      "durationInSeconds": 215
+     }
+    ]
+   },
+   {
+    "id": "8938674",
+    "title": "Advanced CSS",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37368052",
+      "title": "CSS Display",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368052",
+      "durationInSeconds": 690
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368102",
+      "title": "CSS Float",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368102",
+      "durationInSeconds": 699
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368124",
+      "title": "How to Create Responsive Websites",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368124",
+      "durationInSeconds": 1124
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368166",
+      "title": "Media Queries",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368166",
+      "durationInSeconds": 632
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368196",
+      "title": "[Project] Web Design Agency Website",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368196",
+      "durationInSeconds": 426
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966600",
+      "title": "Tip from Angela - How to Deal with Procrastination",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966600",
+      "durationInSeconds": 248
+     }
+    ]
+   },
+   {
+    "id": "8938726",
+    "title": "Flexbox",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37368230",
+      "title": "Display: Flex",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368230",
+      "durationInSeconds": 861
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368266",
+      "title": "Flex Direction",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368266",
+      "durationInSeconds": 823
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368332",
+      "title": "Flex Layout",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368332",
+      "durationInSeconds": 1162
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368390",
+      "title": "Flex Sizing",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368390",
+      "durationInSeconds": 1467
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368412",
+      "title": "[Project] Pricing Table",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368412",
+      "durationInSeconds": 608
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966772",
+      "title": "Tip from Angela - Building a Programming Habit",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966772",
+      "durationInSeconds": 167
+     }
+    ]
+   },
+   {
+    "id": "8938796",
+    "title": "Grid",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37368434",
+      "title": "Display: Grid",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368434",
+      "durationInSeconds": 895
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368474",
+      "title": "Grid Sizing",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368474",
+      "durationInSeconds": 1412
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368524",
+      "title": "Grid Placement",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368524",
+      "durationInSeconds": 1577
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37368588",
+      "title": "[Project] Mondrian Painting",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368588",
+      "durationInSeconds": 405
+     }
+    ]
+   },
+   {
+    "id": "8938818",
+    "title": "Bootstrap",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "37368626",
+      "title": "What is Bootstrap?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37368626",
+      "durationInSeconds": 935
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37388840",
+      "title": "Bootstrap Layout",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37388840",
+      "durationInSeconds": 1273
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37389818",
+      "title": "Bootstrap Components",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37389818",
+      "durationInSeconds": 1899
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37389824",
+      "title": "[Project] TinDog Startup Website",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37389824",
+      "durationInSeconds": 1882
+     }
+    ]
+   },
+   {
+    "id": "4659430",
+    "title": "Web Design School - Create a Website that People Love",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "19655686",
+      "title": "Introduction to Web Design",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/19655686",
+      "durationInSeconds": 235
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "19655720",
+      "title": "Understanding Colour Theory",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/19655720",
+      "durationInSeconds": 544
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "19655724",
+      "title": "Understanding Typography and How to Choose a Font",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/19655724",
+      "durationInSeconds": 628
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "19655714",
+      "title": "Manage ATTENTION with effective User Interface (UI) Design",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/19655714",
+      "durationInSeconds": 627
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "19655692",
+      "title": "User Experience (UX) Design",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/19655692",
+      "durationInSeconds": 819
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "19655710",
+      "title": "Web Design in Practice - Let's apply what we've learnt!",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/19655710",
+      "durationInSeconds": 1100
+     }
+    ]
+   },
+   {
+    "id": "8929730",
+    "title": "Capstone Project 2 - Personal Site",
+    "description": "",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "37331054",
+      "title": "Instructions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37331054",
+      "durationInSeconds": 128
+     }
+    ]
+   },
+   {
+    "id": "2884254",
+    "title": "Introduction to Javascript ES6",
+    "description": "Learn the latest syntax of Javascript ES6 for web development",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12371320",
+      "title": "Introduction to Javascript",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371320",
+      "durationInSeconds": 709
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371344",
+      "title": "Javascript Alerts - Adding Behaviour to Websites",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371344",
+      "durationInSeconds": 861
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371362",
+      "title": "Data Types",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371362",
+      "durationInSeconds": 246
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371610",
+      "title": "Javascript Variables",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371610",
+      "durationInSeconds": 575
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18126317",
+      "title": "Javascript Variables Exercise Start",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18126317",
+      "durationInSeconds": 168
+     },
+     {
+      "__typename": "CodingExercise",
+      "id": "4807193",
+      "title": "Javascript Variables Exercise",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4807193"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18126409",
+      "title": "Javascript Variables Exercise Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18126409",
+      "durationInSeconds": 208
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371642",
+      "title": "Naming and Naming Conventions for Javascript Variables",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371642",
+      "durationInSeconds": 429
+     },
+     {
+      "__typename": "Quiz",
+      "id": "4807177",
+      "title": "Javascript Variable Naming Quiz",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4807177"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371720",
+      "title": "String Concatenation",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371720",
+      "durationInSeconds": 187
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371744",
+      "title": "String Lengths and Retrieving the Number of Characters",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371744",
+      "durationInSeconds": 384
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371756",
+      "title": "Slicing and Extracting Parts of a String",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371756",
+      "durationInSeconds": 536
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371788",
+      "title": "Challenge: Changing Casing in Text",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371788",
+      "durationInSeconds": 219
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371812",
+      "title": "Challenge: Changing String Casing Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371812",
+      "durationInSeconds": 539
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371848",
+      "title": "Basic Arithmetic and the Modulo Operator in Javascript",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371848",
+      "durationInSeconds": 374
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371872",
+      "title": "Increment and Decrement Expressions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371872",
+      "durationInSeconds": 148
+     },
+     {
+      "__typename": "Quiz",
+      "id": "4415112",
+      "title": "Javascript Numbers Quiz",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4415112"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12371950",
+      "title": "Functions Part 1: Creating and Calling Functions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371950",
+      "durationInSeconds": 635
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12372000",
+      "title": "Functions Part 1 Challenge - The Karel Robot",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12372000",
+      "durationInSeconds": 548
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400088",
+      "title": "The Karel Chess Board Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400088",
+      "durationInSeconds": 18
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400112",
+      "title": "A Quick Note About the Next Lesson",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400112",
+      "durationInSeconds": 12
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12373850",
+      "title": "Functions Part 2: Parameters and Arguments",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373850",
+      "durationInSeconds": 592
+     },
+     {
+      "__typename": "CodingExercise",
+      "id": "4807840",
+      "title": "Life in Weeks Coding Exercise",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4807840"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18143204",
+      "title": "Life in Weeks Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18143204",
+      "durationInSeconds": 224
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12373868",
+      "title": "Functions Part 3: Outputs & Return Values",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373868",
+      "durationInSeconds": 676
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12373874",
+      "title": "Challenge: Create a BMI Calculator",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373874",
+      "durationInSeconds": 109
+     },
+     {
+      "__typename": "CodingExercise",
+      "id": "4394572",
+      "title": "BMI Calculator Challenge",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4394572"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12373890",
+      "title": "Challenge: BMI Calculator Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373890",
+      "durationInSeconds": 339
+     },
+     {
+      "__typename": "Quiz",
+      "id": "4561466",
+      "title": "JavaScript Functions Quiz",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4561466"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966816",
+      "title": "Tip from Angela - Set Your Expectations",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966816",
+      "durationInSeconds": 155
+     }
+    ]
+   },
+   {
+    "id": "2899680",
+    "title": "Intermediate Javascript",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12373892",
+      "title": "Random Number Generation in Javascript: Building a Love Calculator",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373892",
+      "durationInSeconds": 675
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12373964",
+      "title": "Control Statements: Using If-Else Conditionals & Logic",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373964",
+      "durationInSeconds": 288
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12373978",
+      "title": "Comparators and Equality",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373978",
+      "durationInSeconds": 171
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12373992",
+      "title": "Combining Comparators",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12373992",
+      "durationInSeconds": 166
+     },
+     {
+      "__typename": "CodingExercise",
+      "id": "4411856",
+      "title": "BMI Calculator Advanced (IF/ELSE)",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4411856"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18143246",
+      "title": "Introducing the Leap Year Code Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18143246",
+      "durationInSeconds": 256
+     },
+     {
+      "__typename": "CodingExercise",
+      "id": "4807956",
+      "title": "Leap Year Challenge Exercise",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4807956"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18143372",
+      "title": "Leap Year Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18143372",
+      "durationInSeconds": 183
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12374004",
+      "title": "Collections: Working with Javascript Arrays",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12374004",
+      "durationInSeconds": 541
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12374030",
+      "title": "Adding Elements and Intermediate Array Techniques",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12374030",
+      "durationInSeconds": 958
+     },
+     {
+      "__typename": "CodingExercise",
+      "id": "4808002",
+      "title": "Who's Buying Lunch? Code Challenge",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4808002"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18170350",
+      "title": "Who's Buying Lunch Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18170350",
+      "durationInSeconds": 223
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12374056",
+      "title": "Control Statements: While Loops",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12374056",
+      "durationInSeconds": 472
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400140",
+      "title": "Solution to the 99 Bottles Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400140",
+      "durationInSeconds": 45
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12374074",
+      "title": "Control Statements: For Loops",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12374074",
+      "durationInSeconds": 370
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18143224",
+      "title": "Introducing the Fibonacci Code Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18143224",
+      "durationInSeconds": 397
+     },
+     {
+      "__typename": "CodingExercise",
+      "id": "4411846",
+      "title": "The Fibonacci Exercise",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/4411846"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18143228",
+      "title": "Fibonacci Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18143228",
+      "durationInSeconds": 496
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966864",
+      "title": "Tip from Angela - Retrieval is How You Learn",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966864",
+      "durationInSeconds": 172
+     }
+    ]
+   },
+   {
+    "id": "2905844",
+    "title": "The Document Object Model (DOM)",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12374106",
+      "title": "Adding Javascript to Websites",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12374106",
+      "durationInSeconds": 644
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12374120",
+      "title": "Introduction to the Document Object Model (DOM)",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12374120",
+      "durationInSeconds": 748
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400324",
+      "title": "Solution to the DOM Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400324",
+      "durationInSeconds": 4
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383788",
+      "title": "Selecting HTML Elements with Javascript",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383788",
+      "durationInSeconds": 857
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383818",
+      "title": "Manipulating and Changing Styles of HTML Elements with Javascript",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383818",
+      "durationInSeconds": 301
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383850",
+      "title": "The Separation of Concerns: Structure vs Style vs Behaviour",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383850",
+      "durationInSeconds": 357
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383870",
+      "title": "Text Manipulation and the Text Content Property",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383870",
+      "durationInSeconds": 157
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383884",
+      "title": "Manipulating HTML Element Attributes",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383884",
+      "durationInSeconds": 147
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966874",
+      "title": "Tip from Angela - The 20 Minute Method",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966874",
+      "durationInSeconds": 159
+     }
+    ]
+   },
+   {
+    "id": "2905860",
+    "title": "Boss Level Challenge 1 - The Dicee Game",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12383900",
+      "title": "Challenge: The Dicee Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383900",
+      "durationInSeconds": 134
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400466",
+      "title": "Dicee Challenge Step 0 - Download the Skeleton Project",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400466",
+      "durationInSeconds": 7
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400506",
+      "title": "Dicee Challenge Step 1 - Create an External Javascript File",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400506",
+      "durationInSeconds": 3
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400562",
+      "title": "Dicee Challenge Step 2 - Add Dice Images",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400562",
+      "durationInSeconds": 6
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400574",
+      "title": "Dicee Challenge Step 3 - Create a Random Number",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400574",
+      "durationInSeconds": 9
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400578",
+      "title": "Dicee Challenge Step 4 - Change the <img>  to a Random Dice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400578",
+      "durationInSeconds": 14
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400594",
+      "title": "Dicee Challenge Step 5 - Change both <img> Elements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400594",
+      "durationInSeconds": 2
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400606",
+      "title": "Dicee Challenge Step 6 - Change the Title to Display a Winner",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400606",
+      "durationInSeconds": 15
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383908",
+      "title": "The Solution to the Dicee Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383908",
+      "durationInSeconds": 883
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400628",
+      "title": "Download the Completed Website",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400628",
+      "durationInSeconds": 7
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17966986",
+      "title": "Tip from Angela - Learning Before you Eat",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17966986",
+      "durationInSeconds": 126
+     }
+    ]
+   },
+   {
+    "id": "2905850",
+    "title": "Advanced Javascript and DOM Manipulation",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12383928",
+      "title": "What We'll Make: Drum Kit",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383928",
+      "durationInSeconds": 79
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12409852",
+      "title": "Download the Starting Files",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12409852",
+      "durationInSeconds": 7
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383942",
+      "title": "Adding Event Listeners to a Button",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383942",
+      "durationInSeconds": 869
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383962",
+      "title": "Higher Order Functions and Passing Functions as Arguments",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383962",
+      "durationInSeconds": 760
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400686",
+      "title": "Higher Order Function Challenge Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400686",
+      "durationInSeconds": 8
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12383968",
+      "title": "How to Play Sounds on a Website",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12383968",
+      "durationInSeconds": 671
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384090",
+      "title": "How to Use Switch Statements in Javascript",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384090",
+      "durationInSeconds": 322
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384034",
+      "title": "A Deeper Understanding of Javascript Objects",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384034",
+      "durationInSeconds": 724
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384070",
+      "title": "Objects, their Methods and the Dot Notation",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384070",
+      "durationInSeconds": 389
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "13487950",
+      "title": "A Quick Note About the Next Lesson",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/13487950",
+      "durationInSeconds": 14
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384106",
+      "title": "Using Keyboard Event Listeners to Check for Key Presses",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384106",
+      "durationInSeconds": 457
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384168",
+      "title": "Understanding Callbacks and How to Respond to Events",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384168",
+      "durationInSeconds": 695
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384170",
+      "title": "Adding Animation to Websites",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384170",
+      "durationInSeconds": 511
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12409876",
+      "title": "Download the Completed Website",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12409876",
+      "durationInSeconds": 9
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967012",
+      "title": "Tip from Angela - Dealing with Lack of Progress",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967012",
+      "durationInSeconds": 188
+     }
+    ]
+   },
+   {
+    "id": "2905852",
+    "title": "jQuery",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12384172",
+      "title": "What is jQuery?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384172",
+      "durationInSeconds": 224
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384174",
+      "title": "How to Incorporate jQuery into Websites",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384174",
+      "durationInSeconds": 548
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384184",
+      "title": "How Minification Works to Reduce File Size",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384184",
+      "durationInSeconds": 238
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384192",
+      "title": "Selecting Elements with jQuery",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384192",
+      "durationInSeconds": 121
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384196",
+      "title": "Manipulating Styles with jQuery",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384196",
+      "durationInSeconds": 313
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384208",
+      "title": "Manipulating Text with jQuery",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384208",
+      "durationInSeconds": 216
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384214",
+      "title": "Manipulating Attributes with jQuery",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384214",
+      "durationInSeconds": 224
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384224",
+      "title": "Adding Event Listeners with jQuery",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384224",
+      "durationInSeconds": 467
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384230",
+      "title": "Adding and Removing Elements with jQuery",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384230",
+      "durationInSeconds": 178
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384236",
+      "title": "Website Animations with jQuery",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384236",
+      "durationInSeconds": 493
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967042",
+      "title": "Tip from Angela - Mixing Knowledge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967042",
+      "durationInSeconds": 140
+     }
+    ]
+   },
+   {
+    "id": "2905856",
+    "title": "Boss Level Challenge 2 - The Simon Game",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12384246",
+      "title": "What You'll Make: The Simon Game",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384246",
+      "durationInSeconds": 60
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664256",
+      "title": "Play the Game",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664256",
+      "durationInSeconds": 6
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12407762",
+      "title": "Step 0 - Download the Starting Files",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12407762",
+      "durationInSeconds": 30
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12407700",
+      "title": "Step 1 - Add Javascript and jQuery",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12407700",
+      "durationInSeconds": 25
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12639986",
+      "title": "Step 1 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12639986",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12407832",
+      "title": "Step 2 - Create A New Pattern",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12407832",
+      "durationInSeconds": 49
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12640100",
+      "title": "Step 2 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12640100",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12643388",
+      "title": "Step 3 - Show the Sequence to the User with Animations and Sounds",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12643388",
+      "durationInSeconds": 23
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664292",
+      "title": "Step 3 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664292",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12640242",
+      "title": "Step 4 - Check Which Button is Pressed",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12640242",
+      "durationInSeconds": 47
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664296",
+      "title": "Step 4 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664296",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12652760",
+      "title": "Step 5 - Add Sounds to Button Clicks",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12652760",
+      "durationInSeconds": 22
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664298",
+      "title": "Step 5 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664298",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12653170",
+      "title": "Step 6 - Add Animations to User Clicks",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12653170",
+      "durationInSeconds": 26
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664300",
+      "title": "Step 6 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664300",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12653348",
+      "title": "Step 7 - Start the Game",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12653348",
+      "durationInSeconds": 46
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664304",
+      "title": "Step 7 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664304",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12640450",
+      "title": "Step 8 - Check the User's Answer Against the Game Sequence8",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12640450",
+      "durationInSeconds": 75
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664306",
+      "title": "Step 8 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664306",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12653842",
+      "title": "Step 9 - Game Over",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12653842",
+      "durationInSeconds": 22
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664308",
+      "title": "Step 9 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664308",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664182",
+      "title": "Step 10 - Restart the Game",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664182",
+      "durationInSeconds": 7
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664312",
+      "title": "Step 10 - Answer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664312",
+      "durationInSeconds": 29
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12664354",
+      "title": "Download the Completed Project Code",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12664354",
+      "durationInSeconds": 20
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967152",
+      "title": "Tip from Angela - Dealing with Frustration",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967152",
+      "durationInSeconds": 151
+     }
+    ]
+   },
+   {
+    "id": "2905854",
+    "title": "The Unix Command Line",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12371166",
+      "title": "Install Git Bash on Windows",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12371166",
+      "durationInSeconds": 166
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384360",
+      "title": "Understanding the Command Line. Long Live the Command Line!",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384360",
+      "durationInSeconds": 325
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384404",
+      "title": "Command Line Techniques and Directory Navigation",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384404",
+      "durationInSeconds": 584
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384438",
+      "title": "Creating, Opening, and Removing Files through the Command Line",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384438",
+      "durationInSeconds": 518
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967188",
+      "title": "Tip from Angela - Sleep is My Secret Weapon",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967188",
+      "durationInSeconds": 228
+     }
+    ]
+   },
+   {
+    "id": "2905922",
+    "title": "Backend Web Development",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12407820",
+      "title": "Backend Web Development Explained",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12407820",
+      "durationInSeconds": 913
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "37702170",
+      "title": "Backend Tools and Technologies - Which one to learn?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/37702170",
+      "durationInSeconds": 340
+     }
+    ]
+   },
+   {
+    "id": "2905868",
+    "title": "Node.js",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12384268",
+      "title": "What is Node.js?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384268",
+      "durationInSeconds": 639
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400776",
+      "title": "Install Node.js on Mac",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400776",
+      "durationInSeconds": 35
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12400782",
+      "title": "Install Node.js on Windows",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12400782",
+      "durationInSeconds": 26
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38126452",
+      "title": "Using Node.js",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38126452",
+      "durationInSeconds": 503
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384326",
+      "title": "How to Use the Native Node Modules",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384326",
+      "durationInSeconds": 732
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "48853823",
+      "title": "A note about the next lesson",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/48853823",
+      "durationInSeconds": 14
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384340",
+      "title": "The NPM Package Manager and Installing External Node Modules",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384340",
+      "durationInSeconds": 981
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38126546",
+      "title": "[Project] QR Code Generator",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38126546",
+      "durationInSeconds": 949
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18113055",
+      "title": "Tip from Angela - Step Up to the Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18113055",
+      "durationInSeconds": 74
+     }
+    ]
+   },
+   {
+    "id": "2905870",
+    "title": "Express.js with Node.js",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12384462",
+      "title": "What is Express?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384462",
+      "durationInSeconds": 419
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384540",
+      "title": "Creating Our First Server with Express",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384540",
+      "durationInSeconds": 1295
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12384582",
+      "title": "HTTP Requests",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12384582",
+      "durationInSeconds": 1424
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38911684",
+      "title": "Postman",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911684",
+      "durationInSeconds": 1155
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38911596",
+      "title": "Introduction to Middlewares",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911596",
+      "durationInSeconds": 1105
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38911656",
+      "title": "Custom Middlewares",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911656",
+      "durationInSeconds": 1168
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38911668",
+      "title": "Secrets Access Project",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911668",
+      "durationInSeconds": 501
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967258",
+      "title": "Tip from Angela - How to Solidify Your Knowledge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967258",
+      "durationInSeconds": 175
+     }
+    ]
+   },
+   {
+    "id": "9310188",
+    "title": "EJS",
+    "description": "Learn to use the Templating engine for Express and Node",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "38911782",
+      "title": "What is EJS?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911782",
+      "durationInSeconds": 1374
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38911792",
+      "title": "EJS Tags",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911792",
+      "durationInSeconds": 1063
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38911796",
+      "title": "Passing Data to EJS Templates",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911796",
+      "durationInSeconds": 1005
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38911802",
+      "title": "EJS Partials and Layouts",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911802",
+      "durationInSeconds": 1088
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38911810",
+      "title": "Band Generator Project",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38911810",
+      "durationInSeconds": 721
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967358",
+      "title": "Tip from Angela - Location, Location, Location!",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967358",
+      "durationInSeconds": 126
+     }
+    ]
+   },
+   {
+    "id": "9214936",
+    "title": "Capstone Project - Create a Blog web application",
+    "description": "Build a todolist app using express, node and EJS",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "38516770",
+      "title": "Instructions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38516770",
+      "durationInSeconds": 196
+     }
+    ]
+   },
+   {
+    "id": "2902938",
+    "title": "Git, Github and Version Control",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12386072",
+      "title": "Introduction to Version Control and Git",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386072",
+      "durationInSeconds": 124
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12386660",
+      "title": "Version Control Using Git and the Command Line",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386660",
+      "durationInSeconds": 858
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12386668",
+      "title": "GitHub and Remote Repositories",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386668",
+      "durationInSeconds": 622
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12386672",
+      "title": "Gitignore",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386672",
+      "durationInSeconds": 659
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12386680",
+      "title": "Cloning",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386680",
+      "durationInSeconds": 568
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12386684",
+      "title": "Branching and Merging",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386684",
+      "durationInSeconds": 629
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "12386708",
+      "title": "Optional Git Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386708",
+      "durationInSeconds": 5
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12386696",
+      "title": "Forking and Pull Requests",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12386696",
+      "durationInSeconds": 917
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967280",
+      "title": "Tip from Angela - Spaced Repetition",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967280",
+      "durationInSeconds": 241
+     }
+    ]
+   },
+   {
+    "id": "9310222",
+    "title": "Application Programming Interfaces (APIs)",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "38912006",
+      "title": "Introduction to APIs",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38912006",
+      "durationInSeconds": 1167
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38912008",
+      "title": "Structuring API Requests",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38912008",
+      "durationInSeconds": 862
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38912014",
+      "title": "What is JSON?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38912014",
+      "durationInSeconds": 1076
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38912016",
+      "title": "Making Server-Side API Requests with Axios",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38912016",
+      "durationInSeconds": 1080
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38912024",
+      "title": "API Authentication",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38912024",
+      "durationInSeconds": 2265
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38912020",
+      "title": "REST APIs",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38912020",
+      "durationInSeconds": 1517
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38912028",
+      "title": "Secrets Project",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38912028",
+      "durationInSeconds": 721
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967488",
+      "title": "Tip from Angela - Use Accountability in your Favour",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967488",
+      "durationInSeconds": 176
+     }
+    ]
+   },
+   {
+    "id": "2905874",
+    "title": "Capstone Project - Use a Public API",
+    "description": "",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "38892394",
+      "title": "Instructions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/38892394",
+      "durationInSeconds": 136
+     }
+    ]
+   },
+   {
+    "id": "9439918",
+    "title": "Build Your Own API",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "39461822",
+      "title": "Building your own APIs",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/39461822",
+      "durationInSeconds": 1069
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "39461828",
+      "title": "Creating GET Routes",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/39461828",
+      "durationInSeconds": 1257
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "39461834",
+      "title": "Creating POST, PUT, and PATCH Routes",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/39461834",
+      "durationInSeconds": 876
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "39461844",
+      "title": "Creating the DELETE Route",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/39461844",
+      "durationInSeconds": 392
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "39461864",
+      "title": "Build your own API for a Blog",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/39461864",
+      "durationInSeconds": 894
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18113037",
+      "title": "Tip from Angela - How to Get a Job as Programmer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18113037",
+      "durationInSeconds": 126
+     }
+    ]
+   },
+   {
+    "id": "2905880",
+    "title": "Databases",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "40494138",
+      "title": "Databases Explained: SQL vs. NoSQL",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494138",
+      "durationInSeconds": 944
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967524",
+      "title": "Tip from Angela - When Life Gives You Lemons",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967524",
+      "durationInSeconds": 361
+     }
+    ]
+   },
+   {
+    "id": "2905882",
+    "title": "SQL",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12385674",
+      "title": "SQL Commands: CREATE Table and INSERT Data",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12385674",
+      "durationInSeconds": 828
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12385692",
+      "title": "SQL Commands: READ, SELECT, and WHERE",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12385692",
+      "durationInSeconds": 190
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12385714",
+      "title": "Updating Single Values and Adding Columns in SQL",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12385714",
+      "durationInSeconds": 282
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12385718",
+      "title": "SQL Commands: DELETE",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12385718",
+      "durationInSeconds": 92
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12385724",
+      "title": "Understanding SQL Relationships, Foreign Keys and Inner Joins",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12385724",
+      "durationInSeconds": 673
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967528",
+      "title": "Tip from Angela - Find All the Hard Working People",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967528",
+      "durationInSeconds": 121
+     }
+    ]
+   },
+   {
+    "id": "9448262",
+    "title": "PostgreSQL",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "40494144",
+      "title": "Introduction to Postgres",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494144",
+      "durationInSeconds": 490
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "39497140",
+      "title": "How to Install PostgreSQL and pgAdmin",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/39497140",
+      "durationInSeconds": 52
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494154",
+      "title": "Understand how to use keys, Postgres types and keywords",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494154",
+      "durationInSeconds": 631
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "40735610",
+      "title": "Flag Emojis on Windows ?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40735610",
+      "durationInSeconds": 33
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494164",
+      "title": "Use pgAdmin to CREATE a TABLE",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494164",
+      "durationInSeconds": 1025
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494176",
+      "title": "READ data from a Postgres database",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494176",
+      "durationInSeconds": 1388
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494186",
+      "title": "Query data using SELECT, WHERE, and LIKE",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494186",
+      "durationInSeconds": 1158
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494228",
+      "title": "UNIQUE and NOT NULL | Travel Tracker Part 1",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494228",
+      "durationInSeconds": 1130
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494240",
+      "title": "INSERT and add Data | Travel Tracker Part 2",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494240",
+      "durationInSeconds": 1032
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494256",
+      "title": "Travel Tracker Part 3",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494256",
+      "durationInSeconds": 685
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494260",
+      "title": "One to One Relationships & Inner Joins",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494260",
+      "durationInSeconds": 719
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494262",
+      "title": "One to Many Relationships",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494262",
+      "durationInSeconds": 803
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494274",
+      "title": "Many to Many Relationships & Aliases",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494274",
+      "durationInSeconds": 748
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494288",
+      "title": "The Family Travel Tracker",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494288",
+      "durationInSeconds": 2089
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494294",
+      "title": "How to update and delete data & tables",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494294",
+      "durationInSeconds": 1137
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "40494298",
+      "title": "Permalist Project",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40494298",
+      "durationInSeconds": 1799
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17967564",
+      "title": "Tip from Angela - Daily Routines",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17967564",
+      "durationInSeconds": 154
+     }
+    ]
+   },
+   {
+    "id": "9646732",
+    "title": "Capstone Project - Book Notes",
+    "description": "",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "40325688",
+      "title": "Instructions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/40325688",
+      "durationInSeconds": 132
+     }
+    ]
+   },
+   {
+    "id": "9989214",
+    "title": "Authentication and Security - Handling Credentials & Designing a Secure Login",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "41780520",
+      "title": "Introduction to Authentication",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780520",
+      "durationInSeconds": 341
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "41780530",
+      "title": "Level 1 - Registering Users with Email and Password",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780530",
+      "durationInSeconds": 1320
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "41780532",
+      "title": "Level 2 - Encryption and Hashing",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780532",
+      "durationInSeconds": 961
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "41780534",
+      "title": "How to Hack Passwords",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780534",
+      "durationInSeconds": 746
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "41780536",
+      "title": "Level 3 - How to Salt Passwords for Improved Encryption",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780536",
+      "durationInSeconds": 1131
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "41780540",
+      "title": "Managing Cookies and Sessions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780540",
+      "durationInSeconds": 2007
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "41780544",
+      "title": "Level 5 - Hide your Secrets with Environment Variables",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780544",
+      "durationInSeconds": 1037
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "41780550",
+      "title": "Set up your Google OAuth Credentials",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780550",
+      "durationInSeconds": 103
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "41780566",
+      "title": "Level 6 - OAuth: Implement \"Sign In with Google\"",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41780566",
+      "durationInSeconds": 1856
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "41790508",
+      "title": "Finish the app: let users submit secrets",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/41790508",
+      "durationInSeconds": 940
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18113039",
+      "title": "Tip from Angela - How to Work as a Freelancer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18113039",
+      "durationInSeconds": 97
+     }
+    ]
+   },
+   {
+    "id": "3998934",
+    "title": "React.js",
+    "description": "Learn to create React apps using Hooks and React Components.",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "17038306",
+      "title": "What is React?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038306",
+      "durationInSeconds": 448
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038570",
+      "title": "What we will make in this React module",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038570",
+      "durationInSeconds": 94
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038612",
+      "title": "Introduction to Code Sandbox and the Structure of the Module",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038612",
+      "durationInSeconds": 345
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "42757326",
+      "title": "[Optional] Local Development Setup",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/42757326",
+      "durationInSeconds": 104
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038636",
+      "title": "Introduction to JSX and Babel",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038636",
+      "durationInSeconds": 1019
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038694",
+      "title": "JSX Code Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038694",
+      "durationInSeconds": 450
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038702",
+      "title": "Javascript Expressions in JSX & ES6 Template Literals",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038702",
+      "durationInSeconds": 702
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038718",
+      "title": "Javascript Expressions in JSX Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038718",
+      "durationInSeconds": 514
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038724",
+      "title": "JSX Attributes & Styling React Elements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038724",
+      "durationInSeconds": 1018
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038734",
+      "title": "Inline Styling for React Elements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038734",
+      "durationInSeconds": 521
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038752",
+      "title": "React Styling Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038752",
+      "durationInSeconds": 599
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038762",
+      "title": "React Components",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038762",
+      "durationInSeconds": 947
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038778",
+      "title": "React Components Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038778",
+      "durationInSeconds": 301
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038790",
+      "title": "Javascript ES6 - Import, Export and Modules",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038790",
+      "durationInSeconds": 670
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038820",
+      "title": "Javascript ES6 Import, Export and Modules Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038820",
+      "durationInSeconds": 244
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038882",
+      "title": "Keeper App Project - Part 1 Challenge",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038882",
+      "durationInSeconds": 297
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17038904",
+      "title": "Keeper App Part 1 Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17038904",
+      "durationInSeconds": 847
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039094",
+      "title": "React Props",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039094",
+      "durationInSeconds": 1004
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039100",
+      "title": "React Props Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039100",
+      "durationInSeconds": 799
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039112",
+      "title": "React DevTools",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039112",
+      "durationInSeconds": 1039
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039130",
+      "title": "Mapping Data to Components",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039130",
+      "durationInSeconds": 620
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039144",
+      "title": "Mapping Data to Components​ Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039144",
+      "durationInSeconds": 1050
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039152",
+      "title": "Javascript ES6 Map/Filter/Reduce",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039152",
+      "durationInSeconds": 1221
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039196",
+      "title": "Javascript ES6 Arrow functions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039196",
+      "durationInSeconds": 596
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039230",
+      "title": "Keeper App Project - Part 2",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039230",
+      "durationInSeconds": 623
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039262",
+      "title": "React Conditional Rendering with the Ternary Operator & AND Operator",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039262",
+      "durationInSeconds": 1164
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039348",
+      "title": "Conditional Rendering Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039348",
+      "durationInSeconds": 393
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039392",
+      "title": "State in React - Declarative vs. Imperative Programming",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039392",
+      "durationInSeconds": 578
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039436",
+      "title": "React Hooks - useState",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039436",
+      "durationInSeconds": 1089
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039466",
+      "title": "useState Hook Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039466",
+      "durationInSeconds": 444
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039494",
+      "title": "Javascript ES6 Object & Array Destructuring",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039494",
+      "durationInSeconds": 1064
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039526",
+      "title": "Javascript ​ES6 Destructuring Challenge Solution",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039526",
+      "durationInSeconds": 348
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039530",
+      "title": "Event Handling in React",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039530",
+      "durationInSeconds": 670
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039540",
+      "title": "React Forms",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039540",
+      "durationInSeconds": 820
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039546",
+      "title": "Class Components vs. Functional Components",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039546",
+      "durationInSeconds": 384
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039564",
+      "title": "Changing Complex State",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039564",
+      "durationInSeconds": 1183
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039566",
+      "title": "Changing Complex State Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039566",
+      "durationInSeconds": 428
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039574",
+      "title": "Javascript ES6 Spread Operator",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039574",
+      "durationInSeconds": 658
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039594",
+      "title": "Javascript ES6 Spread Operator Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039594",
+      "durationInSeconds": 740
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039602",
+      "title": "Managing a Component Tree",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039602",
+      "durationInSeconds": 1357
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039614",
+      "title": "Managing a Component Tree Practice",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039614",
+      "durationInSeconds": 507
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039626",
+      "title": "Keeper App Project - Part 3",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039626",
+      "durationInSeconds": 1505
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "42762294",
+      "title": "Note about the Next Lesson - Packages and Imports",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/42762294",
+      "durationInSeconds": 50
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "17039638",
+      "title": "React Dependencies & Styling the Keeper App",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/17039638",
+      "durationInSeconds": 998
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "18113041",
+      "title": "Tip from Angela - How to Build Your Own Product",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/18113041",
+      "durationInSeconds": 134
+     }
+    ]
+   },
+   {
+    "id": "7583890",
+    "title": "Web3 Decentralised App (DApp) Development with the Internet Computer",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "31673262",
+      "title": "What is Web3?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673262",
+      "durationInSeconds": 458
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673276",
+      "title": "How does the Blockchain actually work?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673276",
+      "durationInSeconds": 1545
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673280",
+      "title": "What are DApps (Decentralised Apps) and how do you develop them?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673280",
+      "durationInSeconds": 558
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673284",
+      "title": "What is the Internet Computer (ICP)?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673284",
+      "durationInSeconds": 558
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "31678552",
+      "title": "Read Me!",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31678552",
+      "durationInSeconds": 40
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673380",
+      "title": "[Mac Users] Installation and Setup for Web3 Development",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673380",
+      "durationInSeconds": 423
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673386",
+      "title": "[Windows Users] Installation and Setup for Web3 Development",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673386",
+      "durationInSeconds": 765
+     }
+    ]
+   },
+   {
+    "id": "7583912",
+    "title": "Build Your First Defi (Decentralised Finance) DApp - DBANK",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "31673294",
+      "title": "What You'll Build - DBANK (Inspired by Compound)",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673294",
+      "durationInSeconds": 136
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673308",
+      "title": "Introduction to the Motoko Language",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673308",
+      "durationInSeconds": 756
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673312",
+      "title": "Motoko Functions and the Candid User Interface",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673312",
+      "durationInSeconds": 960
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673318",
+      "title": "Motoko Conditionals and Type Annotations",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673318",
+      "durationInSeconds": 334
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673322",
+      "title": "Query vs. Update Methods",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673322",
+      "durationInSeconds": 489
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673324",
+      "title": "Orthogonal Persistance",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673324",
+      "durationInSeconds": 483
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673326",
+      "title": "Tracking Time and Calculating Compound Interest",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673326",
+      "durationInSeconds": 1055
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5534428",
+      "title": "Motoko Language Quiz",
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/quiz/5534428"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673348",
+      "title": "Adding HTML and CSS to Create the Frontend for DBANK",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673348",
+      "durationInSeconds": 455
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673420",
+      "title": "Connecting the Motoko Backend to our JS Frontend",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673420",
+      "durationInSeconds": 1627
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "31678170",
+      "title": "Where to Get Help and Support for Development on the Internet Computer",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31678170",
+      "durationInSeconds": 21
+     }
+    ]
+   },
+   {
+    "id": "7583958",
+    "title": "Deploying to the ICP Live Blockchain",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "31673436",
+      "title": "What are Cycles and the ICP Token?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673436",
+      "durationInSeconds": 427
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "31678498",
+      "title": "How to Claim Free Cycles from Dfinity",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31678498",
+      "durationInSeconds": 163
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673470",
+      "title": "How to Deploy to the ICP Network",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673470",
+      "durationInSeconds": 183
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673484",
+      "title": "How to Convert ICP into Cycles?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673484",
+      "durationInSeconds": 357
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673536",
+      "title": "[Optional] How to Deploy a Static Website onto the ICP Blockchain for Hosting",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673536",
+      "durationInSeconds": 457
+     }
+    ]
+   },
+   {
+    "id": "7583966",
+    "title": "Building DApps on ICP with a React Frontend",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "31673556",
+      "title": "How to Configure a DFX Created Project to Use React",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673556",
+      "durationInSeconds": 685
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673582",
+      "title": "Storing Data on a Canister",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673582",
+      "durationInSeconds": 964
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673590",
+      "title": "Retrieving Data from a Canister",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673590",
+      "durationInSeconds": 718
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673596",
+      "title": "Deleting and Persistance",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673596",
+      "durationInSeconds": 995
+     }
+    ]
+   },
+   {
+    "id": "7583976",
+    "title": "Create Your Own Crypto Token",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "31673602",
+      "title": "Tokens and Coins: What are they and how are they used?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673602",
+      "durationInSeconds": 557
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673610",
+      "title": "Download and Configure the Skeleton Project",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673610",
+      "durationInSeconds": 370
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673630",
+      "title": "Using Motoko Hashmaps to Store Token Balances",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673630",
+      "durationInSeconds": 1174
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673638",
+      "title": "Showing the User's Token Balance on the Frontend",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673638",
+      "durationInSeconds": 838
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673650",
+      "title": "Creating the Faucet Functionality Using the Shared Keyword",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673650",
+      "durationInSeconds": 916
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673658",
+      "title": "Creating the Transfer Functionality",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673658",
+      "durationInSeconds": 1252
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673674",
+      "title": "Using the Transfer Functionality in the Faucet",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673674",
+      "durationInSeconds": 399
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673694",
+      "title": "Persisting Non-Stable Types Using the Pre- and Postupgrade Methods",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673694",
+      "durationInSeconds": 943
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673702",
+      "title": "What is the Internet Identity?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673702",
+      "durationInSeconds": 330
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673712",
+      "title": "Authenticating with the Internet Identity",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673712",
+      "durationInSeconds": 476
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673726",
+      "title": "[Optional] Live Deployment to Test Internet Identity Authentication",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673726",
+      "durationInSeconds": 1107
+     }
+    ]
+   },
+   {
+    "id": "7584012",
+    "title": "Minting NFTs and Building an NFT Marketplace like OpenSea",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "31673744",
+      "title": "What You'll Build - A Website to Mint, Buy and Sell NFTs",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673744",
+      "durationInSeconds": 623
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673750",
+      "title": "Minting NFTs",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673750",
+      "durationInSeconds": 1003
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673756",
+      "title": "Viewing the NFT on the Frontend",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673756",
+      "durationInSeconds": 1202
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673764",
+      "title": "Enabling the Minting Functionality on the Frontend",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673764",
+      "durationInSeconds": 1838
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673772",
+      "title": "Displaying Owned NFTs Using the React Router",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673772",
+      "durationInSeconds": 2199
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673780",
+      "title": "Listing NFTs for Sale",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673780",
+      "durationInSeconds": 2028
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673786",
+      "title": "Styling the Listed NFTs",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673786",
+      "durationInSeconds": 676
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673790",
+      "title": "Creating the \"Discover\" Page",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673790",
+      "durationInSeconds": 1357
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31673804",
+      "title": "Buying NFTs",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673804",
+      "durationInSeconds": 1922
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "31673812",
+      "title": "Join the $6 Million Dollar Supernova Hackathon",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/31673812",
+      "durationInSeconds": 17
+     }
+    ]
+   },
+   {
+    "id": "2951424",
+    "title": "Optional Module: Ask Angela Anything",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12614080",
+      "title": "AAA 1 - How to Soak in Programming Concepts and more...",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12614080",
+      "durationInSeconds": 2382
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12614090",
+      "title": "AAA 2 - Schedule for Learning to Code and more...",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12614090",
+      "durationInSeconds": 2348
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12614104",
+      "title": "AAA 3 - How to Start Freelancing and more...",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12614104",
+      "durationInSeconds": 1519
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "23664410",
+      "title": "AAA 4 - The Live AMA",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/23664410",
+      "durationInSeconds": 3592
+     }
+    ]
+   },
+   {
+    "id": "2908218",
+    "title": "Next Steps",
+    "description": "",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "12409976",
+      "title": "Vote for the Next Module!",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/12409976",
+      "durationInSeconds": 12
+     }
+    ]
+   },
+   {
+    "id": "12687011",
+    "title": "Bonus Lecture - Succeed in the Age of AI",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "53534825",
+      "title": "Bonus",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/the-complete-web-development-bootcamp/learn/lecture/53534825",
+      "durationInSeconds": 600
+     }
+    ]
+   }
+  ]
+ }
+}

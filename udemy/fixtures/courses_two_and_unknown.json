@@ -1,0 +1,891 @@
+[
+ {
+  "id": "433798",
+  "title": "Introduction To Python Programming",
+  "headline": "A Quick and Easy Intro to Python Programming",
+  "urlCourseLanding": "https://www.udemy.com/course/pythonforbeginnersintro",
+  "isFree": true,
+  "isPracticeTestCourse": false,
+  "hasCertificate": true,
+  "enrollable": true,
+  "locale": "en-US",
+  "level": "BEGINNER",
+  "durationInSeconds": 4251,
+  "publishedOn": "2015-03-02",
+  "updatedOn": "2024-07-21",
+  "learningOutcomes": [
+   "Master the fundamentals of Python programming, including variables, data types, and syntax",
+   "Develop the skills to write and run Python programs using an IDE or text editor",
+   "Gain proficiency in control flow, decision-making, and loops in Python",
+   "Learn essential data structures and algorithms in Python for problem-solving"
+  ],
+  "prerequisites": [
+   "No programming experience is required!",
+   "Access to a laptop, computer or mobile phone"
+  ],
+  "targetAudience": [
+   "Python beginners with no prior programming experience.",
+   "Individuals from non-technical backgrounds seeking to learn Python.",
+   "Professionals looking to acquire Python skills for career growth."
+  ],
+  "images": {
+   "px240x135": "https://img-c.udemycdn.com/course/240x135/433798_1de9_4.jpg",
+   "px750x422": "https://img-c.udemycdn.com/course/750x422/433798_1de9_4.jpg"
+  },
+  "rating": {
+   "average": 4.596035957336426,
+   "count": 77617
+  },
+  "enrollments": {
+   "count": 1082785
+  },
+  "badges": [],
+  "captions": [
+   {
+    "locale": "en-US",
+    "automaticallyGenerated": true,
+    "type": "CLOSED_CAPTION"
+   }
+  ],
+  "categories": [
+   {
+    "id": "288",
+    "name": "Development",
+    "url": "https://www.udemy.com/courses/development",
+    "subcategories": [
+     {
+      "id": "12",
+      "name": "Programming Languages",
+      "url": "https://www.udemy.com/courses/development/programming-languages"
+     }
+    ]
+   }
+  ],
+  "primaryTopic": {
+   "id": "7380",
+   "name": "Python",
+   "url": "https://www.udemy.com/topic/python"
+  },
+  "description": "<p>Are you interested in becoming a programmer? Perhaps Python has caught your attention? If you're looking for a quick brush-up or starting to learn Python for the first time, you're in the right place! </p><p>Let's begin our journey with one of the most beginner-friendly programming languages available today. Don't worry if you haven't coded before. By the end of this course, you'll be a Python pro!</p><p>Python is an amazing and user-friendly language to learn and use. It's fun and can be adapted for both small and large projects. Python significantly reduces development time, and it's generally faster to write code in Python compared to other languages. </p><p>This course will provide a comprehensive understanding of the key concepts of Python programming. You'll become a skilled Python programmer in no time!</p><p>This course serves as a one-stop-shop, covering everything you need to know to start with Python, and even includes some additional incentives. We'll begin by covering the basics of Python, including strings, variables, and an introduction to data types. From there, we'll move on to loops and conditions in Python. Later, we'll explore file manipulation and functions. By the end of the course, you'll have a solid foundation in Python.</p><p>I hope you're excited to dive into the world of Python with this course. So, what are you waiting for? Let's get started!</p>",
+  "isPublished": true,
+  "private": false,
+  "durationVideoContent": 4080,
+  "urlCourseTaking": "https://www.udemy.com/course/pythonforbeginnersintro/learn",
+  "urlAutoEnroll": "https://www.udemy.com/course/pythonforbeginnersintro/enroll",
+  "instructors": [
+   {
+    "id": "10260436",
+    "name": "Avinash Jain",
+    "url": "https://www.udemy.com/user/avinashjain5",
+    "images": {
+     "px50x50": "https://img-c.udemycdn.com/user/50x50/10260436_946b_6.jpg"
+    },
+    "averageRating": 4.50343656539917,
+    "courseCount": 11,
+    "learnerCount": 1229163,
+    "courseTopics": [
+     {
+      "id": "7380",
+      "name": "Python",
+      "url": "https://www.udemy.com/topic/python"
+     },
+     {
+      "id": "4692",
+      "name": "Automation",
+      "url": "https://www.udemy.com/topic/automation"
+     },
+     {
+      "id": "2146122",
+      "name": "LangChain",
+      "url": "https://www.udemy.com/topic/langchain"
+     }
+    ]
+   },
+   {
+    "id": "52310762",
+    "name": "The Codex",
+    "url": "https://www.udemy.com/user/thecodex",
+    "images": {
+     "px50x50": "https://img-c.udemycdn.com/user/50x50/52310762_220a.jpg"
+    },
+    "averageRating": 4.579146862030029,
+    "courseCount": 4,
+    "learnerCount": 1215651,
+    "courseTopics": []
+   }
+  ],
+  "owner": {
+   "id": "10260436",
+   "name": "Avinash Jain",
+   "url": "https://www.udemy.com/user/avinashjain5"
+  },
+  "topics": [
+   {
+    "id": "7380",
+    "name": "Python",
+    "url": "https://www.udemy.com/topic/python"
+   }
+  ],
+  "accreditations": null,
+  "promoVideo": {
+   "url": "https://mp4-c.udemycdn.com/2023-05-24_23-29-55-7360331714eb94ddfcb7b5987669c063/2/WebHD_720p.mp4?Expires=1796487511&Signature=LC8hLkl2BvOiJtOrNBIAhS1NA~gyzwq6UxzQ~PEIypf4loXeJHJh3tFtTiWFGgYw9C9FgS5e8SnEOj7GpSorn2x7ZZsxxz67mhd72EvlrxBrFv1rLrz3wpBNpxValtxhSI6kiix3n5EtornaxlqSpZh20tG0KNbq8o3f6Zm5C~r9XxwNldKdNWTHKDROEuOT16MBk4XrUVN08ThWwiJOxGwIlAwfwPZebdK1tB5DrGQ0Rhi1AWAykoHbc5if2hxjVTzBBDSCbnciCAGowUarg71xPdTwsOquPKEc6typGkW~~1a1GKKnO-lCRwvpe5Qv-US9XGEhPOe25ASCpmnSgQ__&Key-Pair-Id=KHMGN6WM4BDHN",
+   "expiresOn": 1796487511
+  },
+  "curriculum": {
+   "contentCounts": {
+    "lecturesCount": 22,
+    "quizzesCount": 0,
+    "practiceTestsCount": 0,
+    "practiceTestQuestionsCount": 0,
+    "codingExercisesCount": 1,
+    "practiceAssignmentsCount": 0,
+    "downloadableResourcesCount": 0,
+    "rolePlaysCount": 0
+   },
+   "sections": [
+    {
+     "id": "654628",
+     "title": "Up And Running With Python",
+     "description": "",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "38032726",
+       "title": "Welcome to the Course!",
+       "isPreviewable": true,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032726",
+       "durationInSeconds": 99
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "21351816",
+       "title": "Read this before starting the course!",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/21351816",
+       "durationInSeconds": 26
+      }
+     ]
+    },
+    {
+     "id": "9097822",
+     "title": "All The Basics (2023)",
+     "description": "",
+     "items": [
+      {
+       "__typename": "ArticleLecture",
+       "id": "44897387",
+       "title": "Getting Started with Python",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/44897387",
+       "durationInSeconds": 24
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38031988",
+       "title": "Variables and Multiple Assignment",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38031988",
+       "durationInSeconds": 220
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38031990",
+       "title": "Arithmetic Operators and Strings",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38031990",
+       "durationInSeconds": 356
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38031994",
+       "title": "Placeholders in Strings",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38031994",
+       "durationInSeconds": 280
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "38231788",
+       "title": "Exercises: Variables, Operators, Strings",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38231788",
+       "durationInSeconds": 39
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "38231802",
+       "title": "Solutions: Variables, Operators, Strings",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38231802",
+       "durationInSeconds": 20
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032000",
+       "title": "Introduction to Lists",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032000",
+       "durationInSeconds": 411
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032002",
+       "title": "Introduction to Dictionaries",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032002",
+       "durationInSeconds": 221
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032008",
+       "title": "Introduction to Tuples",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032008",
+       "durationInSeconds": 195
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "38231812",
+       "title": "Exercises - Lists, Dictionaries, Tuples",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38231812",
+       "durationInSeconds": 35
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "38231816",
+       "title": "Solutions: Lists, Dictionaries, Tuples",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38231816",
+       "durationInSeconds": 27
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032010",
+       "title": "Conditional Statements",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032010",
+       "durationInSeconds": 358
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032012",
+       "title": "For Loops",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032012",
+       "durationInSeconds": 308
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032014",
+       "title": "While Loops",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032014",
+       "durationInSeconds": 235
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032018",
+       "title": "Try and Except",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032018",
+       "durationInSeconds": 142
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032020",
+       "title": "Creating and Using Functions",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032020",
+       "durationInSeconds": 336
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032210",
+       "title": "Built-in Python Functions",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032210",
+       "durationInSeconds": 285
+      },
+      {
+       "__typename": "CodingExercise",
+       "id": "5944760",
+       "title": "Factorial Generator",
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/quiz/5944760"
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032214",
+       "title": "Object-Oriented Programming",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032214",
+       "durationInSeconds": 321
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "38032218",
+       "title": "Class Inheritance",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032218",
+       "durationInSeconds": 313
+      }
+     ]
+    },
+    {
+     "id": "654648",
+     "title": "Thank You!",
+     "description": "",
+     "items": [
+      {
+       "__typename": "ArticleLecture",
+       "id": "2493870",
+       "title": "What's next?",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/2493870",
+       "durationInSeconds": 0
+      }
+     ]
+    }
+   ]
+  }
+ },
+ null,
+ {
+  "id": "7261825",
+  "title": "Band Weaving with Rigid Heddle | From Beginner to Designer",
+  "headline": "Learn warp-face band weaving",
+  "urlCourseLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer",
+  "isFree": false,
+  "isPracticeTestCourse": false,
+  "hasCertificate": true,
+  "enrollable": true,
+  "locale": "en-US",
+  "level": "ALL_LEVELS",
+  "durationInSeconds": 8911,
+  "publishedOn": "2026-10-30",
+  "updatedOn": "2026-07-22",
+  "learningOutcomes": [
+   "Master full rigid heddle band weaving workflow from warping to finished accessory making",
+   "Read weaving pattern charts and create intricate patterned bands",
+   "Design original woven patterns independently without relying on pre-made templates",
+   "Produce durable handmade woven crafts including belts, keychains and decorative straps",
+   "Differentiate and apply plain weave, pick-up heddle and freehand pick-up weaving systems"
+  ],
+  "prerequisites": [
+   "No Prior Weaving Experience Required",
+   "Core Tools: rigid heddle, weaving yarn, basic weaving accessories(shuttle, warping pegs, tape measure, scissors, yarn needle)"
+  ],
+  "targetAudience": [
+   "Absolute total beginners with zero weaving experience",
+   "Rigid heddle weavers who only know basic plain weave",
+   "Fiber craft hobbyists & DIY handmade lovers",
+   "Handmade makers & small craft sellers",
+   "Folk textile & traditional craft enthusiasts",
+   "Textile designers & art creators"
+  ],
+  "images": {
+   "px240x135": "https://img-c.udemycdn.com/course/240x135/7261825_3f4a.jpg",
+   "px750x422": "https://img-c.udemycdn.com/course/750x422/7261825_3f4a.jpg"
+  },
+  "rating": {
+   "average": null,
+   "count": 0
+  },
+  "enrollments": {
+   "count": 2
+  },
+  "badges": [
+   {
+    "__typename": "NewBadge",
+    "name": "New"
+   }
+  ],
+  "captions": null,
+  "categories": [
+   {
+    "id": "274",
+    "name": "Lifestyle",
+    "url": "https://www.udemy.com/courses/lifestyle",
+    "subcategories": [
+     {
+      "id": "180",
+      "name": "Arts & Crafts",
+      "url": "https://www.udemy.com/courses/lifestyle/arts-and-crafts"
+     }
+    ]
+   }
+  ],
+  "primaryTopic": {
+   "id": "157150",
+   "name": "Textiles",
+   "url": "https://www.udemy.com/topic/textiles"
+  },
+  "description": "<p>Welcome to the complete rigid heddle warp-face band weaving master series, a step-by-step program built for absolute beginners, hobby crafters, and handmade accessory creators. This all-in-one training covers basic plain weave, specialized pick-up band weaving, and advanced creative pattern techniques, paired with exclusive downloadable pattern libraries for instant creation.</p><p>We start with core foundational knowledge: you will fully grasp the plain weave structure, the working principle of rigid heddles with holes and slits, and six practical threading tools plus stabilizing hacks to eliminate wobbly heddles during warp setup. Learn three flexible warp anchoring systems—portable backstrap loom, DIY table loom with basic clamps, and dedicated loom stand—to build a stable weaving station matching your space and budget. You’ll master manual warp preparation, pre-sort threads with masking tape to avoid tangles, select matching weft yarns, wind shuttles, and start neat, even-width woven bands from the very first pick.</p><p>Next, master essential daily weaving skills: consistent selvedge control, seamless weft splicing, texture creation with varying yarn thicknesses, weaving multiple small crafts on a single warp, and professional band finishing. Follow full project tutorials to craft tassel keychains, wearable woven belts, and durable custom shoelaces for daily use or handmade gifts.</p><p>Advance to pick-up weaving with a specialized pick-up heddle to make reversible two-tone decorative motifs like heart patterns. Then unlock creative advanced techniques using only standard rigid heddles, plus complete lessons on drafting your own original repeat patterns from scratch.</p><p>This course includes three printable pattern libraries: 100 band pattern drafts. Every operation is demonstrated in clear, concise video tutorials, with troubleshooting guidance for common tension and threading errors. No prior weaving experience or expensive equipment is required—by the end, you can independently design, weave, and sell unique sturdy warp-face bands.</p>",
+  "isPublished": true,
+  "private": false,
+  "durationVideoContent": 8856,
+  "urlCourseTaking": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn",
+  "urlAutoEnroll": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/enroll",
+  "instructors": [
+   {
+    "id": "320250695",
+    "name": "weavempower w",
+    "url": "https://www.udemy.com/user/weavempower",
+    "images": {
+     "px50x50": "https://img-c.udemycdn.com/user/50x50/320250695_0327_2.jpg"
+    },
+    "averageRating": 0,
+    "courseCount": 1,
+    "learnerCount": 2,
+    "courseTopics": [
+     {
+      "id": "157150",
+      "name": "Textiles",
+      "url": "https://www.udemy.com/topic/textiles"
+     }
+    ]
+   }
+  ],
+  "owner": {
+   "id": "320250695",
+   "name": "weavempower w",
+   "url": "https://www.udemy.com/user/weavempower"
+  },
+  "topics": [
+   {
+    "id": "157150",
+    "name": "Textiles",
+    "url": "https://www.udemy.com/topic/textiles"
+   }
+  ],
+  "accreditations": null,
+  "promoVideo": null,
+  "curriculum": {
+   "contentCounts": {
+    "lecturesCount": 42,
+    "quizzesCount": 0,
+    "practiceTestsCount": 0,
+    "practiceTestQuestionsCount": 0,
+    "codingExercisesCount": 0,
+    "practiceAssignmentsCount": 0,
+    "downloadableResourcesCount": 2,
+    "rolePlaysCount": 0
+   },
+   "sections": [
+    {
+     "id": "13499037",
+     "title": "Introduction",
+     "description": "Complete tool &amp; material breakdown: rigid heddle loom, yarn, shuttle, pegs, scissors, loom stand, backstrap setup",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57118653",
+       "title": "Tools Introduction",
+       "isPreviewable": true,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57118653",
+       "durationInSeconds": 364
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57134197",
+       "title": "See the Whole Process First",
+       "isPreviewable": true,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57134197",
+       "durationInSeconds": 669
+      }
+     ]
+    },
+    {
+     "id": "13499193",
+     "title": "Reading Patterns & Preparing the Warp",
+     "description": "In this section, you will learn how plain weave works, how to read weaving charts, prepare your warp, weave your first band, and turn your finished bands into useful handmade items.",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57119339",
+       "title": "Understanding Plain Weave",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57119339",
+       "durationInSeconds": 199
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57139023",
+       "title": "How to Read a Weaving Pattern",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57139023",
+       "durationInSeconds": 167
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57139839",
+       "title": "How to Prepare Warp Threads – Manual Method",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57139839",
+       "durationInSeconds": 240
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57139851",
+       "title": "Threading the Rigid Heddle",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57139851",
+       "durationInSeconds": 188
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57139855",
+       "title": "Helpful Threading Tips",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57139855",
+       "durationInSeconds": 162
+      }
+     ]
+    },
+    {
+     "id": "13503987",
+     "title": "Setting Up the Warp",
+     "description": "Learn three warp fixing setups: backstrap loom, DIY table loom and loom stand. Master tension control to make stable weaving stations and avoid defective bands.",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57140085",
+       "title": "Setting Up a Backstrap Loom",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140085",
+       "durationInSeconds": 68
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140089",
+       "title": "Turning a Table into a Loom",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140089",
+       "durationInSeconds": 304
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140093",
+       "title": "Using a Loom Stand",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140093",
+       "durationInSeconds": 423
+      }
+     ]
+    },
+    {
+     "id": "13504003",
+     "title": "Preparing the Weft & Starting to Weave",
+     "description": "Learn weft yarn selection, shuttle winding, and how to start an evenly sized woven band properly.",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57140119",
+       "title": "Choosing the Right Weft Yarn",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140119",
+       "durationInSeconds": 339
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140133",
+       "title": "Preparing the Weft",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140133",
+       "durationInSeconds": 138
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140135",
+       "title": "Starting Your First Band-Weave the starting section and establish an even width",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140135",
+       "durationInSeconds": 230
+      }
+     ]
+    },
+    {
+     "id": "13504127",
+     "title": "Helpful Weaving Techniques",
+     "description": "Master practical weaving skills including width control, weft splicing, texture creation, multi-project weaving on one warp and professional finishing methods.",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57140355",
+       "title": "Keeping an Even Band Width",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140355",
+       "durationInSeconds": 152
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140359",
+       "title": "Adding a New Weft Thread",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140359",
+       "durationInSeconds": 195
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140363",
+       "title": "Creative Effects with Different Weft Thicknesses",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140363",
+       "durationInSeconds": 213
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140367",
+       "title": "Making Multiple Projects from One Warp",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140367",
+       "durationInSeconds": 225
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140371",
+       "title": "Finishing Your Band",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140371",
+       "durationInSeconds": 240
+      }
+     ]
+    },
+    {
+     "id": "13504205",
+     "title": "Project Tutorials",
+     "description": "Follow step-by-step guides to craft practical finished works: tassel keychains, woven belts and sturdy custom shoelaces.",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57140517",
+       "title": "Keychain with Pompom",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140517",
+       "durationInSeconds": 559
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140519",
+       "title": "Woven Belt",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140519",
+       "durationInSeconds": 356
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57140521",
+       "title": "Shoelaces",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140521",
+       "durationInSeconds": 191
+      }
+     ]
+    },
+    {
+     "id": "13504321",
+     "title": "Plain Weave Band Pattern Library",
+     "description": "open the Pattern Library — for this level to practice with 36 ready-made patterns.",
+     "items": [
+      {
+       "__typename": "ArticleLecture",
+       "id": "57140909",
+       "title": "9 warps mini band patterns",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140909",
+       "durationInSeconds": 17
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "57140993",
+       "title": "33 warps band patterns",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140993",
+       "durationInSeconds": 14
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "57141209",
+       "title": "45 warps band patterns",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57141209",
+       "durationInSeconds": 12
+      }
+     ]
+    },
+    {
+     "id": "13509149",
+     "title": "Pattern Band Weaving with a Pick-up Heddle ｜ Foundation",
+     "description": "In this section, you will learn how to read pattern charts, prepare a pick-up heddle, select appropriate yarns, and weave your first decorative band.",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57161175",
+       "title": "Understanding Pattern Weaving with Pick-up Heddle",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57161175",
+       "durationInSeconds": 121
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57161245",
+       "title": "How to Read Pattern Charts",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57161245",
+       "durationInSeconds": 253
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57161261",
+       "title": "Choosing Warp Threads & Threading the Heddle",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57161261",
+       "durationInSeconds": 150
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57161271",
+       "title": "Principles for Choosing Weft Yarns",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57161271",
+       "durationInSeconds": 167
+      }
+     ]
+    },
+    {
+     "id": "13509669",
+     "title": "Pattern Band Weaving with a Pick-up Heddle ｜ Practice",
+     "description": "Weave Your Very First Pick-up Pattern Band",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57163853",
+       "title": "Starting a Pattern Band",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57163853",
+       "durationInSeconds": 216
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57163895",
+       "title": "Pick-up Weaving: A Heart Motif Example",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57163895",
+       "durationInSeconds": 233
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "57163959",
+       "title": "Pattern Library — 7 pick up warps pattern",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57163959",
+       "durationInSeconds": 2
+      }
+     ]
+    },
+    {
+     "id": "13511841",
+     "title": "Design Your Own Patterns",
+     "description": "learn to design original patterns by yourself",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57173227",
+       "title": "Designing Plain Weave Patterns",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173227",
+       "durationInSeconds": 214
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "57173985",
+       "title": "Design Sheet for Plain Weave Band Patterns",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173985",
+       "durationInSeconds": 2
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57173233",
+       "title": "Designing Pick-up Heddle Patterns",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173233",
+       "durationInSeconds": 279
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "57178081",
+       "title": "Design Sheet for Pick-Up Patterns",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57178081",
+       "durationInSeconds": 2
+      }
+     ]
+    },
+    {
+     "id": "13511849",
+     "title": "Advanced Techniques-Using Plain Weave Rigid Heddle to Make Patterns",
+     "description": "build more complex patterns with plain weave rigid heddle and design patterns",
+     "items": [
+      {
+       "__typename": "VideoLecture",
+       "id": "57176529",
+       "title": "the Principle of Alternating Warp Pick-Up",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57176529",
+       "durationInSeconds": 551
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57173303",
+       "title": "the weaving workflow for the Alternating Warp Pick-Up technique",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173303",
+       "durationInSeconds": 154
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57173257",
+       "title": "Designing Patterns with the Alternating Color Warp Method",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173257",
+       "durationInSeconds": 272
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "57177989",
+       "title": "alternating warp pick-up pattern design sheet",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57177989",
+       "durationInSeconds": 2
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57176555",
+       "title": "the Principle and Design Method of 2-over-1 Pick-Up Technique",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57176555",
+       "durationInSeconds": 405
+      },
+      {
+       "__typename": "VideoLecture",
+       "id": "57176547",
+       "title": "the Workflow of2-over-1 Pick-Up",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57176547",
+       "durationInSeconds": 219
+      },
+      {
+       "__typename": "ArticleLecture",
+       "id": "57176649",
+       "title": "2-over-1 pick-up pattern design sheet",
+       "isPreviewable": false,
+       "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57176649",
+       "durationInSeconds": 4
+      }
+     ]
+    }
+   ]
+  }
+ }
+]

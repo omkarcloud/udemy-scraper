@@ -1,0 +1,350 @@
+{
+ "id": "433798",
+ "title": "Introduction To Python Programming",
+ "headline": "A Quick and Easy Intro to Python Programming",
+ "urlCourseLanding": "https://www.udemy.com/course/pythonforbeginnersintro",
+ "isFree": true,
+ "isPracticeTestCourse": false,
+ "hasCertificate": true,
+ "enrollable": true,
+ "locale": "en-US",
+ "level": "BEGINNER",
+ "durationInSeconds": 4251,
+ "publishedOn": "2015-03-02",
+ "updatedOn": "2024-07-21",
+ "learningOutcomes": [
+  "Master the fundamentals of Python programming, including variables, data types, and syntax",
+  "Develop the skills to write and run Python programs using an IDE or text editor",
+  "Gain proficiency in control flow, decision-making, and loops in Python",
+  "Learn essential data structures and algorithms in Python for problem-solving"
+ ],
+ "prerequisites": [
+  "No programming experience is required!",
+  "Access to a laptop, computer or mobile phone"
+ ],
+ "targetAudience": [
+  "Python beginners with no prior programming experience.",
+  "Individuals from non-technical backgrounds seeking to learn Python.",
+  "Professionals looking to acquire Python skills for career growth."
+ ],
+ "images": {
+  "px240x135": "https://img-c.udemycdn.com/course/240x135/433798_1de9_4.jpg",
+  "px750x422": "https://img-c.udemycdn.com/course/750x422/433798_1de9_4.jpg"
+ },
+ "rating": {
+  "average": 4.596035957336426,
+  "count": 77617
+ },
+ "enrollments": {
+  "count": 1082785
+ },
+ "badges": [],
+ "captions": [
+  {
+   "locale": "en-US",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  }
+ ],
+ "categories": [
+  {
+   "id": "288",
+   "name": "Development",
+   "url": "https://www.udemy.com/courses/development",
+   "subcategories": [
+    {
+     "id": "12",
+     "name": "Programming Languages",
+     "url": "https://www.udemy.com/courses/development/programming-languages"
+    }
+   ]
+  }
+ ],
+ "primaryTopic": {
+  "id": "7380",
+  "name": "Python",
+  "url": "https://www.udemy.com/topic/python"
+ },
+ "description": "<p>Are you interested in becoming a programmer? Perhaps Python has caught your attention? If you're looking for a quick brush-up or starting to learn Python for the first time, you're in the right place! </p><p>Let's begin our journey with one of the most beginner-friendly programming languages available today. Don't worry if you haven't coded before. By the end of this course, you'll be a Python pro!</p><p>Python is an amazing and user-friendly language to learn and use. It's fun and can be adapted for both small and large projects. Python significantly reduces development time, and it's generally faster to write code in Python compared to other languages. </p><p>This course will provide a comprehensive understanding of the key concepts of Python programming. You'll become a skilled Python programmer in no time!</p><p>This course serves as a one-stop-shop, covering everything you need to know to start with Python, and even includes some additional incentives. We'll begin by covering the basics of Python, including strings, variables, and an introduction to data types. From there, we'll move on to loops and conditions in Python. Later, we'll explore file manipulation and functions. By the end of the course, you'll have a solid foundation in Python.</p><p>I hope you're excited to dive into the world of Python with this course. So, what are you waiting for? Let's get started!</p>",
+ "isPublished": true,
+ "private": false,
+ "durationVideoContent": 4080,
+ "urlCourseTaking": "https://www.udemy.com/course/pythonforbeginnersintro/learn",
+ "urlAutoEnroll": "https://www.udemy.com/course/pythonforbeginnersintro/enroll",
+ "instructors": [
+  {
+   "id": "10260436",
+   "name": "Avinash Jain",
+   "url": "https://www.udemy.com/user/avinashjain5",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/10260436_946b_6.jpg"
+   },
+   "averageRating": 4.50343656539917,
+   "courseCount": 11,
+   "learnerCount": 1229163,
+   "courseTopics": [
+    {
+     "id": "7380",
+     "name": "Python",
+     "url": "https://www.udemy.com/topic/python"
+    },
+    {
+     "id": "4692",
+     "name": "Automation",
+     "url": "https://www.udemy.com/topic/automation"
+    },
+    {
+     "id": "2146122",
+     "name": "LangChain",
+     "url": "https://www.udemy.com/topic/langchain"
+    }
+   ]
+  },
+  {
+   "id": "52310762",
+   "name": "The Codex",
+   "url": "https://www.udemy.com/user/thecodex",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/52310762_220a.jpg"
+   },
+   "averageRating": 4.579146862030029,
+   "courseCount": 4,
+   "learnerCount": 1215651,
+   "courseTopics": []
+  }
+ ],
+ "owner": {
+  "id": "10260436",
+  "name": "Avinash Jain",
+  "url": "https://www.udemy.com/user/avinashjain5"
+ },
+ "topics": [
+  {
+   "id": "7380",
+   "name": "Python",
+   "url": "https://www.udemy.com/topic/python"
+  }
+ ],
+ "accreditations": null,
+ "promoVideo": {
+  "url": "https://mp4-c.udemycdn.com/2023-05-24_23-29-55-7360331714eb94ddfcb7b5987669c063/2/WebHD_720p.mp4?Expires=1796487510&Signature=gSpBOLh0xP2tU~wvHxV31sm6yil03sopocRQdJYkK0S57m2WNjGGmHPZ0nX63x0-SePzqZ1N-zicPoZ-D9Q2eDU6pkw9BjPiIhiX971eUUHBVu1qubMxJlXyAp7JreEYzctmDcZ3AdU0lgJLbSzfsroDhxJKbeAkFvQmvDNpd6xxpq9A1BiBr1H1Uz7V30V5xfx1i6fqFx-H0ubSCOOijPrqX6RCswpGwkVYCVd0FtLFYvH4PaUpnVTeueLuVFi7jmg9v3qt1z0OtNZ2ouFbkH1UglldC82iv~SEhSoK2MqdIa7aUf2PeNNm6Gm6o3sJIHf7nXyOc1gWGd8HRtW60w__&Key-Pair-Id=KHMGN6WM4BDHN",
+  "expiresOn": 1796487510
+ },
+ "curriculum": {
+  "contentCounts": {
+   "lecturesCount": 22,
+   "quizzesCount": 0,
+   "practiceTestsCount": 0,
+   "practiceTestQuestionsCount": 0,
+   "codingExercisesCount": 1,
+   "practiceAssignmentsCount": 0,
+   "downloadableResourcesCount": 0,
+   "rolePlaysCount": 0
+  },
+  "sections": [
+   {
+    "id": "654628",
+    "title": "Up And Running With Python",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "38032726",
+      "title": "Welcome to the Course!",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032726",
+      "durationInSeconds": 99
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "21351816",
+      "title": "Read this before starting the course!",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/21351816",
+      "durationInSeconds": 26
+     }
+    ]
+   },
+   {
+    "id": "9097822",
+    "title": "All The Basics (2023)",
+    "description": "",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "44897387",
+      "title": "Getting Started with Python",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/44897387",
+      "durationInSeconds": 24
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38031988",
+      "title": "Variables and Multiple Assignment",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38031988",
+      "durationInSeconds": 220
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38031990",
+      "title": "Arithmetic Operators and Strings",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38031990",
+      "durationInSeconds": 356
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38031994",
+      "title": "Placeholders in Strings",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38031994",
+      "durationInSeconds": 280
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "38231788",
+      "title": "Exercises: Variables, Operators, Strings",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38231788",
+      "durationInSeconds": 39
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "38231802",
+      "title": "Solutions: Variables, Operators, Strings",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38231802",
+      "durationInSeconds": 20
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032000",
+      "title": "Introduction to Lists",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032000",
+      "durationInSeconds": 411
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032002",
+      "title": "Introduction to Dictionaries",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032002",
+      "durationInSeconds": 221
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032008",
+      "title": "Introduction to Tuples",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032008",
+      "durationInSeconds": 195
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "38231812",
+      "title": "Exercises - Lists, Dictionaries, Tuples",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38231812",
+      "durationInSeconds": 35
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "38231816",
+      "title": "Solutions: Lists, Dictionaries, Tuples",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38231816",
+      "durationInSeconds": 27
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032010",
+      "title": "Conditional Statements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032010",
+      "durationInSeconds": 358
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032012",
+      "title": "For Loops",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032012",
+      "durationInSeconds": 308
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032014",
+      "title": "While Loops",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032014",
+      "durationInSeconds": 235
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032018",
+      "title": "Try and Except",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032018",
+      "durationInSeconds": 142
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032020",
+      "title": "Creating and Using Functions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032020",
+      "durationInSeconds": 336
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032210",
+      "title": "Built-in Python Functions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032210",
+      "durationInSeconds": 285
+     },
+     {
+      "__typename": "CodingExercise",
+      "id": "5944760",
+      "title": "Factorial Generator",
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/quiz/5944760"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032214",
+      "title": "Object-Oriented Programming",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032214",
+      "durationInSeconds": 321
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "38032218",
+      "title": "Class Inheritance",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/38032218",
+      "durationInSeconds": 313
+     }
+    ]
+   },
+   {
+    "id": "654648",
+    "title": "Thank You!",
+    "description": "",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "2493870",
+      "title": "What's next?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/pythonforbeginnersintro/learn/lecture/2493870",
+      "durationInSeconds": 0
+     }
+    ]
+   }
+  ]
+ }
+}

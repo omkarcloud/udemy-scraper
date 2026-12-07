@@ -1,0 +1,112 @@
+[
+ {
+  "id": "7386",
+  "name": "Python GUI",
+  "url": "https://www.udemy.com/topic/python-gui",
+  "stats": {
+   "learnerCount": 705699
+  },
+  "groups": []
+ },
+ {
+  "id": "7384",
+  "name": "Python Game Development",
+  "url": "https://www.udemy.com/topic/python-game-development",
+  "stats": {
+   "learnerCount": 594745
+  },
+  "groups": []
+ },
+ {
+  "id": "7380",
+  "name": "Python",
+  "url": "https://www.udemy.com/topic/python",
+  "stats": {
+   "learnerCount": 50814796
+  },
+  "groups": [
+   {
+    "id": "518",
+    "name": "Programming Languages"
+   }
+  ]
+ },
+ {
+  "id": "155626",
+  "name": "Certified Entry-Level Python Programmer (PCEP)",
+  "url": "https://www.udemy.com/topic/certified-entry-level-python-programmer-pcep",
+  "stats": {
+   "learnerCount": 463651
+  },
+  "groups": [
+   {
+    "id": "520",
+    "name": "Certifications"
+   }
+  ]
+ },
+ {
+  "id": "155568",
+  "name": "Certified Professional in Python Programming (PCPP)",
+  "url": "https://www.udemy.com/topic/certified-professional-in-python-programming-pcpp",
+  "stats": {
+   "learnerCount": 223369
+  },
+  "groups": [
+   {
+    "id": "520",
+    "name": "Certifications"
+   }
+  ]
+ },
+ {
+  "id": "155566",
+  "name": "Certified Associate in Python Programming (PCAP)",
+  "url": "https://www.udemy.com/topic/certified-associate-in-python-programming-pcap",
+  "stats": {
+   "learnerCount": 203675
+  },
+  "groups": [
+   {
+    "id": "520",
+    "name": "Certifications"
+   }
+  ]
+ },
+ {
+  "id": "7394",
+  "name": "Python Security",
+  "url": "https://www.udemy.com/topic/python-security",
+  "stats": {
+   "learnerCount": 97017
+  },
+  "groups": []
+ },
+ {
+  "id": "7392",
+  "name": "Python Scripting",
+  "url": "https://www.udemy.com/topic/python-scripting",
+  "stats": {
+   "learnerCount": 961435
+  },
+  "groups": []
+ },
+ {
+  "id": "7390",
+  "name": "Python Network Programming",
+  "url": "https://www.udemy.com/topic/python-network-programming",
+  "stats": {
+   "learnerCount": 191834
+  },
+  "groups": []
+ },
+ {
+  "id": "7388",
+  "name": "Python Hacking",
+  "url": "https://www.udemy.com/topic/python-hacking",
+  "stats": {
+   "learnerCount": 610010
+  },
+  "groups": []
+ }
+]

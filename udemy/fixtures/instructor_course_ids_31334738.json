@@ -1,0 +1,100 @@
+{
+ "count": 8,
+ "next": "https://www.udemy.com/api-2.0/users/31334738/taught-profile-courses/?fields%5Bcourse%5D=id%2Cvisible_instructors&page=2&page_size=3",
+ "previous": null,
+ "results": [
+  {
+   "_class": "course",
+   "id": 6912949,
+   "visible_instructors": [
+    {
+     "_class": "user",
+     "id": 31334738,
+     "title": "Dr. Angela Yu, Developer and Lead Instructor",
+     "name": "Dr. Angela",
+     "display_name": "Dr. Angela Yu, Developer and Lead Instructor",
+     "job_title": "Developer and Lead Instructor",
+     "image_50x50": "https://img-c.udemycdn.com/user/50x50/31334738_a13c_3.jpg",
+     "image_100x100": "https://img-c.udemycdn.com/user/100x100/31334738_a13c_3.jpg",
+     "initials": "DY",
+     "url": "/user/4b4368a3-b5c8-4529-aa65-2056ec31f37e/"
+    }
+   ],
+   "predictive_score": null,
+   "relevancy_score": null,
+   "input_features": null,
+   "lecture_search_result": null,
+   "curriculum_lectures": [],
+   "order_in_results": null,
+   "curriculum_items": [],
+   "headline": "Learn Faster, Code Better, Achieve More",
+   "instructor_name": null
+  },
+  {
+   "_class": "course",
+   "id": 4367336,
+   "visible_instructors": [
+    {
+     "_class": "user",
+     "id": 31334738,
+     "title": "Dr. Angela Yu, Developer and Lead Instructor",
+     "name": "Dr. Angela",
+     "display_name": "Dr. Angela Yu, Developer and Lead Instructor",
+     "job_title": "Developer and Lead Instructor",
+     "image_50x50": "https://img-c.udemycdn.com/user/50x50/31334738_a13c_3.jpg",
+     "image_100x100": "https://img-c.udemycdn.com/user/100x100/31334738_a13c_3.jpg",
+     "initials": "DY",
+     "url": "/user/4b4368a3-b5c8-4529-aa65-2056ec31f37e/"
+    },
+    {
+     "_class": "user",
+     "id": 169413114,
+     "title": "웅진씽크빅 글로벌",
+     "name": "웅진씽크빅",
+     "display_name": "웅진씽크빅 글로벌",
+     "job_title": "미래 지향 교육을 선도하는 웅진씽크빅(Woongjin ThinkBig)",
+     "image_50x50": "https://img-c.udemycdn.com/user/50x50/169413114_7bf2_3.jpg",
+     "image_100x100": "https://img-c.udemycdn.com/user/100x100/169413114_7bf2_3.jpg",
+     "initials": "",
+     "url": "/user/ellie-yang-10/"
+    }
+   ],
+   "predictive_score": null,
+   "relevancy_score": null,
+   "input_features": null,
+   "lecture_search_result": null,
+   "curriculum_lectures": [],
+   "order_in_results": null,
+   "curriculum_items": [],
+   "headline": "전세계 130만명이 넘게 수강한 Python 수업! 데이터사이언스, 웹 개발, 크롤링, GUI 프로그래밍, 게임 등 Python을 통해 개발할 수 있는 모든 것을 다뤄보는 All-in-one 코스",
+   "instructor_name": null
+  },
+  {
+   "_class": "course",
+   "id": 2776760,
+   "visible_instructors": [
+    {
+     "_class": "user",
+     "id": 31334738,
+     "title": "Dr. Angela Yu, Developer and Lead Instructor",
+     "name": "Dr. Angela",
+     "display_name": "Dr. Angela Yu, Developer and Lead Instructor",
+     "job_title": "Developer and Lead Instructor",
+     "image_50x50": "https://img-c.udemycdn.com/user/50x50/31334738_a13c_3.jpg",
+     "image_100x100": "https://img-c.udemycdn.com/user/100x100/31334738_a13c_3.jpg",
+     "initials": "DY",
+     "url": "/user/4b4368a3-b5c8-4529-aa65-2056ec31f37e/"
+    }
+   ],
+   "predictive_score": null,
+   "relevancy_score": null,
+   "input_features": null,
+   "lecture_search_result": null,
+   "curriculum_lectures": [],
+   "order_in_results": null,
+   "curriculum_items": [],
+   "headline": "Master Python by building 100 projects in 100 days. Learn data science, automation, build websites, games and apps!",
+   "instructor_name": null
+  }
+ ]
+}

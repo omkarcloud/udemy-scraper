@@ -1,0 +1,78 @@
+[
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "angela yu"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "dr angela yu"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "angela"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "dr angela"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "ángela"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "angela hardy"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "ángela yu"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "ângela yu"
+  }
+ },
+ {
+  "item": {
+   "__typename": "SearchAutocompleteLogItem",
+   "phrase": "tom and angela hathaway"
+  }
+ },
+ {
+  "item": {
+   "__typename": "CourseInstructor",
+   "id": "31334738",
+   "name": "Dr. Angela Yu, Developer and Lead Instructor",
+   "url": "https://www.udemy.com/user/4b4368a3-b5c8-4529-aa65-2056ec31f37e",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/31334738_a13c_3.jpg"
+   }
+  }
+ },
+ {
+  "item": {
+   "__typename": "CourseInstructor",
+   "id": "73697358",
+   "name": "Angela Hardy",
+   "url": "https://www.udemy.com/user/angela-hardy-6",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/73697358_1da9.jpg"
+   }
+  }
+ }
+]

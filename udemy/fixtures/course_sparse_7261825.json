@@ -1,0 +1,538 @@
+{
+ "id": "7261825",
+ "title": "Band Weaving with Rigid Heddle | From Beginner to Designer",
+ "headline": "Learn warp-face band weaving",
+ "urlCourseLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer",
+ "isFree": false,
+ "isPracticeTestCourse": false,
+ "hasCertificate": true,
+ "enrollable": true,
+ "locale": "en-US",
+ "level": "ALL_LEVELS",
+ "durationInSeconds": 8911,
+ "publishedOn": "2026-10-30",
+ "updatedOn": "2026-07-22",
+ "learningOutcomes": [
+  "Master full rigid heddle band weaving workflow from warping to finished accessory making",
+  "Read weaving pattern charts and create intricate patterned bands",
+  "Design original woven patterns independently without relying on pre-made templates",
+  "Produce durable handmade woven crafts including belts, keychains and decorative straps",
+  "Differentiate and apply plain weave, pick-up heddle and freehand pick-up weaving systems"
+ ],
+ "prerequisites": [
+  "No Prior Weaving Experience Required",
+  "Core Tools: rigid heddle, weaving yarn, basic weaving accessories(shuttle, warping pegs, tape measure, scissors, yarn needle)"
+ ],
+ "targetAudience": [
+  "Absolute total beginners with zero weaving experience",
+  "Rigid heddle weavers who only know basic plain weave",
+  "Fiber craft hobbyists & DIY handmade lovers",
+  "Handmade makers & small craft sellers",
+  "Folk textile & traditional craft enthusiasts",
+  "Textile designers & art creators"
+ ],
+ "images": {
+  "px240x135": "https://img-c.udemycdn.com/course/240x135/7261825_3f4a.jpg",
+  "px750x422": "https://img-c.udemycdn.com/course/750x422/7261825_3f4a.jpg"
+ },
+ "rating": {
+  "average": null,
+  "count": 0
+ },
+ "enrollments": {
+  "count": 2
+ },
+ "badges": [
+  {
+   "__typename": "NewBadge",
+   "name": "New"
+  }
+ ],
+ "captions": null,
+ "categories": [
+  {
+   "id": "274",
+   "name": "Lifestyle",
+   "url": "https://www.udemy.com/courses/lifestyle",
+   "subcategories": [
+    {
+     "id": "180",
+     "name": "Arts & Crafts",
+     "url": "https://www.udemy.com/courses/lifestyle/arts-and-crafts"
+    }
+   ]
+  }
+ ],
+ "primaryTopic": {
+  "id": "157150",
+  "name": "Textiles",
+  "url": "https://www.udemy.com/topic/textiles"
+ },
+ "description": "<p>Welcome to the complete rigid heddle warp-face band weaving master series, a step-by-step program built for absolute beginners, hobby crafters, and handmade accessory creators. This all-in-one training covers basic plain weave, specialized pick-up band weaving, and advanced creative pattern techniques, paired with exclusive downloadable pattern libraries for instant creation.</p><p>We start with core foundational knowledge: you will fully grasp the plain weave structure, the working principle of rigid heddles with holes and slits, and six practical threading tools plus stabilizing hacks to eliminate wobbly heddles during warp setup. Learn three flexible warp anchoring systems—portable backstrap loom, DIY table loom with basic clamps, and dedicated loom stand—to build a stable weaving station matching your space and budget. You’ll master manual warp preparation, pre-sort threads with masking tape to avoid tangles, select matching weft yarns, wind shuttles, and start neat, even-width woven bands from the very first pick.</p><p>Next, master essential daily weaving skills: consistent selvedge control, seamless weft splicing, texture creation with varying yarn thicknesses, weaving multiple small crafts on a single warp, and professional band finishing. Follow full project tutorials to craft tassel keychains, wearable woven belts, and durable custom shoelaces for daily use or handmade gifts.</p><p>Advance to pick-up weaving with a specialized pick-up heddle to make reversible two-tone decorative motifs like heart patterns. Then unlock creative advanced techniques using only standard rigid heddles, plus complete lessons on drafting your own original repeat patterns from scratch.</p><p>This course includes three printable pattern libraries: 100 band pattern drafts. Every operation is demonstrated in clear, concise video tutorials, with troubleshooting guidance for common tension and threading errors. No prior weaving experience or expensive equipment is required—by the end, you can independently design, weave, and sell unique sturdy warp-face bands.</p>",
+ "isPublished": true,
+ "private": false,
+ "durationVideoContent": 8856,
+ "urlCourseTaking": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn",
+ "urlAutoEnroll": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/enroll",
+ "instructors": [
+  {
+   "id": "320250695",
+   "name": "weavempower w",
+   "url": "https://www.udemy.com/user/weavempower",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/320250695_0327_2.jpg"
+   },
+   "averageRating": 0,
+   "courseCount": 1,
+   "learnerCount": 2,
+   "courseTopics": [
+    {
+     "id": "157150",
+     "name": "Textiles",
+     "url": "https://www.udemy.com/topic/textiles"
+    }
+   ]
+  }
+ ],
+ "owner": {
+  "id": "320250695",
+  "name": "weavempower w",
+  "url": "https://www.udemy.com/user/weavempower"
+ },
+ "topics": [
+  {
+   "id": "157150",
+   "name": "Textiles",
+   "url": "https://www.udemy.com/topic/textiles"
+  }
+ ],
+ "accreditations": null,
+ "promoVideo": null,
+ "curriculum": {
+  "contentCounts": {
+   "lecturesCount": 42,
+   "quizzesCount": 0,
+   "practiceTestsCount": 0,
+   "practiceTestQuestionsCount": 0,
+   "codingExercisesCount": 0,
+   "practiceAssignmentsCount": 0,
+   "downloadableResourcesCount": 2,
+   "rolePlaysCount": 0
+  },
+  "sections": [
+   {
+    "id": "13499037",
+    "title": "Introduction",
+    "description": "Complete tool &amp; material breakdown: rigid heddle loom, yarn, shuttle, pegs, scissors, loom stand, backstrap setup",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57118653",
+      "title": "Tools Introduction",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57118653",
+      "durationInSeconds": 364
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57134197",
+      "title": "See the Whole Process First",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57134197",
+      "durationInSeconds": 669
+     }
+    ]
+   },
+   {
+    "id": "13499193",
+    "title": "Reading Patterns & Preparing the Warp",
+    "description": "In this section, you will learn how plain weave works, how to read weaving charts, prepare your warp, weave your first band, and turn your finished bands into useful handmade items.",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57119339",
+      "title": "Understanding Plain Weave",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57119339",
+      "durationInSeconds": 199
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57139023",
+      "title": "How to Read a Weaving Pattern",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57139023",
+      "durationInSeconds": 167
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57139839",
+      "title": "How to Prepare Warp Threads – Manual Method",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57139839",
+      "durationInSeconds": 240
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57139851",
+      "title": "Threading the Rigid Heddle",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57139851",
+      "durationInSeconds": 188
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57139855",
+      "title": "Helpful Threading Tips",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57139855",
+      "durationInSeconds": 162
+     }
+    ]
+   },
+   {
+    "id": "13503987",
+    "title": "Setting Up the Warp",
+    "description": "Learn three warp fixing setups: backstrap loom, DIY table loom and loom stand. Master tension control to make stable weaving stations and avoid defective bands.",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57140085",
+      "title": "Setting Up a Backstrap Loom",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140085",
+      "durationInSeconds": 68
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140089",
+      "title": "Turning a Table into a Loom",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140089",
+      "durationInSeconds": 304
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140093",
+      "title": "Using a Loom Stand",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140093",
+      "durationInSeconds": 423
+     }
+    ]
+   },
+   {
+    "id": "13504003",
+    "title": "Preparing the Weft & Starting to Weave",
+    "description": "Learn weft yarn selection, shuttle winding, and how to start an evenly sized woven band properly.",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57140119",
+      "title": "Choosing the Right Weft Yarn",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140119",
+      "durationInSeconds": 339
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140133",
+      "title": "Preparing the Weft",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140133",
+      "durationInSeconds": 138
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140135",
+      "title": "Starting Your First Band-Weave the starting section and establish an even width",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140135",
+      "durationInSeconds": 230
+     }
+    ]
+   },
+   {
+    "id": "13504127",
+    "title": "Helpful Weaving Techniques",
+    "description": "Master practical weaving skills including width control, weft splicing, texture creation, multi-project weaving on one warp and professional finishing methods.",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57140355",
+      "title": "Keeping an Even Band Width",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140355",
+      "durationInSeconds": 152
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140359",
+      "title": "Adding a New Weft Thread",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140359",
+      "durationInSeconds": 195
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140363",
+      "title": "Creative Effects with Different Weft Thicknesses",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140363",
+      "durationInSeconds": 213
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140367",
+      "title": "Making Multiple Projects from One Warp",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140367",
+      "durationInSeconds": 225
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140371",
+      "title": "Finishing Your Band",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140371",
+      "durationInSeconds": 240
+     }
+    ]
+   },
+   {
+    "id": "13504205",
+    "title": "Project Tutorials",
+    "description": "Follow step-by-step guides to craft practical finished works: tassel keychains, woven belts and sturdy custom shoelaces.",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57140517",
+      "title": "Keychain with Pompom",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140517",
+      "durationInSeconds": 559
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140519",
+      "title": "Woven Belt",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140519",
+      "durationInSeconds": 356
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57140521",
+      "title": "Shoelaces",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140521",
+      "durationInSeconds": 191
+     }
+    ]
+   },
+   {
+    "id": "13504321",
+    "title": "Plain Weave Band Pattern Library",
+    "description": "open the Pattern Library — for this level to practice with 36 ready-made patterns.",
+    "items": [
+     {
+      "__typename": "ArticleLecture",
+      "id": "57140909",
+      "title": "9 warps mini band patterns",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140909",
+      "durationInSeconds": 17
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "57140993",
+      "title": "33 warps band patterns",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57140993",
+      "durationInSeconds": 14
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "57141209",
+      "title": "45 warps band patterns",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57141209",
+      "durationInSeconds": 12
+     }
+    ]
+   },
+   {
+    "id": "13509149",
+    "title": "Pattern Band Weaving with a Pick-up Heddle ｜ Foundation",
+    "description": "In this section, you will learn how to read pattern charts, prepare a pick-up heddle, select appropriate yarns, and weave your first decorative band.",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57161175",
+      "title": "Understanding Pattern Weaving with Pick-up Heddle",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57161175",
+      "durationInSeconds": 121
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57161245",
+      "title": "How to Read Pattern Charts",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57161245",
+      "durationInSeconds": 253
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57161261",
+      "title": "Choosing Warp Threads & Threading the Heddle",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57161261",
+      "durationInSeconds": 150
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57161271",
+      "title": "Principles for Choosing Weft Yarns",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57161271",
+      "durationInSeconds": 167
+     }
+    ]
+   },
+   {
+    "id": "13509669",
+    "title": "Pattern Band Weaving with a Pick-up Heddle ｜ Practice",
+    "description": "Weave Your Very First Pick-up Pattern Band",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57163853",
+      "title": "Starting a Pattern Band",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57163853",
+      "durationInSeconds": 216
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57163895",
+      "title": "Pick-up Weaving: A Heart Motif Example",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57163895",
+      "durationInSeconds": 233
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "57163959",
+      "title": "Pattern Library — 7 pick up warps pattern",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57163959",
+      "durationInSeconds": 2
+     }
+    ]
+   },
+   {
+    "id": "13511841",
+    "title": "Design Your Own Patterns",
+    "description": "learn to design original patterns by yourself",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57173227",
+      "title": "Designing Plain Weave Patterns",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173227",
+      "durationInSeconds": 214
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "57173985",
+      "title": "Design Sheet for Plain Weave Band Patterns",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173985",
+      "durationInSeconds": 2
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57173233",
+      "title": "Designing Pick-up Heddle Patterns",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173233",
+      "durationInSeconds": 279
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "57178081",
+      "title": "Design Sheet for Pick-Up Patterns",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57178081",
+      "durationInSeconds": 2
+     }
+    ]
+   },
+   {
+    "id": "13511849",
+    "title": "Advanced Techniques-Using Plain Weave Rigid Heddle to Make Patterns",
+    "description": "build more complex patterns with plain weave rigid heddle and design patterns",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "57176529",
+      "title": "the Principle of Alternating Warp Pick-Up",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57176529",
+      "durationInSeconds": 551
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57173303",
+      "title": "the weaving workflow for the Alternating Warp Pick-Up technique",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173303",
+      "durationInSeconds": 154
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57173257",
+      "title": "Designing Patterns with the Alternating Color Warp Method",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57173257",
+      "durationInSeconds": 272
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "57177989",
+      "title": "alternating warp pick-up pattern design sheet",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57177989",
+      "durationInSeconds": 2
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57176555",
+      "title": "the Principle and Design Method of 2-over-1 Pick-Up Technique",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57176555",
+      "durationInSeconds": 405
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "57176547",
+      "title": "the Workflow of2-over-1 Pick-Up",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57176547",
+      "durationInSeconds": 219
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "57176649",
+      "title": "2-over-1 pick-up pattern design sheet",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/band-weaving-with-rigid-heddle-from-beginner-to-designer/learn/lecture/57176649",
+      "durationInSeconds": 4
+     }
+    ]
+   }
+  ]
+ }
+}

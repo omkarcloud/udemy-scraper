@@ -1,0 +1,181 @@
+{
+ "count": 10000,
+ "next": "https://www.udemy.com/api-2.0/courses/1565838/reviews/?courseId=1565838&fields%5Bcourse_review%5D=%40default%2Cresponse&fields%5Bcourse_review_response%5D=%40min%2Cuser&fields%5Buser%5D=%40min%2Cimage_50x50%2Cinitials%2Cpublic_display_name&include_rating_distribution=1&is_text_review=1&ordering=course_review_score__rank%2C-created&page=2&page_size=100",
+ "previous": null,
+ "results": [
+  {
+   "_class": "course_review",
+   "id": 247961349,
+   "content": "Very useful tool.",
+   "rating": 5.0,
+   "created": "2026-10-14T02:29:12-07:00",
+   "modified": "2026-10-15T16:18:48-07:00",
+   "user_modified": "2026-10-14T02:29:29-07:00",
+   "user": {
+    "_class": "user",
+    "title": "Adela Fullname0",
+    "name": "Adela",
+    "display_name": "Adela Fullname0",
+    "image_50x50": "https://img-c.udemycdn.com/user/50x50/anonymous_3.png",
+    "initials": "AF",
+    "public_display_name": "Adela F."
+   },
+   "response": null
+  },
+  {
+   "_class": "course_review",
+   "id": 247489469,
+   "content": "This course gave me an career in software development, thanks to Angela.\nits one of the best courses I've ever seen and i would recommend it to everyone.",
+   "rating": 5.0,
+   "created": "2026-10-06T22:26:34-07:00",
+   "modified": "2026-10-07T16:11:38-07:00",
+   "user_modified": "2026-10-06T22:28:37-07:00",
+   "user": {
+    "_class": "user",
+    "title": "Gir Fullname1",
+    "name": "Gir",
+    "display_name": "Gir Fullname1",
+    "image_50x50": "https://img-c.udemycdn.com/user/50x50/anonymous_3.png",
+    "initials": "GD",
+    "public_display_name": "Gir D."
+   },
+   "response": null
+  },
+  {
+   "_class": "course_review",
+   "id": 246786719,
+   "content": "Material and teaching quality",
+   "rating": 5.0,
+   "created": "2026-09-27T02:05:08-07:00",
+   "modified": "2026-09-28T16:21:28-07:00",
+   "user_modified": "2026-09-27T02:05:08-07:00",
+   "user": {
+    "_class": "user",
+    "title": "Haleem Fullname2",
+    "name": "Haleem",
+    "display_name": "Haleem Fullname2",
+    "image_50x50": "https://img-c.udemycdn.com/user/50x50/anonymous_3.png",
+    "initials": "HR",
+    "public_display_name": "Haleem ur R."
+   },
+   "response": null
+  },
+  {
+   "_class": "course_review",
+   "id": 246138821,
+   "content": "Fue una gran experiencia, entendí muchas cosas, mi observación es que necesita una actualización.",
+   "rating": 4.5,
+   "created": "2026-09-17T17:46:51-07:00",
+   "modified": "2026-09-18T15:08:05-07:00",
+   "user_modified": "2026-09-17T17:47:49-07:00",
+   "user": {
+    "_class": "user",
+    "title": "Jose Fullname3",
+    "name": "Jose",
+    "display_name": "Jose Fullname3",
+    "image_50x50": "https://img-c.udemycdn.com/user/50x50/anonymous_3.png",
+    "initials": "JC",
+    "public_display_name": "Jose Gonzalo Espejo C."
+   },
+   "response": null
+  },
+  {
+   "_class": "course_review",
+   "id": 250131947,
+   "content": "Deixou de ter atualizações do mercado e na nossa area, as coisas estao constantemente a mudar",
+   "rating": 3.5,
+   "created": "2026-11-17T09:54:31-08:00",
+   "modified": "2026-11-18T15:25:55-08:00",
+   "user_modified": "2026-11-17T09:54:57-08:00",
+   "user": {
+    "_class": "user",
+    "title": "Rui Fullname4",
+    "name": "Rui",
+    "display_name": "Rui Fullname4",
+    "image_50x50": "https://img-c.udemycdn.com/user/50x50/anonymous_3.png",
+    "initials": "RF",
+    "public_display_name": "Rui F."
+   },
+   "response": null
+  },
+  {
+   "_class": "course_review",
+   "id": 250473627,
+   "content": "good course for bigners who just getting into dev",
+   "rating": 5.0,
+   "created": "2026-11-23T06:07:31-08:00",
+   "modified": "2026-11-24T15:12:34-08:00",
+   "user_modified": "2026-11-23T06:07:31-08:00",
+   "user": {
+    "_class": "user",
+    "title": "Abhishek Fullname5",
+    "name": "Abhishek",
+    "display_name": "Abhishek Fullname5",
+    "image_50x50": "https://img-c.udemycdn.com/user/50x50/anonymous_3.png",
+    "initials": "A",
+    "public_display_name": "Abhishek"
+   },
+   "response": null
+  },
+  {
+   "_class": "course_review",
+   "id": 243607541,
+   "content": "It is a hands-on and comprehensive course that I enjoyed a lot. Angela explains concept very clearly and the demonstration and hands-on practices are really useful to reinforce the learning. I esp enjoy the first part of the course, and where I can touch upon a bit of everything in the second part of the course.\nOf course completing it does not make us a full-stack engineer at once, but the course definitely equip some fundamental knowledge for students to develop on. Many mentioned that some course contents are out-dated, which I agree, and as technology evolves some parts become less relevant. This course is good to open the world of full-stack, but my recommendation is do research for the latest options in the market first (which you may need to know a bit of different buzzwords and what they means in the context of full-stack), then spend time only on sessions that are up-to-date and build up fundations through the exercises.",
+   "rating": 3.5,
+   "created": "2026-08-15T04:19:00-07:00",
+   "modified": "2026-08-19T15:12:29-07:00",
+   "user_modified": "2026-08-15T04:26:53-07:00",
+   "user": {
+    "_class": "user",
+    "title": "Hei Fullname6",
+    "name": "Hei",
+    "display_name": "Hei Fullname6",
+    "image_50x50": "https://img-c.udemycdn.com/user/50x50/anonymous_3.png",
+    "initials": "HC",
+    "public_display_name": "Hei Ting C."
+   },
+   "response": null
+  },
+  {
+   "_class": "course_review",
+   "id": 250804673,
+   "content": "Thanks a lot. It's Easy To Follow Courses. Thanks Again.",
+   "rating": 5.0,
+   "created": "2026-11-28T01:15:03-08:00",
+   "modified": "2026-11-29T15:19:33-08:00",
+   "user_modified": "2026-11-28T01:17:44-08:00",
+   "user": {
+    "_class": "user",
+    "title": "Zerihun Fullname7",
+    "name": "Zerihun",
+    "display_name": "Zerihun Fullname7",
+    "image_50x50": "https://img-c.udemycdn.com/user/50x50/anonymous_3.png",
+    "initials": "ZA",
+    "public_display_name": "Zerihun Tsegaye A."
+   },
+   "response": null
+  }
+ ],
+ "rating_distribution": [
+  {
+   "rating": 1,
+   "count": 2753
+  },
+  {
+   "rating": 2,
+   "count": 3086
+  },
+  {
+   "rating": 3,
+   "count": 21342
+  },
+  {
+   "rating": 4,
+   "count": 124553
+  },
+  {
+   "rating": 5,
+   "count": 324830
+  }
+ ]
+}

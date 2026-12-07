@@ -1,0 +1,28 @@
+{
+ "count": 0,
+ "next": null,
+ "previous": null,
+ "results": [],
+ "rating_distribution": [
+  {
+   "rating": 1,
+   "count": 0
+  },
+  {
+   "rating": 2,
+   "count": 0
+  },
+  {
+   "rating": 3,
+   "count": 0
+  },
+  {
+   "rating": 4,
+   "count": 0
+  },
+  {
+   "rating": 5,
+   "count": 0
+  }
+ ]
+}

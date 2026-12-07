@@ -1,0 +1,181 @@
+{
+ "id": "4231468",
+ "title": "Practice Tests: Python PCEP Certified Entry-Level Programmer",
+ "headline": "Check your basic Python skills to pass Python PCEP-30-02 or prepare for entry-level Python interviews",
+ "urlCourseLanding": "https://www.udemy.com/course/python-pcep-practice",
+ "isFree": false,
+ "isPracticeTestCourse": true,
+ "hasCertificate": false,
+ "enrollable": true,
+ "locale": "en-US",
+ "level": "BEGINNER",
+ "durationInSeconds": 0,
+ "publishedOn": "2021-09-08",
+ "updatedOn": "2026-01-31",
+ "learningOutcomes": [
+  "Practice for Python PCEP Certification (PCEP-30-02)",
+  "Prepare for entry-level Python job interviews",
+  "Consolidate basic Python knowledge",
+  "Check your basic Python skills",
+  "Find the areas for skill improvement"
+ ],
+ "prerequisites": [
+  "You should have basic Python skills (see PCEP syllabus)"
+ ],
+ "targetAudience": [
+  "People wishing to pass Python PCEP certification",
+  "Beginner Python developers",
+  "People preparing for junior Python roles",
+  "Students preparing for basic Python exams"
+ ],
+ "images": {
+  "px240x135": "https://img-c.udemycdn.com/course/240x135/4231468_1264_7.jpg",
+  "px750x422": "https://img-c.udemycdn.com/course/750x422/4231468_1264_7.jpg"
+ },
+ "rating": {
+  "average": 4.683085918426514,
+  "count": 412
+ },
+ "enrollments": {
+  "count": 2924
+ },
+ "badges": [
+  {
+   "__typename": "BestSellerCategoryTopicBadge",
+   "name": "Bestseller"
+  },
+  {
+   "__typename": "BestSellerSubcategoryTopicBadge",
+   "name": "Bestseller"
+  }
+ ],
+ "captions": null,
+ "categories": [
+  {
+   "id": "294",
+   "name": "IT & Software",
+   "url": "https://www.udemy.com/courses/it-and-software",
+   "subcategories": [
+    {
+     "id": "132",
+     "name": "IT Certifications",
+     "url": "https://www.udemy.com/courses/it-and-software/it-certification"
+    }
+   ]
+  }
+ ],
+ "primaryTopic": {
+  "id": "155626",
+  "name": "Certified Entry-Level Python Programmer (PCEP)",
+  "url": "https://www.udemy.com/topic/certified-entry-level-python-programmer-pcep"
+ },
+ "description": "<p>Welcome! My name's Adrian and I'm a professional Software Developer and a Udemy Instructor. Welcome to my set of <strong>Python PCEP practice tests</strong>! No matter if you wish to <strong>pass Python PCEP Certified Entry-Level Programmer</strong> or <strong>check your skills for a junior Python developer</strong> <strong>interview</strong>, these practice tests will help you gain more confidence and recap Python foundations.</p><p>The tests in this course are <strong>fully PCEP-aligned</strong>. The number and type of questions correspond 100% to the certification format. You'll have the same time limit and the same passing score as in the real exam. This means the tests are an excellent way to check your skills before you take the exam.</p><p>The <strong>tests don't just verify your knowledge, they also teach</strong>. The questions come with <strong>explanations </strong>that will help you understand why a certain answer is correct. However, keep in mind <strong>these tests are not a complete Python course</strong> and they are <strong>not intended for complete beginners</strong>. If you have never written a line of code before, you may first want to look for a dedicated PCEP course here on Udemy.</p><p>The time for each test is 45 minutes. The passing score is 70%. Each test contains 30 questions:</p><p>Exam Block #1 Computer Programming and Python Fundamentals (7 questions)<br />Exam Block #2 Control Flow (8 questions)<br />Exam Block #3 Data Collections (7 questions)<br />Exam Block #4 Functions and Exceptions (8 questions)<br /></p>",
+ "isPublished": true,
+ "private": false,
+ "durationVideoContent": 0,
+ "urlCourseTaking": "https://www.udemy.com/course/python-pcep-practice/learn",
+ "urlAutoEnroll": "https://www.udemy.com/course/python-pcep-practice/enroll",
+ "instructors": [
+  {
+   "id": "29224488",
+   "name": "Adrian Wiech",
+   "url": "https://www.udemy.com/user/adrian-wiech",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/29224488_78cd_6.jpg"
+   },
+   "averageRating": 4.641811847686768,
+   "courseCount": 7,
+   "learnerCount": 123228,
+   "courseTopics": [
+    {
+     "id": "155626",
+     "name": "Certified Entry-Level Python Programmer (PCEP)",
+     "url": "https://www.udemy.com/topic/certified-entry-level-python-programmer-pcep"
+    },
+    {
+     "id": "7380",
+     "name": "Python",
+     "url": "https://www.udemy.com/topic/python"
+    },
+    {
+     "id": "155566",
+     "name": "Certified Associate in Python Programming (PCAP)",
+     "url": "https://www.udemy.com/topic/certified-associate-in-python-programming-pcap"
+    }
+   ]
+  }
+ ],
+ "owner": {
+  "id": "29224488",
+  "name": "Adrian Wiech",
+  "url": "https://www.udemy.com/user/adrian-wiech"
+ },
+ "topics": [
+  {
+   "id": "155626",
+   "name": "Certified Entry-Level Python Programmer (PCEP)",
+   "url": "https://www.udemy.com/topic/certified-entry-level-python-programmer-pcep"
+  }
+ ],
+ "accreditations": null,
+ "promoVideo": {
+  "url": "https://mp4-c.udemycdn.com/2021-09-08_19-02-07-0caac2fef903c5d8a8d39c49db1a594d/2/WebHD_720p.mp4?Expires=1796487509&Signature=XV3kLXShnxU8zueI7aMyPramHiXFK4zpC9bLgcPexVK0IhWgVhRgoTsyK1wndYE2II-6B3YkPSRDdXEELmF~uaNze8igIZUJ2CSnHl6qPfGP5EUVgAp7oLuzzg4UgiQU~yWi3AHDXP0mTuK5OBpP6oTzobuRS5Q5XtADffY6NDm3YNiXTh7kOBEBJNCQ0EVP8l4ygL2X71JDHAHfF4DZZ2wzbVZYJFQCHHviTrgSVbFujI8P0HUyYzTS65qhS0WuFbylDbI7sOafdAKJ85OBCGoDgavGyMyvqmnQV1b95pCmbzK26veK1l68au6sfzARZ5l9ieAdj-uOy6UpAaYZ-Q__&Key-Pair-Id=KHMGN6WM4BDHN",
+  "expiresOn": 1796487509
+ },
+ "curriculum": {
+  "contentCounts": {
+   "lecturesCount": 0,
+   "quizzesCount": 0,
+   "practiceTestsCount": 5,
+   "practiceTestQuestionsCount": 150,
+   "codingExercisesCount": 0,
+   "practiceAssignmentsCount": 0,
+   "downloadableResourcesCount": 0,
+   "rolePlaysCount": 0
+  },
+  "sections": [
+   {
+    "id": "0",
+    "title": "Practice Tests",
+    "description": "",
+    "items": [
+     {
+      "__typename": "PracticeTest",
+      "id": "5309640",
+      "title": "Python PCEP Mock Exam #1 (PCEP-30-02)",
+      "questionsCount": 30,
+      "urlLanding": "https://www.udemy.com/course/python-pcep-practice/learn/quiz/5309640"
+     },
+     {
+      "__typename": "PracticeTest",
+      "id": "5306892",
+      "title": "Python PCEP Mock Exam #2 (PCEP-30-02)",
+      "questionsCount": 30,
+      "urlLanding": "https://www.udemy.com/course/python-pcep-practice/learn/quiz/5306892"
+     },
+     {
+      "__typename": "PracticeTest",
+      "id": "5309646",
+      "title": "Python PCEP Mock Exam #3 (PCEP-30-02)",
+      "questionsCount": 30,
+      "urlLanding": "https://www.udemy.com/course/python-pcep-practice/learn/quiz/5309646"
+     },
+     {
+      "__typename": "PracticeTest",
+      "id": "5309648",
+      "title": "Python PCEP Mock Exam #4 (PCEP-30-02)",
+      "questionsCount": 30,
+      "urlLanding": "https://www.udemy.com/course/python-pcep-practice/learn/quiz/5309648"
+     },
+     {
+      "__typename": "PracticeTest",
+      "id": "5309652",
+      "title": "Python PCEP Mock Exam #5 (PCEP-30-02)",
+      "questionsCount": 30,
+      "urlLanding": "https://www.udemy.com/course/python-pcep-practice/learn/quiz/5309652"
+     }
+    ]
+   }
+  ]
+ }
+}

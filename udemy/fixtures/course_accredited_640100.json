@@ -1,0 +1,959 @@
+{
+ "id": "640100",
+ "title": "Accounting & Financial Statement Analysis: Complete Training",
+ "headline": "Accounting & Financial Ratio Analysis made easy. Learn important accounting skills that will get your foot in the door!",
+ "urlCourseLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance",
+ "isFree": false,
+ "isPracticeTestCourse": false,
+ "hasCertificate": true,
+ "enrollable": true,
+ "locale": "en-US",
+ "level": "ALL_LEVELS",
+ "durationInSeconds": 12916,
+ "publishedOn": "2015-10-22",
+ "updatedOn": "2026-09-15",
+ "learningOutcomes": [
+  "Understand bookkeeping records",
+  "Build an Income Statement",
+  "Build a Balance Sheet",
+  "Understand the accounting equation and the principle of double entry",
+  "Tell the difference between debits and credits",
+  "Account for the difference between income and cash",
+  "Navigate through Financial Reports with ease",
+  "Perform Vertical and Horizontal Analysis",
+  "Calculate Liquidity, Solvency, Profitability and Growth ratios",
+  "Analyze a company's performance based on the figures in its annual report"
+ ],
+ "prerequisites": [
+  "No prior knowledge of accounting is assumed or needed",
+  "There is nothing to buy or pay for - everything is included for free",
+  "You'll need a notebook and a pen"
+ ],
+ "targetAudience": [
+  "Aspiring Accountants and Financial Analysts",
+  "Aspiring Investment Bankers",
+  "Aspiring Financial Controllers",
+  "Business Owners",
+  "Accounting Students",
+  "Anyone wishing to understand a company's financials",
+  "Anyone wishing to be successful in the world of Business & Finance"
+ ],
+ "images": {
+  "px240x135": "https://img-c.udemycdn.com/course/240x135/640100_9f85_5.jpg",
+  "px750x422": "https://img-c.udemycdn.com/course/750x422/640100_9f85_5.jpg"
+ },
+ "rating": {
+  "average": 4.618452548980713,
+  "count": 27224
+ },
+ "enrollments": {
+  "count": 106455
+ },
+ "badges": [
+  {
+   "__typename": "BestSellerSubcategoryTopicBadge",
+   "name": "Bestseller"
+  },
+  {
+   "__typename": "BestSellerCategoryTopicBadge",
+   "name": "Bestseller"
+  },
+  {
+   "__typename": "TopRatedSubcategoryTopicBadge",
+   "name": "Highest Rated"
+  },
+  {
+   "__typename": "TopRatedCategoryTopicBadge",
+   "name": "Highest Rated"
+  }
+ ],
+ "captions": [
+  {
+   "locale": "ar-SA",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "bg-BG",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "cs-CZ",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "da-DK",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "el-GR",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "en-US",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "et-EE",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "fi-FI",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "hu-HU",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "ja-JP",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "ko-KR",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "lt-LT",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "lv-LV",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "nl-NL",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "pl-PL",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "ro-RO",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "sk-SK",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "sv-SE",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "th-TH",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "tl-PH",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "tr-TR",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "uk-UA",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "vi-VN",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  },
+  {
+   "locale": "zh-CN",
+   "automaticallyGenerated": true,
+   "type": "CLOSED_CAPTION"
+  }
+ ],
+ "categories": [
+  {
+   "id": "328",
+   "name": "Finance & Accounting",
+   "url": "https://www.udemy.com/courses/finance-and-accounting",
+   "subcategories": [
+    {
+     "id": "544",
+     "name": "Financial Modeling & Analysis",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/financial-modeling-and-analysis"
+    },
+    {
+     "id": "530",
+     "name": "Accounting & Bookkeeping",
+     "url": "https://www.udemy.com/courses/finance-and-accounting/accounting-bookkeeping"
+    }
+   ]
+  }
+ ],
+ "primaryTopic": {
+  "id": "14938",
+  "name": "Financial Accounting",
+  "url": "https://www.udemy.com/topic/financial-accounting"
+ },
+ "description": "<p><strong><em>Accounting is one of the most important skills for people pursuing a career in Finance.</em></strong></p><p>It helps you understand whether a business is profitable.</p><p>It gives you an idea of a company’s size.</p><p>It helps you use the past in order to take action in the present and change the future.</p><p><strong><em>However, it’s essential that you understand it well. </em></strong></p><p><strong><em>If you want to become…</em></strong></p><ul><li><p>a Financial Analyst</p></li><li><p>an Accountant</p></li><li><p>an Auditor</p></li><li><p>a Business Analyst</p></li><li><p>a Financial Controller</p></li><li><p>a Financial Manager</p></li><li><p>a CFO</p></li><li><p>a CEO</p></li><li><p>an Investment Banker</p></li><li><p>an Equity Research Analyst</p></li><li><p>an Investor </p></li><li><p>an Entrepreneur  </p></li><li><p>Someone who is involved with a business and would like to be successful</p></li></ul><p>Then you simply have to learn Accounting and Financial Statement Analysis. There is no way around it.</p><p>But how can you do that if you have very limited time and no prior training? And how can you be sure that you are not missing an important piece of the puzzle?</p><p><strong>Accounting &amp; Financial Statement Analysis: Complete Training </strong>is here for you<strong>. </strong>One of the best Finance courses available on Udemy, it includes everything you’ll need. We will start from the very basics and then gradually build a solid foundation that will serve you well throughout your career.</p><p>What makes this course different from the rest of the Accounting courses that are out there?</p><ul><li><p>High quality of production – HD video and animations (This isn’t a collection of boring lectures!)</p></li><li><p>Knowledgeable instructor (experience in Big 4 Accounting + Master in Finance)</p></li><li><p>Financial Statement Analysis: We will learn how to use information about the past in order to predict how a business will fare in the future</p></li><li><p>Extensive Case Studies that will help you reinforce everything that you’ve learned</p></li><li><p>Excellent support: If you don’t understand a concept or you simply want to drop us a line, you’ll receive an answer within two business days</p></li><li><p>Dynamic: We don’t want to waste your time! The instructor keeps up a very good pace throughout the whole course.</p></li></ul><p><strong><em>How come accounting is so important?</em></strong><br /></p><p>It’s about money, right? If you want to understand how money is coming in and going out of a business, you will have to learn accounting.</p><p><strong><em>Here are 5 more reasons why you should take this course and learn accounting:</em></strong></p><ul><li><p>Jobs. A solid understanding of accounting usually lands you a sweet job as an accountant and opens doors for a number of career paths.</p></li><li><p>Promotions. Accountants are promoted very easily inside large corporations</p></li><li><p>Mick Jagger studied accounting</p></li><li><p>Secure Future. Accounting skills remain with you and provide extra security. You won’t ever have to fear unemployment</p></li></ul><p>Please don’t forget that the course comes with Udemy’s 30-day unconditional money-back-in-full guarantee. And why not give such a guarantee, when we are convinced that the course will provide a ton of value for you?</p><p><strong>Enroll today and let's start this journey together!</strong></p><p><br /></p><p><strong>CPE (Continuing Professional Education)</strong></p><p><strong>Learning Objectives</strong></p><ol><li><p>Describe the fundamental concepts of accounting, bookkeeping and the stakeholders of financial reports.</p></li><li><p>Discuss in detail the three main financial statements and their respective elements.</p></li><li><p>Explain the basic principles that are used in recognition and accounting for revenues and expenses</p></li><li><p>Identify the process involved in accounting from transaction to final statements.</p></li><li><p>Build a Financial Statement from the basic information provided.</p></li><li><p>Define the principle of accruals accounts and distinguish between accrual and cash principles.</p></li><li><p>Create a cash flow statement from the provided information.</p></li><li><p>Demonstrate knowledge of Financial Reporting and its interpretation using ratio analysis.</p></li></ol><p>For additional information, including refunds and complaints, please see <strong>Udemy Terms of Use</strong>, which is linked from the footer of this page.</p><p>For more information regarding administrative policies, please contact our support using the <strong>Help and Support</strong> link at the bottom of this page.</p>",
+ "isPublished": true,
+ "private": false,
+ "durationVideoContent": 12785,
+ "urlCourseTaking": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn",
+ "urlAutoEnroll": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/enroll",
+ "instructors": [
+  {
+   "id": "8280056",
+   "name": "365 Careers",
+   "url": "https://www.udemy.com/user/365careers",
+   "images": {
+    "px50x50": "https://img-c.udemycdn.com/user/50x50/8280056_7887_3.jpg"
+   },
+   "averageRating": 4.527586936950684,
+   "courseCount": 133,
+   "learnerCount": 4431706,
+   "courseTopics": [
+    {
+     "id": "4624",
+     "name": "Artificial Intelligence (AI)",
+     "url": "https://www.udemy.com/topic/artificial-intelligence"
+    },
+    {
+     "id": "5800",
+     "name": "Financial Analysis",
+     "url": "https://www.udemy.com/topic/financial-analysis"
+    },
+    {
+     "id": "7336",
+     "name": "Project Management",
+     "url": "https://www.udemy.com/topic/project-management"
+    }
+   ]
+  }
+ ],
+ "owner": {
+  "id": "8280056",
+  "name": "365 Careers",
+  "url": "https://www.udemy.com/user/365careers"
+ },
+ "topics": [
+  {
+   "id": "4328",
+   "name": "Accounting",
+   "url": "https://www.udemy.com/topic/accounting"
+  },
+  {
+   "id": "5808",
+   "name": "Financial Statement",
+   "url": "https://www.udemy.com/topic/financial-statement"
+  },
+  {
+   "id": "5800",
+   "name": "Financial Analysis",
+   "url": "https://www.udemy.com/topic/financial-analysis"
+  },
+  {
+   "id": "14938",
+   "name": "Financial Accounting",
+   "url": "https://www.udemy.com/topic/financial-accounting"
+  }
+ ],
+ "accreditations": [
+  {
+   "type": "CPE",
+   "subject": "Accounting",
+   "level": "Basic",
+   "creditCount": 6.2,
+   "compliantSince": "2021-06-07"
+  }
+ ],
+ "promoVideo": {
+  "url": "https://mp4-c.udemycdn.com/2022-02-24_14-45-25-17e5de3d4d5ca5e42c2fb283b28fcd52/2/WebHD_720p.mp4?Expires=1796487510&Signature=DCRK65wcARDetbfdICCXKPFZ5UKKUTiuvTL3zePoQHzgTVrl3TD-eQb2pDb~WJJYlDbK9521jDzmrTE7S7UMw-odI8YO4JncqeE~2IcbAcjI6CB5RLkihQrvfFvSkMkOy5538T16w11CVjZ9og19IzU8QzziCjYlS6BmH2vcdd-GLEUzST8cvVsruNjbtocZfugvtSH-DKuWpt4CIJGaVRUzMXcUEymmnDXUffk1VNS02Bb5JDNO13v8ZdCVphKzEfg5wN8wPgXsih33fcGkGbNaZwy26dg6OShhkcAl90NVYyIBBSSsQUyECAHMLTft9Qyrpwkwx2qvyViJh8TuJg__&Key-Pair-Id=KHMGN6WM4BDHN",
+  "expiresOn": 1796487510
+ },
+ "curriculum": {
+  "contentCounts": {
+   "lecturesCount": 58,
+   "quizzesCount": 20,
+   "practiceTestsCount": 1,
+   "practiceTestQuestionsCount": 10,
+   "codingExercisesCount": 0,
+   "practiceAssignmentsCount": 1,
+   "downloadableResourcesCount": 45,
+   "rolePlaysCount": 0
+  },
+  "sections": [
+   {
+    "id": "980324",
+    "title": "Introduction to Accounting - Why Accounting Is Important?",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "3806522",
+      "title": "What Does The Course Cover?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806522",
+      "durationInSeconds": 117
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806524",
+      "title": "What Is Accounting and Why Do We Need It?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806524",
+      "durationInSeconds": 324
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262382",
+      "title": "Why do we need Accounting?",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262382"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806528",
+      "title": "The Importance of Bookkeeping - Good Accounting Records Are Essential",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806528",
+      "durationInSeconds": 153
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262384",
+      "title": "The importance of Bookkeeping",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262384"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806530",
+      "title": "Financial Accounting - Who Needs Financial Reports?",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806530",
+      "durationInSeconds": 144
+     },
+     {
+      "__typename": "PresentationLecture",
+      "id": "4303590",
+      "title": "Course Notes - Download",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/4303590",
+      "durationInSeconds": 60
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125150",
+      "title": "CPE Review Quiz: Section 1",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125150"
+     }
+    ]
+   },
+   {
+    "id": "980522",
+    "title": "The Three Main Statements in Financial Accounting",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "3806532",
+      "title": "The Three Main Financial Statements: P&L, Balance Sheet and Cash Flow Statement",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806532",
+      "durationInSeconds": 127
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "10708798",
+      "title": "Income Statement Items",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10708798",
+      "durationInSeconds": 397
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "10708800",
+      "title": "Revenue Types - Practical Exercise",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10708800",
+      "durationInSeconds": 107
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518214",
+      "title": "The Revenue Recognition Principle - Why Is it so Important?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518214",
+      "durationInSeconds": 154
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "10708804",
+      "title": "Types of Expenses",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10708804",
+      "durationInSeconds": 324
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518216",
+      "title": "The Expense Recognition Principle - When to Recognize Expenses",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518216",
+      "durationInSeconds": 149
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "10708808",
+      "title": "Income Taxes",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10708808",
+      "durationInSeconds": 108
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31455898",
+      "title": "Main P&L Formats",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/31455898",
+      "durationInSeconds": 75
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "10708812",
+      "title": "Balance Sheet Items",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10708812",
+      "durationInSeconds": 258
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "14857904",
+      "title": "Depreciation and Amortization (D&A)",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/14857904",
+      "durationInSeconds": 274
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518218",
+      "title": "Historical Cost vs. Fair Value Accounting",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518218",
+      "durationInSeconds": 143
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "10720196",
+      "title": "Completing 33% of the Course",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10720196",
+      "durationInSeconds": 32
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "10708814",
+      "title": "Тypes of Assets - Practical Example",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10708814",
+      "durationInSeconds": 200
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "10708816",
+      "title": "Тypes of Liabilities - Practical Example",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10708816",
+      "durationInSeconds": 199
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "10709474",
+      "title": "Equity",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10709474",
+      "durationInSeconds": 113
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "31010194",
+      "title": "Types of Equity - Practical Example",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/31010194",
+      "durationInSeconds": 281
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125158",
+      "title": "CPE Review Quiz: Section 2",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125158"
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125164",
+      "title": "CPE Review Quiz: Section 3",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125164"
+     }
+    ]
+   },
+   {
+    "id": "980528",
+    "title": "Let's Build a Solid Foundation: Core Accounting Principles That You Should Learn",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "3806538",
+      "title": "The Main Accounting Equation and How It Stays in Balance",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806538",
+      "durationInSeconds": 116
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262346",
+      "title": "The Accounting Equation",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262346"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806540",
+      "title": "General & Subsidiary Ledgers - This Is How a Firm Organizes Its Accounts",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806540",
+      "durationInSeconds": 99
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262348",
+      "title": "General and Subsidiary Ledgers",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262348"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806542",
+      "title": "Making Sense of Debits and Credits! Balance Sheet T-Accounts",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806542",
+      "durationInSeconds": 253
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806544",
+      "title": "Income Statement T-Accounts",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806544",
+      "durationInSeconds": 166
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262350",
+      "title": "T-Accounts",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262350"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806876",
+      "title": "The Cornerstone Principle of Accounting - Double Entry Bookkeeping",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806876",
+      "durationInSeconds": 302
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262352",
+      "title": "Double-Entry Bookkeeping",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262352"
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125170",
+      "title": "CPE Review Quiz: Section 4",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125170"
+     }
+    ]
+   },
+   {
+    "id": "980534",
+    "title": "A COMPLETE Case Study: Bookkeeping Records + Income Statement + Balance Sheet",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "3806878",
+      "title": "Practical Exercise: Bookkeeping entries + Building a P&L & a Balance Sheet (1/4)",
+      "isPreviewable": true,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806878",
+      "durationInSeconds": 620
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262362",
+      "title": "Case Study (Part 1)",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262362"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806880",
+      "title": "Practical Exercise: Bookkeeping entries + Building a P&L & a Balance Sheet (2/4)",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806880",
+      "durationInSeconds": 461
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262366",
+      "title": "Case Study (Part 2)",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262366"
+     },
+     {
+      "__typename": "ArticleLecture",
+      "id": "10720202",
+      "title": "Completing 50% of the course",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/10720202",
+      "durationInSeconds": 39
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806882",
+      "title": "Practical Exercise: Bookkeeping entries + Building a P&L & a Balance Sheet (3/4)",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806882",
+      "durationInSeconds": 444
+     },
+     {
+      "__typename": "Quiz",
+      "id": "262370",
+      "title": "Case Study (Part 3)",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/262370"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806884",
+      "title": "Practical Exercise: Bookkeeping entries + Building a P&L & a Balance Sheet (4/4)",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806884",
+      "durationInSeconds": 525
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "4613256",
+      "title": "Course Challenge - Build a P&L and Balance Sheet from scratch",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/4613256",
+      "durationInSeconds": 74
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125178",
+      "title": "CPE Review Quiz: Section 5",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125178"
+     }
+    ]
+   },
+   {
+    "id": "1384376",
+    "title": "Preparing a Cash Flow Statement: Understanding Cash Flow Analysis",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "3806888",
+      "title": "The Importance of Timing: Revenue and Expense Recognition",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806888",
+      "durationInSeconds": 68
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3806890",
+      "title": "The Difference Between Cash Flow and Revenue-A Must Know For Every Entrepreneur",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3806890",
+      "durationInSeconds": 334
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3807180",
+      "title": "The Timing of Payments: Here Is How Many Business Owners Improve Their Cash Flow",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3807180",
+      "durationInSeconds": 192
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518226",
+      "title": "The Four Types of Accruals Arising in Accounting Transactions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518226",
+      "durationInSeconds": 375
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125184",
+      "title": "CPE Review Quiz: Section 6",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125184"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518132",
+      "title": "Calculating Cash Flows - Understand if a business makes or burns cash",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518132",
+      "durationInSeconds": 158
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518166",
+      "title": "The Three Parts of Cash Flow Statement explained",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518166",
+      "durationInSeconds": 131
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518172",
+      "title": "Cash Flow Computations - The Direct Method",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518172",
+      "durationInSeconds": 130
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518176",
+      "title": "Cash Flow Computations - The Indirect Method",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518176",
+      "durationInSeconds": 212
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "5518178",
+      "title": "Calculating Cash Flow in Practice: A Complete Example",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/5518178",
+      "durationInSeconds": 451
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125188",
+      "title": "CPE Review Quiz: Section 7",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125188"
+     }
+    ]
+   },
+   {
+    "id": "980556",
+    "title": "Introduction to Financial Reporting",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "3807182",
+      "title": "Introduction to Financial Statements",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3807182",
+      "durationInSeconds": 141
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3807184",
+      "title": "Let's Open P&G's 2025 Financial Report and Take a Look At It Together",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3807184",
+      "durationInSeconds": 365
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3807194",
+      "title": "Who Prepares and Verifies the Annual Report?",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3807194",
+      "durationInSeconds": 147
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125192",
+      "title": "CPE Review Quiz: Section 8",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125192"
+     }
+    ]
+   },
+   {
+    "id": "988008",
+    "title": "Financial Statement Analysis: Science and Practice",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "3837416",
+      "title": "The Essence of Financial Statement Analysis: Four Key Dimensions",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3837416",
+      "durationInSeconds": 108
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3837410",
+      "title": "Calculating Subtotals, Totals and Year-on-Year Growth",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3837410",
+      "durationInSeconds": 127
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3837418",
+      "title": "Key Mechanics of Financial Statement Analysis: Performing a Meaningful Analysis",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3837418",
+      "durationInSeconds": 163
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3837426",
+      "title": "Using Different P&L and Balance Sheet Formats + Horizontal and Vertical Analysis",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3837426",
+      "durationInSeconds": 213
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3837432",
+      "title": "An Introduction to the \"Days\" Methodology: Understanding Working Capital Trends",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3837432",
+      "durationInSeconds": 125
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3837440",
+      "title": "Financial Ratios Every Investor Should Use: Understanding Financial Ratios",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3837440",
+      "durationInSeconds": 501
+     },
+     {
+      "__typename": "Quiz",
+      "id": "223302",
+      "title": "Quiz Number 6",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/223302"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3842372",
+      "title": "Practical Exercise: Analyzing P&G's Business Through Financial Ratios (1 of 2)",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3842372",
+      "durationInSeconds": 398
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3842362",
+      "title": "Practical Exercise: Analyzing P&G's Business Through Financial Ratios (2 of 2)",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3842362",
+      "durationInSeconds": 295
+     },
+     {
+      "__typename": "PracticeAssignment",
+      "id": "37164",
+      "title": "Financial statement analysis",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/practice/37164"
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125196",
+      "title": "CPE Review Quiz: Section 9",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125196"
+     }
+    ]
+   },
+   {
+    "id": "2930378",
+    "title": "Financial Statement Analysis - Tesla Еxercise",
+    "description": "",
+    "items": [
+     {
+      "__typename": "VideoLecture",
+      "id": "12511968",
+      "title": "What you will see next in this section",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/12511968",
+      "durationInSeconds": 62
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12511970",
+      "title": "How to download Tesla's historical financials",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/12511970",
+      "durationInSeconds": 157
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12511972",
+      "title": "Calculating and analyzing growth and profitability ratios",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/12511972",
+      "durationInSeconds": 638
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12511974",
+      "title": "Calculating and analyzing liquidity ratios",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/12511974",
+      "durationInSeconds": 383
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "12511976",
+      "title": "Calculating and analyzing solvency ratios",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/12511976",
+      "durationInSeconds": 142
+     },
+     {
+      "__typename": "Quiz",
+      "id": "5125198",
+      "title": "Assessment 10",
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5125198"
+     },
+     {
+      "__typename": "VideoLecture",
+      "id": "3837572",
+      "title": "Congratulations!",
+      "isPreviewable": false,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/lecture/3837572",
+      "durationInSeconds": 62
+     },
+     {
+      "__typename": "PracticeTest",
+      "id": "5204918",
+      "title": "CPE Qualified Assessment",
+      "questionsCount": 10,
+      "urlLanding": "https://www.udemy.com/course/accounting-fsa-a-solid-foundation-for-a-career-in-finance/learn/quiz/5204918"
+     }
+    ]
+   }
+  ]
+ }
+}

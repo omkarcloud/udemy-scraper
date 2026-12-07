@@ -1,0 +1,11 @@
+services:
+  udemy-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # No proxy needed: Udemy answers your own connection. Optional, to send
+      # every request through a proxy of your own:
+      # - UDEMY_PROXY=http://user:pass@host:port

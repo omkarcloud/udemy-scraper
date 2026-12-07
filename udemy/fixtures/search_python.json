@@ -1,0 +1,2487 @@
+{
+ "results": [
+  {
+   "course": {
+    "id": "2776760",
+    "title": "100 Days of Code™: The Complete Python Pro Bootcamp",
+    "headline": "Master Python by building 100 projects in 100 days. Learn data science, automation, build websites, games and apps!",
+    "urlCourseLanding": "https://www.udemy.com/course/100-days-of-code",
+    "isFree": false,
+    "isPracticeTestCourse": false,
+    "hasCertificate": true,
+    "enrollable": true,
+    "locale": "en-US",
+    "level": "ALL_LEVELS",
+    "durationInSeconds": 204474,
+    "publishedOn": "2020-10-30",
+    "updatedOn": "2026-11-13",
+    "learningOutcomes": [
+     "You will master the Python programming language by building 100 unique projects over 100 days.",
+     "You will learn automation, game, app and web development, data science and machine learning all using Python.",
+     "You will be able to program in Python professionally",
+     "You will learn Selenium, Beautiful Soup, Request, Flask, Pandas, NumPy, Scikit Learn, Plotly, and Matplotlib.",
+     "Create a portfolio of 100 Python projects to apply for developer jobs",
+     "Be able to build fully fledged websites and web apps with Python",
+     "Be able to use Python for data science and machine learning",
+     "Build games like Blackjack, Pong and Snake using Python",
+     "Build GUIs and Desktop applications with Python"
+    ],
+    "prerequisites": [
+     "No programming experience needed - I'll teach you everything you need to know",
+     "A 64-bit Mac or PC computer with 4GB of memory and access to the internet",
+     "No paid software required - I'll teach you how to use PyCharm, Jupyter Notebooks and Google Colab",
+     "I'll walk you through, step-by-step how to get all the software installed and set up"
+    ],
+    "targetAudience": [
+     "If you want to learn to code from scratch through building fun and useful projects, then take this course.",
+     "If you want to start your own startup by building your own websites and web apps.",
+     "If you are a complete beginner then this course will be everything you need to become a Python professional",
+     "If you are a seasoned programmer wanting to switch to Python then this is the quickest way. Learn through coding projects.",
+     "If you are an intermediate Python programmer then you know 100 days of code challenges will help you level up."
+    ],
+    "images": {
+     "px240x135": "https://img-c.udemycdn.com/course/240x135/2776760_f176_10.jpg",
+     "px750x422": "https://img-c.udemycdn.com/course/750x422/2776760_f176_10.jpg"
+    },
+    "rating": {
+     "average": 4.679132461547852,
+     "count": 441251
+    },
+    "enrollments": {
+     "count": 1908142
+    },
+    "badges": [
+     {
+      "__typename": "BestSellerSubcategoryBadge",
+      "name": "Bestseller"
+     },
+     {
+      "__typename": "BestSellerCategoryTopicBadge",
+      "name": "Bestseller"
+     },
+     {
+      "__typename": "BestSellerSubcategoryTopicBadge",
+      "name": "Bestseller"
+     }
+    ],
+    "captions": [
+     {
+      "locale": "ar-SA",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "bg-BG",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "cs-CZ",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "da-DK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "de-DE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "el-GR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "en-US",
+      "automaticallyGenerated": false,
+      "type": "SUBTITLE"
+     },
+     {
+      "locale": "es-ES",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "et-EE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fi-FI",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fr-FR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "he-IL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "hi-IN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "hu-HU",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "id-ID",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "it-IT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ja-JP",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ko-KR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "lt-LT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "lv-LV",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "nl-NL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pl-PL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pt-BR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pt-PT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ro-RO",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sk-SK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sv-SE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "th-TH",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "tl-PH",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "tr-TR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "uk-UA",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "vi-VN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "zh-CN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     }
+    ],
+    "categories": [
+     {
+      "id": "288",
+      "name": "Development",
+      "url": "https://www.udemy.com/courses/development",
+      "subcategories": [
+       {
+        "id": "12",
+        "name": "Programming Languages",
+        "url": "https://www.udemy.com/courses/development/programming-languages"
+       }
+      ]
+     }
+    ],
+    "primaryTopic": {
+     "id": "7380",
+     "name": "Python",
+     "url": "https://www.udemy.com/topic/python"
+    },
+    "instructors": [
+     {
+      "id": "31334738",
+      "name": "Dr. Angela Yu, Developer and Lead Instructor",
+      "url": "https://www.udemy.com/user/4b4368a3-b5c8-4529-aa65-2056ec31f37e",
+      "images": {
+       "px50x50": "https://img-c.udemycdn.com/user/50x50/31334738_a13c_3.jpg"
+      }
+     }
+    ],
+    "curriculum": {
+     "contentCounts": {
+      "lecturesCount": 604,
+      "quizzesCount": 18,
+      "practiceTestsCount": 0,
+      "practiceTestQuestionsCount": 0,
+      "codingExercisesCount": 23,
+      "practiceAssignmentsCount": 19,
+      "downloadableResourcesCount": 167,
+      "rolePlaysCount": 0
+     }
+    }
+   }
+  },
+  {
+   "course": {
+    "id": "6413585",
+    "title": "Complete 2026 Python Bootcamp: Learn Python from Scratch",
+    "headline": "Master Python Programming from Scratch: Build Real-World Projects and Become Job-Ready in 2026",
+    "urlCourseLanding": "https://www.udemy.com/course/codewithharry-python",
+    "isFree": false,
+    "isPracticeTestCourse": false,
+    "hasCertificate": true,
+    "enrollable": true,
+    "locale": "en-US",
+    "level": "BEGINNER",
+    "durationInSeconds": 63794,
+    "publishedOn": "2025-03-14",
+    "updatedOn": "2026-02-08",
+    "learningOutcomes": [
+     "Master Python Basics: Learn Python programming fundamentals, including variables, data types, loops, and Object-Oriented Programming.",
+     "Work with Real-World Data: Gain hands-on experience using Python libraries like Flask, Requests and Shutil.",
+     "Learn to code in the AI Era with tools like Cursor AI, GitHub Copilot to skyrocket your Productivity in Python.",
+     "Build Projects from Scratch: Develop practical Python projects, such as calculators, games, and automation scripts.",
+     "Create VidSnapAI — an AI-powered SaaS project using ElevenLabs, FFmpeg, and Python. A real-world project you can proudly add to your resume.",
+     "Understand Object-Oriented Programming (OOP): Learn how to design classes, objects, and implement inheritance in Python.",
+     "Automate Tasks with Python: Use Python to simplify repetitive tasks, including file handling and web scraping.",
+     "Learn to Build Full Stack Applications using Python Flask as your Backend"
+    ],
+    "prerequisites": [
+     "No prior programming experience is required – this course is designed for complete beginners.",
+     "A computer (Windows, macOS, or Linux) with an internet connection.",
+     "Basic computer skills, such as using a web browser and installing software.",
+     "A willingness to learn and a curious mindset!"
+    ],
+    "targetAudience": [
+     "Complete Beginners: Individuals with no prior programming experience who want to start their journey in Python and coding.",
+     "Aspiring Programmers: Students and professionals looking to build a strong foundation in Python for academic or career purposes.",
+     "Career Changers: People from non-technical backgrounds who want to transition into tech or software development.",
+     "Hobbyists and Enthusiasts: Anyone interested in learning Python to automate tasks, build projects, or explore programming as a hobby.",
+     "Future Data Scientists and Developers: Those aiming to use Python for data analysis, web development, or machine learning in the future."
+    ],
+    "images": {
+     "px240x135": "https://img-c.udemycdn.com/course/240x135/6413585_ec1f_2.jpg",
+     "px750x422": "https://img-c.udemycdn.com/course/750x422/6413585_ec1f_2.jpg"
+    },
+    "rating": {
+     "average": 4.568174362182617,
+     "count": 19852
+    },
+    "enrollments": {
+     "count": 83607
+    },
+    "badges": [
+     {
+      "__typename": "TopRatedSubcategoryTopicBadge",
+      "name": "Highest Rated"
+     },
+     {
+      "__typename": "BestSellerSubcategoryTopicBadge",
+      "name": "Bestseller"
+     },
+     {
+      "__typename": "BestSellerCategoryTopicBadge",
+      "name": "Bestseller"
+     },
+     {
+      "__typename": "TopRatedCategoryTopicBadge",
+      "name": "Highest Rated"
+     }
+    ],
+    "captions": [
+     {
+      "locale": "da-DK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "de-DE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "en-US",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "es-ES",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fi-FI",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fr-FR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "hi-IN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "id-ID",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "it-IT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "lt-LT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "nl-NL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pl-PL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pt-BR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ro-RO",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sk-SK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sv-SE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "th-TH",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "tl-PH",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "tr-TR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     }
+    ],
+    "categories": [
+     {
+      "id": "288",
+      "name": "Development",
+      "url": "https://www.udemy.com/courses/development",
+      "subcategories": [
+       {
+        "id": "12",
+        "name": "Programming Languages",
+        "url": "https://www.udemy.com/courses/development/programming-languages"
+       }
+      ]
+     }
+    ],
+    "primaryTopic": {
+     "id": "7392",
+     "name": "Python Scripting",
+     "url": "https://www.udemy.com/topic/python-scripting"
+    },
+    "instructors": [
+     {
+      "id": "239666752",
+      "name": "Haris Ali Khan",
+      "url": "https://www.udemy.com/user/harry-3642",
+      "images": {
+       "px50x50": "https://img-c.udemycdn.com/user/50x50/239666752_15ea.jpg"
+      }
+     }
+    ],
+    "curriculum": {
+     "contentCounts": {
+      "lecturesCount": 110,
+      "quizzesCount": 2,
+      "practiceTestsCount": 0,
+      "practiceTestQuestionsCount": 0,
+      "codingExercisesCount": 4,
+      "practiceAssignmentsCount": 0,
+      "downloadableResourcesCount": 145,
+      "rolePlaysCount": 2
+     }
+    }
+   }
+  },
+  {
+   "course": {
+    "id": "567828",
+    "title": "The Complete Python Bootcamp From Zero to Hero in Python",
+    "headline": "Learn Python like a Professional  Start from the basics and go all the way to creating your own applications and games",
+    "urlCourseLanding": "https://www.udemy.com/course/complete-python-bootcamp",
+    "isFree": false,
+    "isPracticeTestCourse": false,
+    "hasCertificate": true,
+    "enrollable": true,
+    "locale": "en-US",
+    "level": "ALL_LEVELS",
+    "durationInSeconds": 80595,
+    "publishedOn": "2015-10-12",
+    "updatedOn": "2025-08-07",
+    "learningOutcomes": [
+     "You will learn how to leverage the power of Python to solve tasks.",
+     "You will build games and programs that use Python libraries.",
+     "You will be able to use Python for your own work problems or personal projects.",
+     "You will create a portfolio of Python based projects you can share.",
+     "Learn to use Python professionally, learning both Python 2 and Python 3!",
+     "Create games with Python, like Tic Tac Toe and Blackjack!",
+     "Learn advanced Python features, like the collections module and how to work with timestamps!",
+     "Learn to use Object Oriented Programming with classes!",
+     "Understand complex topics, like decorators.",
+     "Understand how to use both the Jupyter Notebook and create .py files",
+     "Get an understanding of how to create GUIs in the Jupyter Notebook system!",
+     "Build a complete understanding of Python from the ground up!"
+    ],
+    "prerequisites": [
+     "Access to a computer with an internet connection."
+    ],
+    "targetAudience": [
+     "Beginners who have never programmed before.",
+     "Programmers switching languages to Python.",
+     "Intermediate Python programmers who want to level up their skills!"
+    ],
+    "images": {
+     "px240x135": "https://img-c.udemycdn.com/course/240x135/567828_67d0.jpg",
+     "px750x422": "https://img-c.udemycdn.com/course/750x422/567828_67d0.jpg"
+    },
+    "rating": {
+     "average": 4.629952907562256,
+     "count": 568553
+    },
+    "enrollments": {
+     "count": 2211903
+    },
+    "badges": [],
+    "captions": [
+     {
+      "locale": "ar-SA",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "bg-BG",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "cs-CZ",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "da-DK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "de-DE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "el-GR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "en-US",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "es-ES",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "et-EE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fi-FI",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fr-FR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "he-IL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "hi-IN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "hu-HU",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "id-ID",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ja-JP",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ko-KR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "lt-LT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "lv-LV",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pt-PT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sk-SK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sv-SE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "tl-PH",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "uk-UA",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "vi-VN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "zh-CN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     }
+    ],
+    "categories": [
+     {
+      "id": "288",
+      "name": "Development",
+      "url": "https://www.udemy.com/courses/development",
+      "subcategories": [
+       {
+        "id": "12",
+        "name": "Programming Languages",
+        "url": "https://www.udemy.com/courses/development/programming-languages"
+       }
+      ]
+     }
+    ],
+    "primaryTopic": {
+     "id": "7380",
+     "name": "Python",
+     "url": "https://www.udemy.com/topic/python"
+    },
+    "instructors": [
+     {
+      "id": "9685726",
+      "name": "Jose Portilla",
+      "url": "https://www.udemy.com/user/joseportilla",
+      "images": {
+       "px50x50": "https://img-c.udemycdn.com/user/50x50/9685726_67e7_4.jpg"
+      }
+     },
+     {
+      "id": "265589972",
+      "name": "Pierian Training",
+      "url": "https://www.udemy.com/user/pierian-training-2",
+      "images": {
+       "px50x50": "https://img-c.udemycdn.com/user/50x50/265589972_dca1.jpg"
+      }
+     }
+    ],
+    "curriculum": {
+     "contentCounts": {
+      "lecturesCount": 170,
+      "quizzesCount": 8,
+      "practiceTestsCount": 0,
+      "practiceTestQuestionsCount": 0,
+      "codingExercisesCount": 19,
+      "practiceAssignmentsCount": 0,
+      "downloadableResourcesCount": 0,
+      "rolePlaysCount": 0
+     }
+    }
+   }
+  },
+  {
+   "course": {
+    "id": "4398404",
+    "title": "Learn Python Programming - Beginner to Master",
+    "headline": "Become a Python Expert. for Both Academics and Industry.  100+ Challenges",
+    "urlCourseLanding": "https://www.udemy.com/course/learn-python-with-abdul-bari",
+    "isFree": false,
+    "isPracticeTestCourse": false,
+    "hasCertificate": true,
+    "enrollable": true,
+    "locale": "en-US",
+    "level": "ALL_LEVELS",
+    "durationInSeconds": 219803,
+    "publishedOn": "2023-04-04",
+    "updatedOn": "2026-06-04",
+    "learningOutcomes": [
+     "Master Python Programming by doing 100+ Challenges",
+     "Detail understanding of fundamentals",
+     "Build Multithreaded Applications",
+     "using Python for Database Programming",
+     "Build GUI Applications",
+     "Master art of Functional and Object-Oriented Programming",
+     "Learn Modules - DataStructure, OS, NumPy, Math, DateTime and Tkinter"
+    ],
+    "prerequisites": [
+     "No Programming Experience Needed",
+     "Laptop or PC with access to Internet"
+    ],
+    "targetAudience": [
+     "A Complete Beginner",
+     "Intermediate Python Programmer",
+     "Programmers who want to switch to Python"
+    ],
+    "images": {
+     "px240x135": "https://img-c.udemycdn.com/course/240x135/4398404_2f8f_2.jpg",
+     "px750x422": "https://img-c.udemycdn.com/course/750x422/4398404_2f8f_2.jpg"
+    },
+    "rating": {
+     "average": 4.630619525909424,
+     "count": 16107
+    },
+    "enrollments": {
+     "count": 76157
+    },
+    "badges": [],
+    "captions": [
+     {
+      "locale": "ar-SA",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "cs-CZ",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "de-DE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "en-US",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "es-ES",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fr-FR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "hi-IN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "id-ID",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "it-IT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ko-KR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "nl-NL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pl-PL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pt-BR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ro-RO",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sv-SE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "th-TH",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "tr-TR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "vi-VN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "zh-CN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     }
+    ],
+    "categories": [
+     {
+      "id": "288",
+      "name": "Development",
+      "url": "https://www.udemy.com/courses/development",
+      "subcategories": [
+       {
+        "id": "12",
+        "name": "Programming Languages",
+        "url": "https://www.udemy.com/courses/development/programming-languages"
+       }
+      ]
+     }
+    ],
+    "primaryTopic": {
+     "id": "7380",
+     "name": "Python",
+     "url": "https://www.udemy.com/topic/python"
+    },
+    "instructors": [
+     {
+      "id": "27878376",
+      "name": "Abdul Bari",
+      "url": "https://www.udemy.com/user/mohammed-abdul-bari-2",
+      "images": {
+       "px50x50": "https://img-c.udemycdn.com/user/50x50/27878376_ce40_3.jpg"
+      }
+     }
+    ],
+    "curriculum": {
+     "contentCounts": {
+      "lecturesCount": 355,
+      "quizzesCount": 38,
+      "practiceTestsCount": 1,
+      "practiceTestQuestionsCount": 60,
+      "codingExercisesCount": 62,
+      "practiceAssignmentsCount": 0,
+      "downloadableResourcesCount": 269,
+      "rolePlaysCount": 0
+     }
+    }
+   }
+  },
+  {
+   "course": {
+    "id": "7054969",
+    "title": "The Complete Python Bootcamp (13Hours): Go from Zero to Hero",
+    "headline": "The Only Python Course with 200+ Visual Animations:  Learn Fast, Practice Hard & Build Real-World Projects",
+    "urlCourseLanding": "https://www.udemy.com/course/the-complete-python-bootcamp-13hours-go-from-zero-to-hero",
+    "isFree": false,
+    "isPracticeTestCourse": false,
+    "hasCertificate": true,
+    "enrollable": true,
+    "locale": "en-US",
+    "level": "ALL_LEVELS",
+    "durationInSeconds": 46705,
+    "publishedOn": "2026-02-23",
+    "updatedOn": "2026-10-27",
+    "learningOutcomes": [
+     "You’ll learn what Python is, how it works, and why it powers modern tech",
+     "You’ll understand how Python executes code and manages variables in memory",
+     "You’ll master core data types like strings, numbers, and booleans",
+     "You’ll control program flow using conditional statements and logic",
+     "You’ll master for and while loops, including range, break, and continue",
+     "You’ll work confidently with lists, including slicing, sorting, and transformations",
+     "You’ll use tuples, sets, and dictionaries in practical scenarios",
+     "You’ll design clean functions using parameters, scope, return values, args, and kwargs",
+     "You’ll understand mutability, object references, and shallow versus deep copy",
+     "You’ll write clean, scalable, and maintainable Python code",
+     "You’ll build real-world projects to apply your knowledge",
+     "You’ll learn to think in Python, not just memorize syntax"
+    ],
+    "prerequisites": [
+     "No prior programming experience is required",
+     "All tools used in this course are free and easy to install",
+     "We guide you step by step through setup and everything you need to get started",
+     "A willingness to practice and think logically is all you really need"
+    ],
+    "targetAudience": [
+     "Complete beginners who want to learn Python from scratch",
+     "Developers aiming to write cleaner and more scalable code",
+     "Students in data science or computer science seeking practical Python skills",
+     "Data analysts who want to automate tasks and improve efficiency",
+     "Data engineers building strong programming foundations",
+     "Data scientists using Python for analysis and AI",
+     "Anyone who wants to truly understand Python, not just memorize syntax"
+    ],
+    "images": {
+     "px240x135": "https://img-c.udemycdn.com/course/240x135/7054969_57d0_2.jpg",
+     "px750x422": "https://img-c.udemycdn.com/course/750x422/7054969_57d0_2.jpg"
+    },
+    "rating": {
+     "average": 4.778884410858154,
+     "count": 2286
+    },
+    "enrollments": {
+     "count": 13587
+    },
+    "badges": [],
+    "captions": [
+     {
+      "locale": "da-DK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "de-DE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "en-US",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "es-ES",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fi-FI",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fr-FR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "hi-IN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "it-IT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "nl-NL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pt-BR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pt-PT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "tr-TR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     }
+    ],
+    "categories": [
+     {
+      "id": "288",
+      "name": "Development",
+      "url": "https://www.udemy.com/courses/development",
+      "subcategories": [
+       {
+        "id": "12",
+        "name": "Programming Languages",
+        "url": "https://www.udemy.com/courses/development/programming-languages"
+       }
+      ]
+     }
+    ],
+    "primaryTopic": {
+     "id": "7380",
+     "name": "Python",
+     "url": "https://www.udemy.com/topic/python"
+    },
+    "instructors": [
+     {
+      "id": "210728354",
+      "name": "Baraa Khatib Salkini",
+      "url": "https://www.udemy.com/user/baraa-khatib-salkini-2",
+      "images": {
+       "px50x50": "https://img-c.udemycdn.com/user/50x50/210728354_d7e2_3.jpg"
+      }
+     }
+    ],
+    "curriculum": {
+     "contentCounts": {
+      "lecturesCount": 167,
+      "quizzesCount": 0,
+      "practiceTestsCount": 1,
+      "practiceTestQuestionsCount": 50,
+      "codingExercisesCount": 34,
+      "practiceAssignmentsCount": 0,
+      "downloadableResourcesCount": 8,
+      "rolePlaysCount": 1
+     }
+    }
+   }
+  },
+  {
+   "course": {
+    "id": "692188",
+    "title": "Python Mega Course: Build 20 Real-World Apps and AI Agents",
+    "headline": "Learn Python from beginner to pro — build and deploy web apps, APIs, automation, data science & AI agents.",
+    "urlCourseLanding": "https://www.udemy.com/course/the-python-mega-course",
+    "isFree": false,
+    "isPracticeTestCourse": false,
+    "hasCertificate": true,
+    "enrollable": true,
+    "locale": "en-US",
+    "level": "ALL_LEVELS",
+    "durationInSeconds": 182361,
+    "publishedOn": "2016-06-08",
+    "updatedOn": "2026-11-24",
+    "learningOutcomes": [
+     "Build 20 real-world Python apps, AI Automations & Agents from scratch.",
+     "Automate repetitive tasks using Python scripts.",
+     "Create your own web apps, data science tools, and desktop GUIs.",
+     "Master core Python concepts through a hands-on, project-based approach.",
+     "Integrate Python with modern AI tools like LangChain to build intelligent Agents and Automations.",
+     "Work with APIs, web scraping, and data processing to solve real problems.",
+     "Gain the confidence to tackle any new Python project on your own.",
+     "Build apps using essential Python libraries -including PyQt, Flask, Django, Pandas, Selenium, LangChain 1, and more."
+    ],
+    "prerequisites": [
+     "A computer running Windows, macOS, or Linux",
+     "No prior programming experience needed"
+    ],
+    "targetAudience": [
+     "Complete beginners who want to finally understand Python by building real projects",
+     "Self-taught coders who feel stuck in tutorials and want to apply their skills",
+     "Professionals and students who want to automate tasks, analyze data, or build tools",
+     "Anyone who has tried learning Python before but it didn’t stick",
+     "Learners who want to go beyond theory and build apps they can actually use"
+    ],
+    "images": {
+     "px240x135": "https://img-c.udemycdn.com/course/240x135/692188_9da7_39.jpg",
+     "px750x422": "https://img-c.udemycdn.com/course/750x422/692188_9da7_39.jpg"
+    },
+    "rating": {
+     "average": 4.535490036010742,
+     "count": 74100
+    },
+    "enrollments": {
+     "count": 377049
+    },
+    "badges": [],
+    "captions": [
+     {
+      "locale": "ar-SA",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "bg-BG",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "cs-CZ",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "da-DK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "de-DE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "el-GR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "en-US",
+      "automaticallyGenerated": false,
+      "type": "SUBTITLE"
+     },
+     {
+      "locale": "es-ES",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "et-EE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fi-FI",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "fr-FR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "he-IL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "hu-HU",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "id-ID",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "it-IT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ja-JP",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ko-KR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "lt-LT",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "lv-LV",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "nl-NL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pl-PL",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "pt-BR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "ro-RO",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sk-SK",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "sv-SE",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "th-TH",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "tr-TR",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "uk-UA",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "vi-VN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     },
+     {
+      "locale": "zh-CN",
+      "automaticallyGenerated": true,
+      "type": "CLOSED_CAPTION"
+     }
+    ],
+    "categories": [
+     {
+      "id": "288",
+      "name": "Development",
+      "url": "https://www.udemy.com/courses/development",
+      "subcategories": [
+       {
+        "id": "12",
+        "name": "Programming Languages",
+        "url": "https://www.udemy.com/courses/development/programming-languages"
+       }
+      ]
+     }
+    ],
+    "primaryTopic": {
+     "id": "7380",
+     "name": "Python",
+     "url": "https://www.udemy.com/topic/python"
+    },
+    "instructors": [
+     {
+      "id": "717783",
+      "name": "Ardit Sulce | 600,000+ Students",
+      "url": "https://www.udemy.com/user/adiune",
+      "images": {
+       "px50x50": "https://img-c.udemycdn.com/user/50x50/717783_3157_10.jpg"
+      }
+     }
+    ],
+    "curriculum": {
+     "contentCounts": {
+      "lecturesCount": 476,
+      "quizzesCount": 19,
+      "practiceTestsCount": 0,
+      "practiceTestQuestionsCount": 0,
+      "codingExercisesCount": 79,
+      "practiceAssignmentsCount": 0,
+      "downloadableResourcesCount": 396,
+      "rolePlaysCount": 0
+     }
+    }
+   }
+  }
+ ],
+ "count": 10000,
+ "pageCount": 200,
+ "page": 0,
+ "filterOptions": [
+  {
+   "label": "Ratings",
+   "key": "ratings",
+   "buckets": [
+    {
+     "value": "4.5",
+     "label": "4.5 & up",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "4.0",
+     "label": "4.0 & up",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "3.5",
+     "label": "3.5 & up",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "3.0",
+     "label": "3.0 & up",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    }
+   ]
+  },
+  {
+   "label": "Language",
+   "key": "language",
+   "buckets": [
+    {
+     "value": "en",
+     "label": "English",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "es",
+     "label": "Español",
+     "countWithFilterApplied": 3045,
+     "isSelected": false
+    },
+    {
+     "value": "pt",
+     "label": "Português",
+     "countWithFilterApplied": 3023,
+     "isSelected": false
+    },
+    {
+     "value": "ja",
+     "label": "日本語",
+     "countWithFilterApplied": 1753,
+     "isSelected": false
+    },
+    {
+     "value": "tr",
+     "label": "Türkçe",
+     "countWithFilterApplied": 1523,
+     "isSelected": false
+    },
+    {
+     "value": "zh",
+     "label": "中文",
+     "countWithFilterApplied": 1145,
+     "isSelected": false
+    },
+    {
+     "value": "fr",
+     "label": "Français",
+     "countWithFilterApplied": 1003,
+     "isSelected": false
+    },
+    {
+     "value": "ko",
+     "label": "한국어",
+     "countWithFilterApplied": 735,
+     "isSelected": false
+    },
+    {
+     "value": "ar",
+     "label": "العربية",
+     "countWithFilterApplied": 713,
+     "isSelected": false
+    },
+    {
+     "value": "ru",
+     "label": "Русский",
+     "countWithFilterApplied": 674,
+     "isSelected": false
+    },
+    {
+     "value": "de",
+     "label": "Deutsch",
+     "countWithFilterApplied": 634,
+     "isSelected": false
+    },
+    {
+     "value": "id",
+     "label": "Indonesia",
+     "countWithFilterApplied": 478,
+     "isSelected": false
+    },
+    {
+     "value": "it",
+     "label": "Italiano",
+     "countWithFilterApplied": 444,
+     "isSelected": false
+    },
+    {
+     "value": "pl",
+     "label": "Polski",
+     "countWithFilterApplied": 421,
+     "isSelected": false
+    },
+    {
+     "value": "hi",
+     "label": "हिन्दी",
+     "countWithFilterApplied": 344,
+     "isSelected": false
+    },
+    {
+     "value": "vi",
+     "label": "Tiếng Việt",
+     "countWithFilterApplied": 251,
+     "isSelected": false
+    },
+    {
+     "value": "th",
+     "label": "ไทย",
+     "countWithFilterApplied": 240,
+     "isSelected": false
+    },
+    {
+     "value": "ro",
+     "label": "Română",
+     "countWithFilterApplied": 122,
+     "isSelected": false
+    },
+    {
+     "value": "ta",
+     "label": "தமிழ்",
+     "countWithFilterApplied": 114,
+     "isSelected": false
+    },
+    {
+     "value": "he",
+     "label": "עברית",
+     "countWithFilterApplied": 92,
+     "isSelected": false
+    },
+    {
+     "value": "az",
+     "label": "Azərbaycan",
+     "countWithFilterApplied": 80,
+     "isSelected": false
+    },
+    {
+     "value": "ml",
+     "label": "മലയാളം",
+     "countWithFilterApplied": 77,
+     "isSelected": false
+    },
+    {
+     "value": "bn",
+     "label": "বাংলা",
+     "countWithFilterApplied": 75,
+     "isSelected": false
+    },
+    {
+     "value": "ur",
+     "label": "اردو",
+     "countWithFilterApplied": 74,
+     "isSelected": false
+    },
+    {
+     "value": "nl",
+     "label": "Nederlands",
+     "countWithFilterApplied": 71,
+     "isSelected": false
+    },
+    {
+     "value": "hu",
+     "label": "Magyar",
+     "countWithFilterApplied": 67,
+     "isSelected": false
+    },
+    {
+     "value": "te",
+     "label": "తెలుగు",
+     "countWithFilterApplied": 56,
+     "isSelected": false
+    },
+    {
+     "value": "el",
+     "label": "Ελληνικά",
+     "countWithFilterApplied": 45,
+     "isSelected": false
+    },
+    {
+     "value": "uk",
+     "label": "Українська",
+     "countWithFilterApplied": 44,
+     "isSelected": false
+    },
+    {
+     "value": "fa",
+     "label": "فارسی",
+     "countWithFilterApplied": 22,
+     "isSelected": false
+    },
+    {
+     "value": "so",
+     "label": "Soomaali",
+     "countWithFilterApplied": 20,
+     "isSelected": false
+    },
+    {
+     "value": "mr",
+     "label": "मराठी",
+     "countWithFilterApplied": 13,
+     "isSelected": false
+    },
+    {
+     "value": "sr",
+     "label": "Српски",
+     "countWithFilterApplied": 10,
+     "isSelected": false
+    },
+    {
+     "value": "sv",
+     "label": "Svenska",
+     "countWithFilterApplied": 8,
+     "isSelected": false
+    },
+    {
+     "value": "cs",
+     "label": "Čeština",
+     "countWithFilterApplied": 7,
+     "isSelected": false
+    },
+    {
+     "value": "ka",
+     "label": "ქართული",
+     "countWithFilterApplied": 7,
+     "isSelected": false
+    },
+    {
+     "value": "hr",
+     "label": "Hrvatski",
+     "countWithFilterApplied": 6,
+     "isSelected": false
+    },
+    {
+     "value": "sk",
+     "label": "Slovenčina",
+     "countWithFilterApplied": 6,
+     "isSelected": false
+    },
+    {
+     "value": "bg",
+     "label": "Български",
+     "countWithFilterApplied": 5,
+     "isSelected": false
+    },
+    {
+     "value": "uz",
+     "label": "O‘zbek",
+     "countWithFilterApplied": 5,
+     "isSelected": false
+    },
+    {
+     "value": "gu",
+     "label": "ગુજરાતી",
+     "countWithFilterApplied": 4,
+     "isSelected": false
+    },
+    {
+     "value": "kk",
+     "label": "Қазақ тілі",
+     "countWithFilterApplied": 4,
+     "isSelected": false
+    },
+    {
+     "value": "kn",
+     "label": "ಕನ್ನಡ",
+     "countWithFilterApplied": 4,
+     "isSelected": false
+    },
+    {
+     "value": "da",
+     "label": "Dansk",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "et",
+     "label": "Eesti",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "fi",
+     "label": "Suomi",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "ku",
+     "label": "Kurdî",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "lt",
+     "label": "Lietuvių",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "my",
+     "label": "မြန်မာ",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "nb",
+     "label": "Norsk bokmål",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "sq",
+     "label": "Shqip",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "tl",
+     "label": "Tagalog",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "lv",
+     "label": "Latviešu",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "ms",
+     "label": "Melayu",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "ne",
+     "label": "नेपाली",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "pa",
+     "label": "ਪੰਜਾਬੀ",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "ps",
+     "label": "پښتو",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "sa",
+     "label": "संस्कृत भाषा",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "af",
+     "label": "Afrikaans",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "ca",
+     "label": "Català",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "ck",
+     "label": "Ck",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "mk",
+     "label": "Македонски",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "sl",
+     "label": "Slovenščina",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "tg",
+     "label": "Тоҷикӣ",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    }
+   ]
+  },
+  {
+   "label": "Certification Prep",
+   "key": "certification_topics",
+   "buckets": [
+    {
+     "value": "true",
+     "label": "View certification prep courses only",
+     "countWithFilterApplied": 1705,
+     "isSelected": false
+    }
+   ]
+  },
+  {
+   "label": "Hands-on Practice",
+   "key": "features",
+   "buckets": [
+    {
+     "value": "has_simple_quiz",
+     "label": "Quizzes",
+     "countWithFilterApplied": 8613,
+     "isSelected": false
+    },
+    {
+     "value": "has_coding_exercises",
+     "label": "Coding Exercises",
+     "countWithFilterApplied": 1573,
+     "isSelected": false
+    },
+    {
+     "value": "has_practice_test",
+     "label": "Practice Tests",
+     "countWithFilterApplied": 5052,
+     "isSelected": false
+    },
+    {
+     "value": "has_roleplay",
+     "label": "Practice Role Plays",
+     "countWithFilterApplied": 945,
+     "isSelected": false
+    }
+   ]
+  },
+  {
+   "label": "Video Duration",
+   "key": "duration",
+   "buckets": [
+    {
+     "value": "extraShort",
+     "label": "0-1 Hour",
+     "countWithFilterApplied": 7887,
+     "isSelected": false
+    },
+    {
+     "value": "short",
+     "label": "1-3 Hours",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "medium",
+     "label": "3-6 Hours",
+     "countWithFilterApplied": 7913,
+     "isSelected": false
+    },
+    {
+     "value": "long",
+     "label": "6-17 Hours",
+     "countWithFilterApplied": 8921,
+     "isSelected": false
+    },
+    {
+     "value": "extraLong",
+     "label": "17+ Hours",
+     "countWithFilterApplied": 3737,
+     "isSelected": false
+    }
+   ]
+  },
+  {
+   "label": "Topic",
+   "key": "courseLabel",
+   "buckets": [
+    {
+     "value": "7380",
+     "label": "Python",
+     "countWithFilterApplied": 3858,
+     "isSelected": false
+    },
+    {
+     "value": "4624",
+     "label": "Artificial Intelligence (AI)",
+     "countWithFilterApplied": 1198,
+     "isSelected": false
+    },
+    {
+     "value": "6594",
+     "label": "Machine Learning",
+     "countWithFilterApplied": 884,
+     "isSelected": false
+    },
+    {
+     "value": "5336",
+     "label": "Data Science",
+     "countWithFilterApplied": 780,
+     "isSelected": false
+    },
+    {
+     "value": "5328",
+     "label": "Data Analysis",
+     "countWithFilterApplied": 715,
+     "isSelected": false
+    },
+    {
+     "value": "6336",
+     "label": "Java",
+     "countWithFilterApplied": 677,
+     "isSelected": false
+    },
+    {
+     "value": "11944",
+     "label": "Programming Fundamentals",
+     "countWithFilterApplied": 576,
+     "isSelected": false
+    },
+    {
+     "value": "7862",
+     "label": "SQL",
+     "countWithFilterApplied": 489,
+     "isSelected": false
+    },
+    {
+     "value": "158078",
+     "label": "Generative AI (GenAI)",
+     "countWithFilterApplied": 472,
+     "isSelected": false
+    },
+    {
+     "value": "6730",
+     "label": "Microsoft Excel",
+     "countWithFilterApplied": 439,
+     "isSelected": false
+    },
+    {
+     "value": "158002",
+     "label": "ChatGPT",
+     "countWithFilterApplied": 431,
+     "isSelected": false
+    },
+    {
+     "value": "583042",
+     "label": "AI Agents & Agentic AI",
+     "countWithFilterApplied": 405,
+     "isSelected": false
+    },
+    {
+     "value": "4908",
+     "label": "C++ (programming language)",
+     "countWithFilterApplied": 389,
+     "isSelected": false
+    },
+    {
+     "value": "5464",
+     "label": "Django",
+     "countWithFilterApplied": 358,
+     "isSelected": false
+    },
+    {
+     "value": "7892",
+     "label": "Statistics",
+     "countWithFilterApplied": 348,
+     "isSelected": false
+    },
+    {
+     "value": "6646",
+     "label": "Math",
+     "countWithFilterApplied": 327,
+     "isSelected": false
+    },
+    {
+     "value": "8322",
+     "label": "Web Development",
+     "countWithFilterApplied": 316,
+     "isSelected": false
+    },
+    {
+     "value": "6368",
+     "label": "JavaScript",
+     "countWithFilterApplied": 315,
+     "isSelected": false
+    },
+    {
+     "value": "5374",
+     "label": "Deep Learning",
+     "countWithFilterApplied": 309,
+     "isSelected": false
+    },
+    {
+     "value": "7432",
+     "label": "R (programming language)",
+     "countWithFilterApplied": 301,
+     "isSelected": false
+    }
+   ]
+  },
+  {
+   "label": "Level",
+   "key": "instructional_level",
+   "buckets": [
+    {
+     "value": "all",
+     "label": "All Levels",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "beginner",
+     "label": "Beginner",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "intermediate",
+     "label": "Intermediate",
+     "countWithFilterApplied": 5523,
+     "isSelected": false
+    },
+    {
+     "value": "expert",
+     "label": "Expert",
+     "countWithFilterApplied": 769,
+     "isSelected": false
+    }
+   ]
+  },
+  {
+   "label": "Subtitles",
+   "key": "closed_captions",
+   "buckets": [
+    {
+     "value": "en",
+     "label": "English",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "es",
+     "label": "Español",
+     "countWithFilterApplied": 3494,
+     "isSelected": false
+    },
+    {
+     "value": "pt",
+     "label": "Português",
+     "countWithFilterApplied": 3192,
+     "isSelected": false
+    },
+    {
+     "value": "fr",
+     "label": "Français",
+     "countWithFilterApplied": 1862,
+     "isSelected": false
+    },
+    {
+     "value": "tr",
+     "label": "Türkçe",
+     "countWithFilterApplied": 1759,
+     "isSelected": false
+    },
+    {
+     "value": "ja",
+     "label": "日本語",
+     "countWithFilterApplied": 1628,
+     "isSelected": false
+    },
+    {
+     "value": "ko",
+     "label": "한국어",
+     "countWithFilterApplied": 1537,
+     "isSelected": false
+    },
+    {
+     "value": "de",
+     "label": "Deutsch",
+     "countWithFilterApplied": 1209,
+     "isSelected": false
+    },
+    {
+     "value": "it",
+     "label": "Italiano",
+     "countWithFilterApplied": 1066,
+     "isSelected": false
+    },
+    {
+     "value": "zh",
+     "label": "中文",
+     "countWithFilterApplied": 956,
+     "isSelected": false
+    },
+    {
+     "value": "ar",
+     "label": "العربية",
+     "countWithFilterApplied": 737,
+     "isSelected": false
+    },
+    {
+     "value": "id",
+     "label": "Indonesia",
+     "countWithFilterApplied": 669,
+     "isSelected": false
+    },
+    {
+     "value": "en_cc",
+     "label": "English [CC]",
+     "countWithFilterApplied": 540,
+     "isSelected": false
+    },
+    {
+     "value": "pl",
+     "label": "Polski",
+     "countWithFilterApplied": 478,
+     "isSelected": false
+    },
+    {
+     "value": "th",
+     "label": "ไทย",
+     "countWithFilterApplied": 410,
+     "isSelected": false
+    },
+    {
+     "value": "nl",
+     "label": "Nederlands",
+     "countWithFilterApplied": 404,
+     "isSelected": false
+    },
+    {
+     "value": "vi",
+     "label": "Tiếng Việt",
+     "countWithFilterApplied": 350,
+     "isSelected": false
+    },
+    {
+     "value": "hi",
+     "label": "हिन्दी",
+     "countWithFilterApplied": 286,
+     "isSelected": false
+    },
+    {
+     "value": "ro",
+     "label": "Română",
+     "countWithFilterApplied": 249,
+     "isSelected": false
+    },
+    {
+     "value": "uk",
+     "label": "Українська",
+     "countWithFilterApplied": 195,
+     "isSelected": false
+    },
+    {
+     "value": "sv",
+     "label": "Svenska",
+     "countWithFilterApplied": 188,
+     "isSelected": false
+    },
+    {
+     "value": "fi",
+     "label": "Suomi",
+     "countWithFilterApplied": 172,
+     "isSelected": false
+    },
+    {
+     "value": "cs",
+     "label": "Čeština",
+     "countWithFilterApplied": 155,
+     "isSelected": false
+    },
+    {
+     "value": "sk",
+     "label": "Slovenčina",
+     "countWithFilterApplied": 155,
+     "isSelected": false
+    },
+    {
+     "value": "hu",
+     "label": "Magyar",
+     "countWithFilterApplied": 154,
+     "isSelected": false
+    },
+    {
+     "value": "da",
+     "label": "Dansk",
+     "countWithFilterApplied": 152,
+     "isSelected": false
+    },
+    {
+     "value": "el",
+     "label": "Ελληνικά",
+     "countWithFilterApplied": 136,
+     "isSelected": false
+    },
+    {
+     "value": "bg",
+     "label": "Български",
+     "countWithFilterApplied": 126,
+     "isSelected": false
+    },
+    {
+     "value": "lt",
+     "label": "Lietuvių",
+     "countWithFilterApplied": 117,
+     "isSelected": false
+    },
+    {
+     "value": "lv",
+     "label": "Latviešu",
+     "countWithFilterApplied": 102,
+     "isSelected": false
+    },
+    {
+     "value": "ru",
+     "label": "Русский",
+     "countWithFilterApplied": 97,
+     "isSelected": false
+    },
+    {
+     "value": "et",
+     "label": "Eesti",
+     "countWithFilterApplied": 88,
+     "isSelected": false
+    },
+    {
+     "value": "he",
+     "label": "עברית",
+     "countWithFilterApplied": 88,
+     "isSelected": false
+    },
+    {
+     "value": "tl",
+     "label": "Tagalog",
+     "countWithFilterApplied": 75,
+     "isSelected": false
+    },
+    {
+     "value": "es_cc",
+     "label": "Español [CC]",
+     "countWithFilterApplied": 54,
+     "isSelected": false
+    },
+    {
+     "value": "ja_cc",
+     "label": "日本語 [CC]",
+     "countWithFilterApplied": 50,
+     "isSelected": false
+    },
+    {
+     "value": "pt_cc",
+     "label": "Português [CC]",
+     "countWithFilterApplied": 50,
+     "isSelected": false
+    },
+    {
+     "value": "bn",
+     "label": "বাংলা",
+     "countWithFilterApplied": 33,
+     "isSelected": false
+    },
+    {
+     "value": "fr_cc",
+     "label": "Français [CC]",
+     "countWithFilterApplied": 28,
+     "isSelected": false
+    },
+    {
+     "value": "tr_cc",
+     "label": "Türkçe [CC]",
+     "countWithFilterApplied": 25,
+     "isSelected": false
+    },
+    {
+     "value": "fa",
+     "label": "فارسی",
+     "countWithFilterApplied": 23,
+     "isSelected": false
+    },
+    {
+     "value": "ms",
+     "label": "Melayu",
+     "countWithFilterApplied": 22,
+     "isSelected": false
+    },
+    {
+     "value": "ur",
+     "label": "اردو",
+     "countWithFilterApplied": 19,
+     "isSelected": false
+    },
+    {
+     "value": "ta",
+     "label": "தமிழ்",
+     "countWithFilterApplied": 17,
+     "isSelected": false
+    },
+    {
+     "value": "ar_cc",
+     "label": "العربية [CC]",
+     "countWithFilterApplied": 16,
+     "isSelected": false
+    },
+    {
+     "value": "pa",
+     "label": "ਪੰਜਾਬੀ",
+     "countWithFilterApplied": 14,
+     "isSelected": false
+    },
+    {
+     "value": "ko_cc",
+     "label": "한국어 [CC]",
+     "countWithFilterApplied": 11,
+     "isSelected": false
+    },
+    {
+     "value": "de_cc",
+     "label": "Deutsch [CC]",
+     "countWithFilterApplied": 9,
+     "isSelected": false
+    },
+    {
+     "value": "it_cc",
+     "label": "Italiano [CC]",
+     "countWithFilterApplied": 9,
+     "isSelected": false
+    },
+    {
+     "value": "ca",
+     "label": "Català",
+     "countWithFilterApplied": 6,
+     "isSelected": false
+    },
+    {
+     "value": "af",
+     "label": "Afrikaans",
+     "countWithFilterApplied": 5,
+     "isSelected": false
+    },
+    {
+     "value": "sr",
+     "label": "Српски",
+     "countWithFilterApplied": 4,
+     "isSelected": false
+    },
+    {
+     "value": "te",
+     "label": "తెలుగు",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "zh_cc",
+     "label": "中文 [CC]",
+     "countWithFilterApplied": 3,
+     "isSelected": false
+    },
+    {
+     "value": "az",
+     "label": "Azərbaycan",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "ga",
+     "label": "Gaeilge",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "ml",
+     "label": "മലയാളം",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "ne",
+     "label": "नेपाली",
+     "countWithFilterApplied": 2,
+     "isSelected": false
+    },
+    {
+     "value": "bs",
+     "label": "Bosanski",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "cy",
+     "label": "Cymraeg",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "gu",
+     "label": "ગુજરાતી",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "hr",
+     "label": "Hrvatski",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "hy",
+     "label": "Հայերեն",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "is",
+     "label": "Íslenska",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "jv",
+     "label": "Jawa",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "ka",
+     "label": "ქართული",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "kk",
+     "label": "Қазақ тілі",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "kn",
+     "label": "ಕನ್ನಡ",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "mk",
+     "label": "Македонски",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "mr",
+     "label": "मराठी",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "my",
+     "label": "မြန်မာ",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "nb",
+     "label": "Norsk bokmål",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "nn",
+     "label": "Norsk nynorsk",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "pl_cc",
+     "label": "Polski [CC]",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "rm",
+     "label": "Rumantsch",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "sl",
+     "label": "Slovenščina",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "so",
+     "label": "Soomaali",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "sq",
+     "label": "Shqip",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "sw",
+     "label": "Kiswahili",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "uz",
+     "label": "O‘zbek",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "xh",
+     "label": "IsiXhosa",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "yi",
+     "label": "ייִדיש",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    },
+    {
+     "value": "zu",
+     "label": "IsiZulu",
+     "countWithFilterApplied": 1,
+     "isSelected": false
+    }
+   ]
+  },
+  {
+   "label": "Price",
+   "key": "price",
+   "buckets": [
+    {
+     "value": "price-paid",
+     "label": "Paid",
+     "countWithFilterApplied": 10000,
+     "isSelected": false
+    },
+    {
+     "value": "price-free",
+     "label": "Free",
+     "countWithFilterApplied": 6285,
+     "isSelected": false
+    }
+   ]
+  }
+ ]
+}
